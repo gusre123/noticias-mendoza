@@ -1,47 +1,42 @@
 {
  "top_mendoza": [
   {
-   "titulo": "El Gobierno cuestionó el informe de pobreza de la UCA y defendió los datos del INDEC",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHBRM2JNeU5VdVVkc01BWWNrckI0Z0FOZ2pDS1lURGE4aTVSbVVWQ1IwZGVKekdNTXZVMWZlRVNlS2hxeUxjZ1lUQ1VDbjY2RWJ4OVZVSDR3MndYUWhPR0NRTzVZRktsc2NUMDlFWlgybkxiZFJ2czFyeERjWUlwSkFfNXctTE0?oc=5",
-   "fecha": "2026-12-03T09:55:21-03:00",
-   "resumen": "El Gobierno cuestionó el informe de pobreza de la UCA y defendió los datos del INDEC    617 News",
-   "medio": "617 News",
+   "titulo": "Pettovello cuestionó el informe de pobreza de la UCA y defendió las cifras del INDEC",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWVRVFJxekR6OEFfc09RTGZ3dWoySGRYR09XelNXb3lLdzBMLUZCUXZSS1JmelFqNmFoVWN0Z3NtNU44MmQ1Ti11TkJWTjAtel9wTzA0VHNISWh6bVh5R1BHcWJNNktrQ3RaaHVCcUhlQWh6NzBTT3ljd2RMQWhBTHRoX2dDUmhkc19iQzZ6VGVkM3B3a3dUUGpsdnpjZGJLUWpFSGlWOUg0cXcxS1ctRXZB0gG3AUFVX3lxTE9ra0xTcFg5cFZRWU9ZLWhLdkpzdHdnZVFya2JQN2UxanN6NGc5X3ZzUW03bGNLS1JpeWpOSGtWVWVTYmNsOVdWb0g3OXFQY0V5NlFXSlRDMV9RdDNSSms2MmUzNFFoVEtnMndscFVMUEhvQmhkOXJLR28wNjZ4Tmd1NE5mcy1TMVVTaWpJNzEzc0VyaWtFdkVUNTZaZ3REaEkwcnlxSDRvNDR4TVB1UFlXNkNzZnZSSQ?oc=5",
+   "fecha": "2026-12-03T12:00:00-03:00",
+   "resumen": "Pettovello cuestionó el informe de pobreza de la UCA y defendió las cifras del INDEC    Diario Mendoza",
+   "medio": "Diario Mendoza",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 33.45,
+   "score": 36.72,
    "medios": [
     "19640 Noticias",
     "617 News",
     "A24.com",
-    "Agencia Noticias Argentinas",
     "Alerta Urbana",
-    "Cadena 3 Argentina",
     "DataChaco",
     "Diario Mendoza",
-    "Diario TAG",
     "Diario UNO",
+    "El Argentino Diario",
     "El Eco",
+    "El Editor Platense",
     "El Intransigente",
-    "El Ocho",
     "Flipr.news",
     "HOY ROJAS",
-    "La Gaceta",
+    "La 97.1 Radio Tucumán",
     "Lmneuquen.com",
     "MDZ Online",
+    "Memo.com.ar",
+    "Mendoza Post",
     "MinutoUno",
-    "Misiones Cuatro",
-    "Nexofin",
     "QZ | Noticias",
     "Que Pasa Salta",
-    "Radio Mitre",
     "Rosario Nuestro",
     "Rosario la Ciudad",
-    "Somos Jujuy",
     "Somos Pymes",
-    "https://www.noticiero9.com.ar/",
-    "laGacetaOnline"
+    "https://www.noticiero9.com.ar/"
    ]
   },
   {
@@ -54,64 +49,73 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 21.73,
+   "score": 16.2,
    "medios": [
     "ADNSUR",
-    "BAE Negocios",
     "Canal26",
     "Crónica",
     "Diario Chaco",
+    "Diario TAG",
     "Diario de Cuyo",
     "El Liberal",
+    "El Ocho",
     "Filo News",
     "Flipr.news",
+    "La Gaceta",
     "Mnews",
-    "https://www.diarioya.ar/"
+    "Radio Mitre",
+    "Somos Jujuy",
+    "TN"
    ]
   },
   {
-   "titulo": "Genneia inauguró en San Rafael un parque solar con una inversión de US$180 millones",
-   "url": "https://www.lanacion.com.ar/economia/genneia-inauguro-en-san-rafael-un-parque-solar-con-una-inversion-de-us180-millones-nid03122026/",
-   "fecha": "2026-12-03T18:45:06-03:00",
-   "resumen": "La compañía puso en marcha una nueva central fotovoltaica de 180 MW en el sur mendocino; la energía se destinará principalmente a grandes usuarios industriales",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 9.31,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "En Aconcagua Radio: la UNCuyo y Defensa al Consumidor crean una oficina para auxiliar a mendocinos sobreendeudados",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcl9UdFJxMzg1T0pXT3Nkc0Vjei02NXpPYkZjSEFyYWt0SmJkRzc3aDZPeDZiWGxRdEhaZ09sUnBZZE1qalRtR2Z2QUljMUhVLTRfcWxPMDg5UXJSc0IzZjVkRHg1dXJlWGVON0pYTlVZSU5BRzJsYVdPQTlUNzI1ek8tVjJ2U0w2OUp0V0l3YWxOSEY5eFlBQlllSTVHZHBfamloWXR5dlFRRjdCS0tqWThNS1Q5cGE0andLV0p4UGJFWXlDRGMweHRXOGNuOU1DQkRhMGdDMjA2RElLUDBudHNRSTlGUVU?oc=5",
-   "fecha": "2026-12-03T11:49:00-03:00",
-   "resumen": "En Aconcagua Radio: la UNCuyo y Defensa al Consumidor crean una oficina para auxiliar a mendocinos sobreendeudados    Los Andes",
+   "titulo": "Encuentro anual de FEM: empresarios impulsan un fondo de regalías para financiar a las pymes en Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNGJzeXc0Vl82MU93QXZDQWVUb09mUGlNZk1hSXNCa0ZvVzlya3RiNUFCbnZLdjYzUkdEcHh0dHk4MF9qTVZHYjlIZmdvT29MSi0zWWItNkVmZXBhREhKMTU3ZnVzV0FkdGNIZW9RaWVtVS1HOUs1WlBzZkRrdFo0VDZKZkNjYnZxeW9vTUlESk1aSHFSekViUVZ1bmtTd0JoQnV4Z0ZzQzNZa3NQM1BGUUJfOUd5MzNsWDJpczEtdEpOWEpvXzlVRUZaXzlSUWNTVGplY3ZzeUc5N1k?oc=5",
+   "fecha": "2026-12-04T13:50:00-03:00",
+   "resumen": "Encuentro anual de FEM: empresarios impulsan un fondo de regalías para financiar a las pymes en Mendoza    Los Andes",
    "medio": "Los Andes",
    "fuente": "Los Andes (GN)",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.94,
+   "score": 15.4,
    "medios": [
-    "Los Andes"
+    "Diario UNO",
+    "Los Andes",
+    "Revista Entorno Económico"
    ]
   },
   {
-   "titulo": "Genneia inauguró otro parque solar en Mendoza, que le dará energía renovable a la minería de cobre",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ2xlQWFSOFhtMzc2YkZJVUl0QXJLdzVmWjIwWXROVERwTFJtN3JodjFrNFNrbVJhV0kyTS1DOEpEN1lzVlBvNUlTdlBQaWxwRmZJNGptS0dwa2M0Mk5fNGpIS2tCcERIaUxKTXQxV3E2OHNzT05JSlhmUWVza245YTluUS1Ba3diZVpMWDZoLWdpVThMbF9NVS1WaGc1elc1Uk9Rd0hwWjR2V3VqdHhKdjhIQXdXbFZSSVBLZ1NoVXdwSGo0T0pUdk1udlNPUdIB0wFBVV95cUxNeWZHelFoUmQzX2JEcVM5NTc2SlJKUUJlcW5HSFA3ejhwaEc1ZXBVX1lnX0UxMUJCNjhnbldWRDVEWFhmQzEzUVZoQ2x4UzB0SWxlSU1uRUtsaE5WdkJWemRlcElTajNxQjVkczI2eE1mZ3NVc3YtZTJCZVBsRmxrdzhCMVVrUU11UHVTMURqNzJvak9NNXg4WHFnQVd1Y3lGN0M2R3dxZjhsVDRobFdJU2ZnQ0JvU2FGLWFVbmQ5Y2g1b19mRUd2QTRuRUFiRVQzYU1R?oc=5",
-   "fecha": "2026-12-03T14:06:05-03:00",
-   "resumen": "Genneia inauguró otro parque solar en Mendoza, que le dará energía renovable a la minería de cobre    Clarin.com",
-   "medio": "Clarin.com",
-   "fuente": "Clarín",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 6.69,
+   "titulo": "La industria argentina tuvo la quinta peor caída del mundo desde 2023",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDg2aVNVRWhkWnlzMDFwUE9HUmo1S1R4Z21lZnlNUzFybUV4ZElhS0oxUHBMMkRlRnd2TXhTZllUZlVoQWMzMmJaeWFzUVFmU3dZeDZyOUhrZ2swV1c4QzJrNFdMMFRrMUh2WER5eEk4ME1xNjF1X3k2emJWN2lQWGczRWswZWs3SjI5T0ZNZTA5ODlmSmRKTkpzWTFEQV9oMVFta2VB?oc=5",
+   "fecha": "2026-12-04T11:52:20-03:00",
+   "resumen": "La industria argentina tuvo la quinta peor caída del mundo desde 2023    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 13.09,
    "medios": [
-    "Clarin.com"
+    "Diario El Sol Mendoza",
+    "Infobae",
+    "La Gaceta",
+    "Página|12"
+   ]
+  },
+  {
+   "titulo": "Moody’s calificó la deuda de Godoy Cruz y analizó la capacidad de pago del municipio",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbnE4QTRKTlBrYkZ4cEJBZDljblNncUNIdjFYRnU5QURVZmZQNmZISnBqbnV4MWsyVlNNNi1ral9mb3ZSREh5VEdsU2JXUE9NRFhJMFNDUHdNZjE1eVJIRVp3X2RrUE53VVYzalhzeWxEZUZrZ3REcHQzSEw2NG9VT1FiaDJXclVuSEhTWUFHUnR1ZkdqS2JDTWRPVk5JamVmbUcwblpocXJ1ZGROQkVQcFZDYURSenI0?oc=5",
+   "fecha": "2026-12-04T12:36:17-03:00",
+   "resumen": "Moody’s calificó la deuda de Godoy Cruz y analizó la capacidad de pago del municipio    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 11.14,
+   "medios": [
+    "Diario El Sol Mendoza"
    ]
   }
  ],
@@ -126,31 +130,58 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 17.67,
+   "score": 11.02,
    "medios": [
     "19640 Noticias",
     "Diario 3",
-    "El Liberal",
     "MendoVoz",
     "Nueva Ciudad",
     "el1.com.ar"
    ]
   },
   {
-   "titulo": "Los datos de la pobreza en la Argentina: el Gobierno cuestionó la medición de la UCA y ratificó la metodología del Indec",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0E5SUNIMUgxUTAzd21lb21ObGoxNlBYY0Y1X1NmRHdOTWt3TmRIcGV5UGlLaWtMdTJuRWxOQ0pzVTZXTUc3M3B0Q1FhcUdIRGJHdzlBR3BReUZaS0RreXhWWlFIb0FDbnd5c3RSa09WZWYyckNDdE5MZnhvM3hBVms1TC0xZXVnMnVleTU1MEJzUmJwdS1YMWVzQy1ESklndnpsNEs2bV9JeWhxcU1mNUpYYzRqbXNsOWFZZS01SEh6Q3pyWV9Da2w5MEFUcS0zZzh5V2RzclhIRHRla2xJVnVDZ1R4YV9udEZ5RWx6clh3Zjl3RWpF0gGSAkFVX3lxTE90YUE1VkpxZkgwT1FqUVBuWXMyRXpiZGxhYnpFaTVkUUowNWx5UEZXSmpmRkx5RTlQQW85Z1AzYUFXS2xZbTY5bDJaSEJPYVNiNWJKWWxzRFl2UmdJeXRPRnVOdVBVV0ZEbktGRVVpdkFzNktNNEVyaU9VSk0tal9NemtHTjM1LVpuMzZsRHBJY19NN2JFd251UE5MNV9HaGs2Umd6bExyOHloc0VWcWlheXgtY3RtQjItMGs1NDBhNEUyQWRxejljQ1JDeFJqNDF2ZkFyd0RQVmhTeVZGSnlxNWl2OEtoQVdDUUZOdV96RW1XamFOQktSaE5QUzV6TUMxdWlqVk1SVU85Z2VNRDNQNlE?oc=5",
-   "fecha": "2026-12-03T18:52:00-03:00",
-   "resumen": "Los datos de la pobreza en la Argentina: el Gobierno cuestionó la medición de la UCA y ratificó la metodología del Indec    Infobae",
-   "medio": "Infobae",
+   "titulo": "UCA cuestionó a Pettovello por las cifras de pobreza del Indec",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUnJVQnpBWXN1REZqcFU1X2lPYU9HaUZmOXZLcFAtY3FLNFFYYlR2S1JLMGhaSkRjVVdEWUt3SjBqbnVSc0ZGYXJEMzFlN0VTSEFfY3d1dlVXbUkzd1pLU1hKWHpnT2cza1FKdWZNRzhBbEZJVXN1RmliRzVlcjN3Nks1b1JFbzl6bWNORWNvYnZSa0VvcjFKcWJLYWtNVUZxejdVc2VfdTVzZw?oc=5",
+   "fecha": "2026-12-04T13:00:05-03:00",
+   "resumen": "UCA cuestionó a Pettovello por las cifras de pobreza del Indec    Impacto Castex",
+   "medio": "Impacto Castex",
    "fuente": "INDEC/BCRA (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 12.34,
+   "score": 9.94,
    "medios": [
-    "0221",
-    "Diario El Sol Mendoza",
-    "HolaSalta Noticias",
+    "Impacto Castex",
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "El Banco Central publica el REM de noviembre 2026: qué esperan los analistas para la inflación y el dólar",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0lYRGN2TzR5NXR6d3BuaTZZZkVxeE43d0NzY0lSNVNmSHdCSXU0dVEzWF84Tm50QWE5QnFhTlFLa25qeVpkMk1xY2h3aExPaFhOV0Qtc1NXVmxTWXYxWHNsV3ZQNzVUblNjSkRIOHl1Q2NVaDVGNkg3SFp6bHE4TDRwYkNfbE9iR1FoWURVZmNvOTFNSzBHeFhBQjVBWFpDRGRIQjlPUUh0N3BPdzBtNkoxYk1ETWVwTnVleTQ4M213V01Wa21QMXRBeDlmRm12aHFpY2kyYlZoM3FrRkFwOWJqVlPSAewBQVVfeXFMTTlPakxDNko5LTB3YlRWWGxlRXBuLW1CSHlseGxoa1Q4Zi15WElIMWh5UEpHSG1mRDNpa1hqWDBWWDk5TkR5ai0ycV9rd3BvN3V2YWJIUjlJXzg3UXJ3TVVHVUc2MjZSakU3THh3WFdNTy1OVm5aNW1XUmJtU1ZXMlZLYXN0Y0hxVnJMREh2ZFh0VWY2QnlJbkJQY3ZQMVY5TENtZnR1NUFjVG9lN0JOVlpvbHRQZlBWcDhQQXdZLWg4ZWpJQUNlcDM1WDRoWTlpVjlKMUFiZ2VNUnFldlViV2txRFVXTnlGYUlEckI?oc=5",
+   "fecha": "2026-12-04T10:15:06-03:00",
+   "resumen": "El Banco Central publica el REM de noviembre 2026: qué esperan los analistas para la inflación y el dólar    Diario Río Negro",
+   "medio": "Diario Río Negro",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 7.95,
+   "medios": [
+    "Diario Río Negro"
+   ]
+  },
+  {
+   "titulo": "Con el dólar estable, el riesgo país arrancó la jornada en baja y se aleja de los 1.000 puntos",
+   "url": "https://www.infobae.com/economia/2026/12/04/con-el-dolar-estable-el-riesgo-pais-arranco-la-jornada-en-baja-y-se-aleja-de-los-1000-puntos/",
+   "fecha": "2026-12-04T13:34:36-03:00",
+   "resumen": "Las acciones locales perdían impulso mientras los bonos mostraban mejoras. Las compras semanales del Banco Central y el retroceso internacional del petróleo completan el panorama",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 7.68,
+   "medios": [
     "Infobae"
    ]
   },
@@ -164,43 +195,11 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 10.39,
+   "score": 7.42,
    "medios": [
     "Border Periodismo",
     "Diario Huarpe",
     "Diario de Cuyo"
-   ]
-  },
-  {
-   "titulo": "Pettovello cuestionó el dato de la pobreza de la UCA y revindicó las estadísticas del INDEC",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN0NnaGdEVWJCSWE3QjdWbW5yUVFPdlE3X0dfNFIwLXlsRW5MMzQ1MUVNWUMtUnRCWEtLc3lhV3JLbTF1VFRpNVhpU1pudjlYSVVRZDNqYUFFZWpDZWtDUnBTTzVhQzM2TlBodVQ3di1hZ3JYYjlINm5qWExONXpZZWZyTHE4VFlZS2RkWFg1S0E5QWZJYWVzRjlnbXRTOEhBTnNySFZFTF9YUDhSNDFKVERQY3JQTUNGTVFDay1lVWtJN2p4NDk5VUxHMXVQQlZQMF83QnNkRnpJZmVobTJNNTFR?oc=5",
-   "fecha": "2026-12-03T19:04:02-03:00",
-   "resumen": "Pettovello cuestionó el dato de la pobreza de la UCA y revindicó las estadísticas del INDEC    Flipr.news",
-   "medio": "Flipr.news",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 10.16,
-   "medios": [
-    "Ambito",
-    "Flipr.news",
-    "NoticiasNet"
-   ]
-  },
-  {
-   "titulo": "Inflación, dólar y PBI: los gurúes de la city renuevan pronósticos para 2026 y 2027 en medio de la presión cambiaria",
-   "url": "https://www.ambito.com/economia/inflacion-dolar-y-pbi-los-gurues-la-city-renuevan-pronosticos-2026-y-2027-medio-la-presion-cambiaria-n6352415",
-   "fecha": "2026-12-04T00:00:00-03:00",
-   "resumen": "El Banco Central difundirá este viernes el REM de noviembre. Tras la suba del 5% del dólar oficial durante el último mes, la atención estará puesta en las nuevas proyecciones cambiarias, la dinámica de los precios y las perspectivas del PBI para los próximos meses.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 8.66,
-   "medios": [
-    "Ámbito"
    ]
   }
  ],
@@ -213,22 +212,22 @@
   {
    "fuente": "Los Andes (GN)",
    "ok": true,
-   "notas": 68
+   "notas": 64
   },
   {
    "fuente": "MDZ",
    "ok": true,
-   "notas": 56
+   "notas": 80
   },
   {
    "fuente": "Diario Uno",
    "ok": true,
-   "notas": 39
+   "notas": 44
   },
   {
    "fuente": "El Sol",
    "ok": true,
-   "notas": 10
+   "notas": 16
   },
   {
    "fuente": "Unidiversidad",
@@ -243,42 +242,42 @@
   {
    "fuente": "Ámbito",
    "ok": true,
-   "notas": 24
+   "notas": 20
   },
   {
    "fuente": "Infobae",
    "ok": true,
-   "notas": 52
+   "notas": 62
   },
   {
    "fuente": "La Nación",
    "ok": true,
-   "notas": 66
+   "notas": 70
   },
   {
    "fuente": "Clarín",
    "ok": true,
-   "notas": 59
+   "notas": 85
   },
   {
    "fuente": "El Cronista",
    "ok": true,
-   "notas": 65
+   "notas": 97
   },
   {
    "fuente": "Página/12",
    "ok": true,
-   "notas": 74
+   "notas": 66
   },
   {
    "fuente": "Google News economía argentina",
    "ok": true,
-   "notas": 35
+   "notas": 24
   },
   {
    "fuente": "Google News Mendoza economía",
    "ok": true,
-   "notas": 36
+   "notas": 69
   },
   {
    "fuente": "DEIE Mendoza",
@@ -298,7 +297,7 @@
   {
    "fuente": "INDEC Cuyo (GN)",
    "ok": true,
-   "notas": 24
+   "notas": 28
   },
   {
    "fuente": "BCRA",
@@ -318,52 +317,47 @@
   {
    "fuente": "INDEC/BCRA (GN)",
    "ok": true,
-   "notas": 91
+   "notas": 85
   }
  ],
  "candidatas_mendoza": [
   {
-   "titulo": "El Gobierno cuestionó el informe de pobreza de la UCA y defendió los datos del INDEC",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHBRM2JNeU5VdVVkc01BWWNrckI0Z0FOZ2pDS1lURGE4aTVSbVVWQ1IwZGVKekdNTXZVMWZlRVNlS2hxeUxjZ1lUQ1VDbjY2RWJ4OVZVSDR3MndYUWhPR0NRTzVZRktsc2NUMDlFWlgybkxiZFJ2czFyeERjWUlwSkFfNXctTE0?oc=5",
-   "fecha": "2026-12-03T09:55:21-03:00",
-   "resumen": "El Gobierno cuestionó el informe de pobreza de la UCA y defendió los datos del INDEC    617 News",
-   "medio": "617 News",
+   "titulo": "Pettovello cuestionó el informe de pobreza de la UCA y defendió las cifras del INDEC",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWVRVFJxekR6OEFfc09RTGZ3dWoySGRYR09XelNXb3lLdzBMLUZCUXZSS1JmelFqNmFoVWN0Z3NtNU44MmQ1Ti11TkJWTjAtel9wTzA0VHNISWh6bVh5R1BHcWJNNktrQ3RaaHVCcUhlQWh6NzBTT3ljd2RMQWhBTHRoX2dDUmhkc19iQzZ6VGVkM3B3a3dUUGpsdnpjZGJLUWpFSGlWOUg0cXcxS1ctRXZB0gG3AUFVX3lxTE9ra0xTcFg5cFZRWU9ZLWhLdkpzdHdnZVFya2JQN2UxanN6NGc5X3ZzUW03bGNLS1JpeWpOSGtWVWVTYmNsOVdWb0g3OXFQY0V5NlFXSlRDMV9RdDNSSms2MmUzNFFoVEtnMndscFVMUEhvQmhkOXJLR28wNjZ4Tmd1NE5mcy1TMVVTaWpJNzEzc0VyaWtFdkVUNTZaZ3REaEkwcnlxSDRvNDR4TVB1UFlXNkNzZnZSSQ?oc=5",
+   "fecha": "2026-12-03T12:00:00-03:00",
+   "resumen": "Pettovello cuestionó el informe de pobreza de la UCA y defendió las cifras del INDEC    Diario Mendoza",
+   "medio": "Diario Mendoza",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 33.45,
+   "score": 36.72,
    "medios": [
     "19640 Noticias",
     "617 News",
     "A24.com",
-    "Agencia Noticias Argentinas",
     "Alerta Urbana",
-    "Cadena 3 Argentina",
     "DataChaco",
     "Diario Mendoza",
-    "Diario TAG",
     "Diario UNO",
+    "El Argentino Diario",
     "El Eco",
+    "El Editor Platense",
     "El Intransigente",
-    "El Ocho",
     "Flipr.news",
     "HOY ROJAS",
-    "La Gaceta",
+    "La 97.1 Radio Tucumán",
     "Lmneuquen.com",
     "MDZ Online",
+    "Memo.com.ar",
+    "Mendoza Post",
     "MinutoUno",
-    "Misiones Cuatro",
-    "Nexofin",
     "QZ | Noticias",
     "Que Pasa Salta",
-    "Radio Mitre",
     "Rosario Nuestro",
     "Rosario la Ciudad",
-    "Somos Jujuy",
     "Somos Pymes",
-    "https://www.noticiero9.com.ar/",
-    "laGacetaOnline"
+    "https://www.noticiero9.com.ar/"
    ]
   },
   {
@@ -376,96 +370,88 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 21.73,
+   "score": 16.2,
    "medios": [
     "ADNSUR",
-    "BAE Negocios",
     "Canal26",
     "Crónica",
     "Diario Chaco",
+    "Diario TAG",
     "Diario de Cuyo",
     "El Liberal",
+    "El Ocho",
     "Filo News",
     "Flipr.news",
+    "La Gaceta",
     "Mnews",
-    "https://www.diarioya.ar/"
+    "Radio Mitre",
+    "Somos Jujuy",
+    "TN"
    ]
   },
   {
-   "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este viernes 4 de diciembre de 2026",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUhUQmRpR2FJc1YwclFud3pteGxLYktYNVJGMjdkWFpTSFRzTzdMSElGb2ZFTEFVc0xpY0lxbnVvLUZQakpzX0R6QktqY0hMc2JYeWNTZEROeEtIOGlMamJyb1NpXzdlamt4TWh3YUVjR2FEMTB4ZFFkVWJPX1lpUzVuOVIwcHRIbGgzVk03Mm1ydk1LcHBndllCTWdMS3ZwU3FLeWJwbVVNamltVzNxaHBDMGctNjBLWXpvUnljeU7SAcYBQVVfeXFMTUpTX0FKajRRMVNnRUstZUNoaXRNWkRXbUo0amE2Vi0xR2p0allNRVlvdG54Qlp6bWFYRklnN3pQT3VBcmhBdzAyZVd6ZkZJaDlydEJsd1BtV0szZThzQmJnRUZGMVlVanBPVFJDN196M0RMamhvdElnREIweXBtSDF0dXl3T1RRWFJneUJGTGFnZ0xVZkYzUVZSQTZldUwwQ3g2TUhRV3BaSkdUaWtsWUEwS2tUdGhwQ3N6bVhnS055VFdBWmlR?oc=5",
-   "fecha": "2026-12-04T00:00:00-03:00",
-   "resumen": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este viernes 4 de diciembre de 2026    Sitio Andino",
-   "medio": "Sitio Andino",
+   "titulo": "Encuentro anual de FEM: empresarios impulsan un fondo de regalías para financiar a las pymes en Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNGJzeXc0Vl82MU93QXZDQWVUb09mUGlNZk1hSXNCa0ZvVzlya3RiNUFCbnZLdjYzUkdEcHh0dHk4MF9qTVZHYjlIZmdvT29MSi0zWWItNkVmZXBhREhKMTU3ZnVzV0FkdGNIZW9RaWVtVS1HOUs1WlBzZkRrdFo0VDZKZkNjYnZxeW9vTUlESk1aSHFSekViUVZ1bmtTd0JoQnV4Z0ZzQzNZa3NQM1BGUUJfOUd5MzNsWDJpczEtdEpOWEpvXzlVRUZaXzlSUWNTVGplY3ZzeUc5N1k?oc=5",
+   "fecha": "2026-12-04T13:50:00-03:00",
+   "resumen": "Encuentro anual de FEM: empresarios impulsan un fondo de regalías para financiar a las pymes en Mendoza    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 15.4,
+   "medios": [
+    "Diario UNO",
+    "Los Andes",
+    "Revista Entorno Económico"
+   ]
+  },
+  {
+   "titulo": "La industria argentina tuvo la quinta peor caída del mundo desde 2023",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDg2aVNVRWhkWnlzMDFwUE9HUmo1S1R4Z21lZnlNUzFybUV4ZElhS0oxUHBMMkRlRnd2TXhTZllUZlVoQWMzMmJaeWFzUVFmU3dZeDZyOUhrZ2swV1c4QzJrNFdMMFRrMUh2WER5eEk4ME1xNjF1X3k2emJWN2lQWGczRWswZWs3SjI5T0ZNZTA5ODlmSmRKTkpzWTFEQV9oMVFta2VB?oc=5",
+   "fecha": "2026-12-04T11:52:20-03:00",
+   "resumen": "La industria argentina tuvo la quinta peor caída del mundo desde 2023    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 13.09,
+   "medios": [
+    "Diario El Sol Mendoza",
+    "Infobae",
+    "La Gaceta",
+    "Página|12"
+   ]
+  },
+  {
+   "titulo": "Moody’s calificó la deuda de Godoy Cruz y analizó la capacidad de pago del municipio",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbnE4QTRKTlBrYkZ4cEJBZDljblNncUNIdjFYRnU5QURVZmZQNmZISnBqbnV4MWsyVlNNNi1ral9mb3ZSREh5VEdsU2JXUE9NRFhJMFNDUHdNZjE1eVJIRVp3X2RrUE53VVYzalhzeWxEZUZrZ3REcHQzSEw2NG9VT1FiaDJXclVuSEhTWUFHUnR1ZkdqS2JDTWRPVk5JamVmbUcwblpocXJ1ZGROQkVQcFZDYURSenI0?oc=5",
+   "fecha": "2026-12-04T12:36:17-03:00",
+   "resumen": "Moody’s calificó la deuda de Godoy Cruz y analizó la capacidad de pago del municipio    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 11.14,
+   "medios": [
+    "Diario El Sol Mendoza"
+   ]
+  },
+  {
+   "titulo": "El crédito al consumo anotó una nueva baja en noviembre",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGtoWTRtX0xaRWF4YWtlNlJRU25SQkRZNGd4N1c4OTJndnpuc1hSTGd6YXR1RkZFQkZadEhVTEc0ODFrTFBtZ05IdlB5eDA4OXJ2SUNRdWI3Nl85M2ZFVGpSelo0UDlXSVFGZHYyNHVBaUk2NHNPa0hueWlKNFVQenJJZ3lYSlJvLWJKX3lXd2IzNzZsMFBKZtIBkgFBVV95cUxQa05Ld2RpdnF1N3d1UWZkdHlpNlYzb19XSW1zcG5WWmQxT0VlXzhXdWhUQWZTX1ZJV19saGxBNGMyelc2bjZnVjJzTlRSWFo4LUFSWlh1Qi1JbHE0cE1zS2dmd09uMXQ5MGFiLUJBOVh4dnZoYTg0YmNualloTDdaQy04QV9pUnItOVlHd193QjNRZw?oc=5",
+   "fecha": "2026-12-04T08:35:34-03:00",
+   "resumen": "El crédito al consumo anotó una nueva baja en noviembre    Diario Mendoza Today",
+   "medio": "Diario Mendoza Today",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 16.08,
+   "score": 10.77,
    "medios": [
-    "Clarin.com",
-    "Clarín",
-    "El Cronista",
-    "Infocampo",
-    "La Nación",
-    "Sitio Andino"
-   ]
-  },
-  {
-   "titulo": "El Gobierno cuestionó el dato de pobreza de la UCA, el más alto desde 2022 (mobile)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVGc3bUhpbnF4T1F0SF9wRlFTZE9ZWm9ya1FLLWM5VHJpaG9yYmRmVDg4UVgwSnpjbEF5T3pPWWNDU3FlU3dmT010WUZtVGh2ZlZLZW1Ib0pZMXFSNG1PUlAwcXJRWS1POXpHM1dPYUJtc21SSjB6ekRYVHJiUS11MnNtb0wxNU9FS1RkbmdCTjFEYXg2UUd3SXl1bVZnSWRRZTNCOUE3b21ORVpZYU1IMVViUEtkdmVIQ0RRWnAxUlg?oc=5",
-   "fecha": "2026-12-03T10:54:14-03:00",
-   "resumen": "El Gobierno cuestionó el dato de pobreza de la UCA, el más alto desde 2022 (mobile)    Mendoza 24",
-   "medio": "Mendoza 24",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 14.26,
-   "medios": [
-    "Enfoque Misiones",
-    "La Nación",
-    "Mendoza 24",
-    "Mendoza Post",
-    "Radio 3 Cadena Patagonia",
-    "qpasó"
-   ]
-  },
-  {
-   "titulo": "Pobreza: el Gobierno volvió a cruzar a la UCA y sumó argumentos para defender la medición del Indec",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2pkT29CM1JfYUluUDNiQ0tqWWI4Y1BhU0JJRWZRQ1AySTdvWnlhdlFkVWNJanlUcHBlVTIxSThQUG9CbUVxT3RpbUQzT0QwZzNNeUR3R1JWN1Yzc3FCNmpid2hDcUVkTThsbng0aUZLcEt5MHQtUWt1X3lpb0ZyNGNGUE96V0RZVUIzVFI5UlJmeXM2UE1qMVptcVBKdnMzNUNfU05LTm5KM1B5RmdybTNsRG56RlhZMGJUaG1nWWRjUVVOb1hCYVBXWVdmQ3BUcmNueFJ3?oc=5",
-   "fecha": "2026-12-03T19:49:48-03:00",
-   "resumen": "Pobreza: el Gobierno volvió a cruzar a la UCA y sumó argumentos para defender la medición del Indec    Diario de Cuyo",
-   "medio": "Diario de Cuyo",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 13.86,
-   "medios": [
-    "Border Periodismo",
-    "Diario Huarpe",
-    "Diario de Cuyo"
-   ]
-  },
-  {
-   "titulo": "El Gobierno ratificó al INDEC como única fuente oficial para medir la pobreza",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1cwZ3RobGN2clIwQXVKV0FjaUxmS1JwNGRpUFdFaGowMVloTV8zU1RzeEdoOFpPeXBFNnJLb3l1RmswNmVnS0JBNE9FejhKMVJPdk5jQkF0QzJXVGRsVHRQVEc0RlhnaHJZaUYybkVjRDl2VTFOWG16eFV0YmxGVGI3VHliSFNpcGEtUUp6MmM1c2xJUWJKSkxSdk5JTVVSS3V5SEpsQmJhems1S3ZIR2RDSVItRjJ4YV9wN3RwQmhoUk5GVXZ0a2hqcHh5MGdkdU5wWndoQVp5b3RHYl84?oc=5",
-   "fecha": "2026-12-03T20:30:00-03:00",
-   "resumen": "El Gobierno ratificó al INDEC como única fuente oficial para medir la pobreza    MendoVoz",
-   "medio": "MendoVoz",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 13.25,
-   "medios": [
-    "19640 Noticias",
-    "Diario 3",
-    "El Liberal",
-    "MendoVoz",
-    "Nueva Ciudad",
-    "el1.com.ar"
+    "Diario Mendoza Today"
    ]
   },
   {
@@ -478,43 +464,162 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 12.32,
+   "score": 10.04,
    "medios": [
     "A24.com",
+    "Diario El Día de La Plata",
     "El Litoral",
     "Mendoza Post"
    ]
   },
   {
-   "titulo": "La UCA ubicó la pobreza en el 43,4% y Pettovello defendió la medición del INDEC",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb29HTURCTk9XTVMtbzdEWTc0RVRUUFdrYmF2cmcyaXZfU3RjN1NLN212RjVrZ1JuT3EyQnNSZ0EwenlyZ2pCOVlFcFEtQXM2eGVMMUVwTEhHbGlBNnU3UkloX2JJdlJjajRsYjE3cW96V0dMTlpsbzBFLVNhejJRTjl3VndLejRqel9kSk1HcG1lUWFtSDRreS1uZjdFa1BHR0o5YXItdXAydndXY2dZNThB0gGyAUFVX3lxTFBvb0dNREJOT1dNUy1vN0RZNzRFVFRQV2tiYXZyZzJpdl9TdGM3U0s3bXZGNWtnUm5PcTJCc1JnQTB6eXJnakI5WUVwUS1BczZ4ZUwxRXBMSEdsaUE2dTdSSWhfYkl2UmNqNGxiMTdxb3pXR0xOWmxvMEUtU2F6MlFOOXdWd0t6NGp6X2RKTUdwbWVRYW1INGt5LW5mN0VrUEdHSjlhci11cDJ2d1djZ1k1OEE?oc=5",
-   "fecha": "2026-12-03T09:25:25-03:00",
-   "resumen": "La UCA ubicó la pobreza en el 43,4% y Pettovello defendió la medición del INDEC    Mendoza Post",
+   "titulo": "Pobreza: el Gobierno volvió a cruzar a la UCA y sumó argumentos para defender la medición del Indec",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2pkT29CM1JfYUluUDNiQ0tqWWI4Y1BhU0JJRWZRQ1AySTdvWnlhdlFkVWNJanlUcHBlVTIxSThQUG9CbUVxT3RpbUQzT0QwZzNNeUR3R1JWN1Yzc3FCNmpid2hDcUVkTThsbng0aUZLcEt5MHQtUWt1X3lpb0ZyNGNGUE96V0RZVUIzVFI5UlJmeXM2UE1qMVptcVBKdnMzNUNfU05LTm5KM1B5RmdybTNsRG56RlhZMGJUaG1nWWRjUVVOb1hCYVBXWVdmQ3BUcmNueFJ3?oc=5",
+   "fecha": "2026-12-03T19:49:48-03:00",
+   "resumen": "Pobreza: el Gobierno volvió a cruzar a la UCA y sumó argumentos para defender la medición del Indec    Diario de Cuyo",
+   "medio": "Diario de Cuyo",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 9.89,
+   "medios": [
+    "Border Periodismo",
+    "Diario Huarpe",
+    "Diario de Cuyo"
+   ]
+  },
+  {
+   "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este viernes 4 de diciembre de 2026",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUhUQmRpR2FJc1YwclFud3pteGxLYktYNVJGMjdkWFpTSFRzTzdMSElGb2ZFTEFVc0xpY0lxbnVvLUZQakpzX0R6QktqY0hMc2JYeWNTZEROeEtIOGlMamJyb1NpXzdlamt4TWh3YUVjR2FEMTB4ZFFkVWJPX1lpUzVuOVIwcHRIbGgzVk03Mm1ydk1LcHBndllCTWdMS3ZwU3FLeWJwbVVNamltVzNxaHBDMGctNjBLWXpvUnljeU7SAcYBQVVfeXFMTUpTX0FKajRRMVNnRUstZUNoaXRNWkRXbUo0amE2Vi0xR2p0allNRVlvdG54Qlp6bWFYRklnN3pQT3VBcmhBdzAyZVd6ZkZJaDlydEJsd1BtV0szZThzQmJnRUZGMVlVanBPVFJDN196M0RMamhvdElnREIweXBtSDF0dXl3T1RRWFJneUJGTGFnZ0xVZkYzUVZSQTZldUwwQ3g2TUhRV3BaSkdUaWtsWUEwS2tUdGhwQ3N6bVhnS055VFdBWmlR?oc=5",
+   "fecha": "2026-12-04T00:00:00-03:00",
+   "resumen": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este viernes 4 de diciembre de 2026    Sitio Andino",
+   "medio": "Sitio Andino",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 9.33,
+   "medios": [
+    "Clarin.com",
+    "El Cronista",
+    "La Nación",
+    "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "El Gobierno creó un organismo para calcular cuánto pesan los impuestos en los precios",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGZXdTFacEY2d2htUEdCN1FFQkUzWGllY1RUV2JPcG9OTHgzZDVNa1Ezd1B1bDJrQWF5aVo2Q0ZfU0RrUGhtTENMZTNIZXg5MnhuS21UMmhfTHlFY3RMUmFRaXpjYnNjbDc5UGpPdnB3R1N1YjFFRmhjamN6WDduRUNuT3JUcGZxd2FVckxJUlhHZ3JKY2ZLdk1VUkF5TjlhZ1d1NnROM1NzdEFNV2l0YXBZbWZjNjE1Wm00?oc=5",
+   "fecha": "2026-12-04T11:14:14-03:00",
+   "resumen": "El Gobierno creó un organismo para calcular cuánto pesan los impuestos en los precios    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 9.2,
+   "medios": [
+    "Clarin.com",
+    "Diario El Sol Mendoza"
+   ]
+  },
+  {
+   "titulo": "El Gobierno ratificó al INDEC como única fuente oficial para medir la pobreza",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1cwZ3RobGN2clIwQXVKV0FjaUxmS1JwNGRpUFdFaGowMVloTV8zU1RzeEdoOFpPeXBFNnJLb3l1RmswNmVnS0JBNE9FejhKMVJPdk5jQkF0QzJXVGRsVHRQVEc0RlhnaHJZaUYybkVjRDl2VTFOWG16eFV0YmxGVGI3VHliSFNpcGEtUUp6MmM1c2xJUWJKSkxSdk5JTVVSS3V5SEpsQmJhems1S3ZIR2RDSVItRjJ4YV9wN3RwQmhoUk5GVXZ0a2hqcHh5MGdkdU5wWndoQVp5b3RHYl84?oc=5",
+   "fecha": "2026-12-03T20:30:00-03:00",
+   "resumen": "El Gobierno ratificó al INDEC como única fuente oficial para medir la pobreza    MendoVoz",
+   "medio": "MendoVoz",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 8.47,
+   "medios": [
+    "19640 Noticias",
+    "Diario 3",
+    "MendoVoz",
+    "Nueva Ciudad",
+    "el1.com.ar"
+   ]
+  },
+  {
+   "titulo": "El plan de Cornejo para transformar las regalías mineras y petroleras en nuevas inversiones para Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2dkd3BtQ2NIWWRnSXlKZUREZ2dKWGJIS2dqNXc1dEhvVzlpc3JaeDI5dmY5Z1VZbmw1SVFZMVB2RDJLWTJPRHhTSDhBVlpTaERTU2lVQVh0UTNOVUdHYkREY2x0UDU5UXBrbnVsYUExT2ZYTmdoTmlpZVBULUpaSDA2YmJhbDhYd2o5ZWRSMVRrUURHbzFmRGtwdEhMZ3poQnltbXpmX2ljRkRQMF9oSjZMOThOdEZTdExqMlFpSG1xcF83eHJ2aW9RRHJEZHBJT1VB0gHYAUFVX3lxTE50UnNwQ0ZaZDhCcm9tVjhFQXBBX09LUjE3em5ERG1LYUltdnBTNDBIZEY5YzNpMU5qbHhlZllHY0hhQ0VGUHkyWTlsWVdMMEVKcWp6VnJqM3hxNUkzYXd6eGd6S2pxOGhlNXJFbzV2b0xibHVTNFJoUlBXeW5YejhXb2tILS1FNkwzNVdZeU5QRzk4NkRUNk04VG4xQ0pzM2UxeXJqVjY1X190S0Q2Yi1iR2Y4WHFxcHhoNXc0bTduRkpCWXFmYlVhLUtGN3FmbGNDbjh2bVJLTw?oc=5",
+   "fecha": "2026-12-04T09:30:00-03:00",
+   "resumen": "El plan de Cornejo para transformar las regalías mineras y petroleras en nuevas inversiones para Mendoza    Sitio Andino",
+   "medio": "Sitio Andino",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 8.23,
+   "medios": [
+    "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "Mendoza reinvertirá regalías mineras en la reconversión de pymes y unidades productivas en crisis",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2lpckN1R3dVNW4zR2pjRUVkZ3MyZ0V5RHctV205Q1VST1hGaFA4ZU1yLTJpRzYtcVpsU19ZNVhSVHpzM21WclR6X3JNQnNUTXdGdDV4cnJSMHFjRndZX2xJZ0hySmFRTldUSy1Nb0NKeDlMU2lTZUNtYktBWncxd1ZmV01RMFZ2cjNpSk50NVZyYWp2Uy0tLWxQcjJYUF9UN1JIckhSTTR4RGM?oc=5",
+   "fecha": "2026-12-04T13:50:04-03:00",
+   "resumen": "Mendoza reinvertirá regalías mineras en la reconversión de pymes y unidades productivas en crisis    617 News",
+   "medio": "617 News",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 8.21,
+   "medios": [
+    "617 News"
+   ]
+  },
+  {
+   "titulo": "Pettovello cuestionó el dato de pobreza de la UCA",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHIxVjQxTURFNW9ibXF1RHVBcjNhRThoWG5MNWpFaVJndHA2M0lmM0FYN2MyS2ZsUW5ncDhmYmhFR0x1Mi1WcXZ2VjdpaWxoZEM4WHd5XzluMEt4cjNaT3NsX3JfaW5yejY5Z3MtVXp4T1JCNGVLbmI5LVNST0VkUWlWaGwxNjVfelNfWmVVZ9IBjwFBVV95cUxPMHIxVjQxTURFNW9ibXF1RHVBcjNhRThoWG5MNWpFaVJndHA2M0lmM0FYN2MyS2ZsUW5ncDhmYmhFR0x1Mi1WcXZ2VjdpaWxoZEM4WHd5XzluMEt4cjNaT3NsX3JfaW5yejY5Z3MtVXp4T1JCNGVLbmI5LVNST0VkUWlWaGwxNjVfelNfWmVVZw?oc=5",
+   "fecha": "2026-12-03T09:55:50-03:00",
+   "resumen": "Pettovello cuestionó el dato de pobreza de la UCA    Mendoza Post",
    "medio": "Mendoza Post",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 11.31,
+   "score": 8.11,
    "medios": [
-    "El Ágora Digital",
-    "Memo.com.ar",
-    "Mendoza Post"
+    "Enfoque Misiones",
+    "La Nación",
+    "Mendoza 24",
+    "Mendoza Post",
+    "Radio 3 Cadena Patagonia",
+    "qpasó"
    ]
   },
   {
-   "titulo": "Genneia inauguró en San Rafael un parque solar con una inversión de US$180 millones",
-   "url": "https://www.lanacion.com.ar/economia/genneia-inauguro-en-san-rafael-un-parque-solar-con-una-inversion-de-us180-millones-nid03122026/",
-   "fecha": "2026-12-03T18:45:06-03:00",
-   "resumen": "La compañía puso en marcha una nueva central fotovoltaica de 180 MW en el sur mendocino; la energía se destinará principalmente a grandes usuarios industriales",
-   "medio": "La Nación",
-   "fuente": "La Nación",
+   "titulo": "Qué tienen que saber las pymes sobre el FAL antes del 10 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkJaU2lVejZzR3VJV0VwbnZOWmVxclNIaHRUSTBOZmg4LTh4MXBDdFk1Y2FKNkVZX0VhemRQU3ZzQTZ1ZWw5OWMxY1hDWUZuZE9aTFVTNkR4NDN1VXVzdXc2RnRBNDdiWDNZS2x1S1A2enZTTTFvdVN1RXlNdTNUYVZTbFIzYjhsM3E2RjY1YUlwbGYyY0RXT29KQXBXczlTQ0ww0gGoAUFVX3lxTE0tUU1reEpvVXlMME0ySko4OFZmTDV3bkNlUmI4RURGcE4yb21YRnVpdEJpNUtlSW9Ec1dkVmlOaDRicGZtVnhILXg1UjZwa3pnbFhhTEsxSVVUQ3EzMVVQMHZKNlAyMFQ0Q09RSVYySlAyRVhmZ1p5UjF5TEkySEJXcDdMNUFSc0UwblUydG5fT1JMUnU0cmJTbmlyeFEzNlVLUVBWeHVXNw?oc=5",
+   "fecha": "2026-12-04T11:11:00-03:00",
+   "resumen": "Qué tienen que saber las pymes sobre el FAL antes del 10 de diciembre    Diario Mendoza",
+   "medio": "Diario Mendoza",
+   "fuente": "Google News Mendoza economía",
    "categoria": "nacional",
    "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 9.31,
+   "alcance": "mendoza",
+   "score": 7.69,
    "medios": [
-    "La Nación"
+    "Diario Mendoza"
+   ]
+  },
+  {
+   "titulo": "Insólito: La UCA admitió un error en el cálculo de pobreza con el que discutió contra el Indec",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVZzWmVGWGFMNUw0bjJTaWJveE5VaVhzSkxPRkJuTzhMSkZYU1BqRVd3bEI5a0lVWkZ5NzdPUkJsS1hkd21mZm4wVkxGMVRKSjR0eXBPV2ZRQThCd2RRVmE0N3BCTndPXzVjaU92RmdMWFRBWlgyc3BJWTNLdnY1bnNIQVJtbm1oYnUxbjhSalVjemloOW5zNmJVS3N5ZkJZY3BuNGh6VUFJM2FycENTZw?oc=5",
+   "fecha": "2026-12-04T13:39:56-03:00",
+   "resumen": "Insólito: La UCA admitió un error en el cálculo de pobreza con el que discutió contra el Indec    617 News",
+   "medio": "617 News",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 7.22,
+   "medios": [
+    "617 News"
    ]
   },
   {
@@ -527,7 +632,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 8.46,
+   "score": 5.98,
    "medios": [
     "Ambito",
     "Flipr.news",
@@ -535,18 +640,96 @@
    ]
   },
   {
-   "titulo": "En Aconcagua Radio: la UNCuyo y Defensa al Consumidor crean una oficina para auxiliar a mendocinos sobreendeudados",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcl9UdFJxMzg1T0pXT3Nkc0Vjei02NXpPYkZjSEFyYWt0SmJkRzc3aDZPeDZiWGxRdEhaZ09sUnBZZE1qalRtR2Z2QUljMUhVLTRfcWxPMDg5UXJSc0IzZjVkRHg1dXJlWGVON0pYTlVZSU5BRzJsYVdPQTlUNzI1ek8tVjJ2U0w2OUp0V0l3YWxOSEY5eFlBQlllSTVHZHBfamloWXR5dlFRRjdCS0tqWThNS1Q5cGE0andLV0p4UGJFWXlDRGMweHRXOGNuOU1DQkRhMGdDMjA2RElLUDBudHNRSTlGUVU?oc=5",
-   "fecha": "2026-12-03T11:49:00-03:00",
-   "resumen": "En Aconcagua Radio: la UNCuyo y Defensa al Consumidor crean una oficina para auxiliar a mendocinos sobreendeudados    Los Andes",
+   "titulo": "Cuándo se conoce el dato de inflación de noviembre de 2026: la fecha confirmada por el INDEC",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMF9mdER6azRuREJscldPSDdNZVJnNjZTUWJwRkljYksxVzRPcHU0SnpPaFBOR05NVldLeUY5eFVhYV9LMzJlbmNLV3QzSEJiSjQ1MDFnbWJYaUZLZmoxcUxMNWoySndxMmktSFhxZFVha2lJOGxiNVlYa1RIdDNPQ1RudmpWNmxyRjR1eG1rT01oZ3RRM2NxQUxscVFyZUdVOVRaQ2RsaFJ1OUMtVWl3TUlCdEhQTXVFQUVmcA?oc=5",
+   "fecha": "2026-12-04T06:01:49-03:00",
+   "resumen": "Cuándo se conoce el dato de inflación de noviembre de 2026: la fecha confirmada por el INDEC    Clarin.com",
+   "medio": "Clarin.com",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.89,
+   "medios": [
+    "Clarin.com"
+   ]
+  },
+  {
+   "titulo": "Según el INDEC, en Santa Cruz el consumo en supermercados cayó 9,4%",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHk5Rl84N3Zlb0MtVi1hcW5RMjVMNlJlVVU4SXN5MDN6NmdVb0JobmM1dmF3Wnc4TjBOM0lTRW9pa29YRW1pM3NoWlducnktc2xqcFJrVE5Mcy1CdFZJMElJMzhVMXl5Q3A4cEVncFlqQmlSN1BSYVVER2xTVWF3LUhIWVhURTRLV0dncl8zUzJ6dnZkREVxbGY1RGJkUldUam5RMDI2aVBWWmI5c3VJRnZkdGc5MnBpOHc?oc=5",
+   "fecha": "2026-12-04T13:00:55-03:00",
+   "resumen": "Según el INDEC, en Santa Cruz el consumo en supermercados cayó 9,4%    La Opinión Austral",
+   "medio": "La Opinión Austral",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.68,
+   "medios": [
+    "La Opinión Austral"
+   ]
+  },
+  {
+   "titulo": "Cambios en la tarifa de la luz en Mendoza: cuánto impactará en las facturas de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWN3Ql9fSm9EUklCaHlBRDEweXlXV1J3OFdDRS01MFlFX2ZxZzhQM3o1NGNEdEM2SjNNNDRTZGROWFQtdHhZVzZSS0U1WjdiS0E0NGh5dDJmdlpFdDdlUkR4ZDBRcWg5aDAxVjY4TVRyMlNPNU5ha0cyWEt2UFF1RUh6dEUzVk9RUnBvWHhZYmUtWGg1MlROdTRlQmZpNlc3SmM0Vld2bGo4ZUFTcV9JS1hJNy1GbUpJVm5RaVR4YTFBYmfSAcMBQVVfeXFMTnljd0JfX0pvRFJJQmh5QUQxMHl5V1dSdzhXQ0UtNTBZRV9mcWc4UDN6NTRjRHRDNkozTTQ0U2RkTlhULXR4WVc2UktFNVo3YktBNDRoeXQyZnZaRXQ3ZVJEeGQwUXFoOWgwMVY2OE1UcjJTTzVOYWtHMlhLdlBRdUVIenRFM1ZPUVJwb1h4WWJlLVhoNTJUTnU0ZUJmaTZXN0pjNFZXdmxqOGVBU3FfSUtYSTctRm1KSVZuUWlUeGExQWJn?oc=5",
+   "fecha": "2026-12-04T07:04:34-03:00",
+   "resumen": "Cambios en la tarifa de la luz en Mendoza: cuánto impactará en las facturas de diciembre    Mendoza Post",
+   "medio": "Mendoza Post",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 5.26,
+   "medios": [
+    "Mendoza Post"
+   ]
+  },
+  {
+   "titulo": "La OCDE recortó otra vez su pronóstico para la economía argentina: el PBI crecería solo 0,8% este año",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN3VpOE1tbjJDVmo1UEM3UXU1YWVQLXMtTzgzZGtBTlpHcXlTQ2NGVzhKMVlORzFNaWJveFJPRHJQdkNsSmJPcUItLWZMSnl3cm0xdllkd3VMbUNvSUZ2amxhYllHYlFGc3lkUjZFUW1KMTU5SjBMR1NxZmwwUEM2anJVbmZHdmdqTFJGeHpDOGkxeHQwQWxsY3pJTHluX2tjZmwxOFhXQVFJYTAyb1hsYkxzMnBzOE9KRTdIZlZxS0VsZXFwUlEtUzlQYkd0U05acU1jaUR3?oc=5",
+   "fecha": "2026-12-04T12:17:00-03:00",
+   "resumen": "La OCDE recortó otra vez su pronóstico para la economía argentina: el PBI crecería solo 0,8% este año    Los Andes",
    "medio": "Los Andes",
    "fuente": "Los Andes (GN)",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.94,
+   "score": 5.23,
    "medios": [
-    "Los Andes"
+    "LV12",
+    "Los Andes",
+    "TN"
+   ]
+  },
+  {
+   "titulo": "Cómo se mide la pobreza en Argentina: qué diferencias hay entre los indicadores de la UCA y el INDEC",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaHRpcmkxUUg4VHRWeEJnbkcxTkVGUGRFUVIzeHpJOEUyczAtSXNXVTJVSUVZYlFrMlUzWmtPWW8tdGRCSUpkalI5UDJlX3lXbllCWXVQLUdScWl3Q2hZRDE3d2xnZE9RRGtIR3VNQWxTRVR0WGNQLWlnb2xIbmlCR1U4M3k4NThiOTA4QkloU1Uwcl9fRExvMEFtT2tkM0d1SFJuX000NVJUdDJIMXY0QnY3T0Z2ZFhDdnFla0VLbDlIdnpHME9ZZ1Itcy1fRTRfX2c?oc=5",
+   "fecha": "2026-12-03T18:44:35-03:00",
+   "resumen": "Cómo se mide la pobreza en Argentina: qué diferencias hay entre los indicadores de la UCA y el INDEC    Chequeado",
+   "medio": "Chequeado",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.91,
+   "medios": [
+    "Chequeado",
+    "Sol Play 91.5"
+   ]
+  },
+  {
+   "titulo": "Final de la Primera B de la Liga Mendocina: Cicles Club Lavalle y Fray Luis Beltrán jugarán por el ascenso",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ19fRkNpQzRJME1QdlZncm9nVlA2M0draVBhSlQ1WjNVd1RxNUxlRnpnY3JFRGdkQ3h2T0UwVUZOMjZjMEEwZWNyOWFaNVlkSV96TURyQ29VV3VTUlZKazJCZThhWjU2NmcwT0tLTHZzWkltYTY3WGF3QXhER1c0b1luYmJERE8wZWxGSFlMOThTMlRkQXo4ZERQZnNqMmhBeEI5ckp4VWJYa0tUV2dwdjNzcWl3R0oxSGwtREgxUUwtSmxqZmhKWi1VNEhBYm05ZnBFWVRuTFNNTXBDSnfSAeMBQVVfeXFMUG93a3pNWHg1dGpuYm9jNnZHV09IV1hpeGtyTm9hN0pQZWV3bFY3X3hkM0JXeGlTeklZd2JQbGxKbWNiYUo0OFFtRmladjluTUFubUxsSkQ5cTA0ZG9SLUVDSTNHQTBTYlVTRWgwWVNVZ2dBcXNKQ2R2QkRsd1JBcDRLNGlGZXozUjEzV1FBWmdUZlpYOEZJRmNoYVpCd1BwWXMxaE1aQ1JsWHh6a2VsN1QwbV9uSlVfRXlFVXR3bVRjY1lkbUY3cGt5MzBGbXRnd0tIZXJFcWZzZXZOT0RGLVZSS1U?oc=5",
+   "fecha": "2026-12-03T19:53:00-03:00",
+   "resumen": "Final de la Primera B de la Liga Mendocina: Cicles Club Lavalle y Fray Luis Beltrán jugarán por el ascenso    Diario UNO",
+   "medio": "Diario UNO",
+   "fuente": "Diario Uno",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.82,
+   "medios": [
+    "Diario UNO"
    ]
   },
   {
@@ -559,9 +742,54 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 6.69,
+   "score": 4.38,
    "medios": [
     "Clarin.com"
+   ]
+  },
+  {
+   "titulo": "Dólar, inflación y actividad: qué proyecta una importante consultora internacional para Argentina",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeEhPdl9uZUZKdWRsS0RIdC03dERIY2NqbVFJYXl2QmxBbzJhWnBQeDFPWHZwYU1nNElSbnZkTkNyaDhHYm9mRGxRUGhPa0pQME5udGtSTTFTb3ZHNHp3ajR3ZzU1MWpfeVpPQjh0TlFfakstX1VaS0x5ZHlqbU1PLXZPSmRMbFBMeUIySm00RlV3LUFYVWVieXM4VndQekJMWXgyaFZhMnhtQlFZMlppZ2ZRazlDd3pnaWdIRF9VeUlZdU5HOXJFRXNmU1B4X3R0d3JyQnUxZm9Sa2xncjFqX2ZBOA?oc=5",
+   "fecha": "2026-12-04T09:43:43-03:00",
+   "resumen": "Dólar, inflación y actividad: qué proyecta una importante consultora internacional para Argentina    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.36,
+   "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "En Aconcagua Radio: la UNCuyo y Defensa al Consumidor crean una oficina para auxiliar a mendocinos sobreendeudados",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcl9UdFJxMzg1T0pXT3Nkc0Vjei02NXpPYkZjSEFyYWt0SmJkRzc3aDZPeDZiWGxRdEhaZ09sUnBZZE1qalRtR2Z2QUljMUhVLTRfcWxPMDg5UXJSc0IzZjVkRHg1dXJlWGVON0pYTlVZSU5BRzJsYVdPQTlUNzI1ek8tVjJ2U0w2OUp0V0l3YWxOSEY5eFlBQlllSTVHZHBfamloWXR5dlFRRjdCS0tqWThNS1Q5cGE0andLV0p4UGJFWXlDRGMweHRXOGNuOU1DQkRhMGdDMjA2RElLUDBudHNRSTlGUVU?oc=5",
+   "fecha": "2026-12-03T11:49:00-03:00",
+   "resumen": "En Aconcagua Radio: la UNCuyo y Defensa al Consumidor crean una oficina para auxiliar a mendocinos sobreendeudados    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.32,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "«Un dato de baja precisión»: el Gobierno cuestionó el 43,4% de pobreza de la UCA y ratificó al INDEC",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlFzQmRRNE9OSXg2VC12WFQ4bXdmT21TYTEyMUtTajUyeVNaMlRYRU5qb0tVUVFNUlQtMjEwcGNDeU1UbXdNWkdDZ2Qza2FpMk1BYVBKMHFfRl9DWHBNOGp0YUd5ejFDTV9na0stZUV4aWNQcVdiWGg2VDZpdkNUSVRlbmhWa1JDaGVQdGhCZUxheldtejl2ZjM1bXgwcEs4WmJsS3RR?oc=5",
+   "fecha": "2026-12-03T20:26:58-03:00",
+   "resumen": "«Un dato de baja precisión»: el Gobierno cuestionó el 43,4% de pobreza de la UCA y ratificó al INDEC    Eduardo German",
+   "medio": "Eduardo German",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.23,
+   "medios": [
+    "Eduardo German"
    ]
   },
   {
@@ -574,72 +802,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 5.83,
+   "score": 4.17,
    "medios": [
     "Ciudadano News"
-   ]
-  },
-  {
-   "titulo": "AmCham Cuyo celebró en Mendoza un encuentro empresarial con foco en las inversiones y el desarrollo regional",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS2ZLcE9BQVVxRGg2dW54RVQ4dE10U241N1loUy1ZbTBHRFRaY2hJRFFYM251a2J2dXJRLWpaTnBGVHNMQkg3aWxJU0hsQkpyNFZQNGJwNVcxcmF4c0NBVDQxOXpOQWQyQkhWNWx4TUNEM2ZvUnVGTmdLV2dNYVFVQ1I3SEZncnp0QnR4X2pGOXR1QVJYXzl1Vm94Q3hnX0JET2l0QkNiQTRRMHpxTkZDUzUzdk5uR3FYWXEya0c1aTRqdWhHRkJSTHB1NDIwemxfNjVzaVozdDRTMEZLWUpTNUlkWDVSZzM5azhj?oc=5",
-   "fecha": "2026-12-03T07:20:00-03:00",
-   "resumen": "AmCham Cuyo celebró en Mendoza un encuentro empresarial con foco en las inversiones y el desarrollo regional    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 5.71,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Valle de Uco reunirá a artesanos y emprendedores en un encuentro regional de economía social",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSGpEa1EzcTh6d1RsMFk3cVhLUGdEOTVselEtdVdiOGFrcWZfUTBZbG1TcXllZTVwMHNZU09vX0pKbGtEbDFfdHNySDhDSjBEREpUZWR4LVp4UDd6MnNrQnc2ZnFmTnNnZUNCZkRrNGVKVm96dkN2RVA1UE9vaGRObEJNOEY2WGIzOHVUdnp6ZFh0R2ROVS1qSDFlQnNuN1VKeGcwcUpvUWtsTU1vMlhiNzhSaG4zX0FuYWowWG1IRGdUcmJs?oc=5",
-   "fecha": "2026-12-03T08:36:22-03:00",
-   "resumen": "Valle de Uco reunirá a artesanos y emprendedores en un encuentro regional de economía social    PRENSA GOBIERNO DE MENDOZA",
-   "medio": "PRENSA GOBIERNO DE MENDOZA",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 5.42,
-   "medios": [
-    "El Editor Mendoza",
-    "PRENSA GOBIERNO DE MENDOZA"
-   ]
-  },
-  {
-   "titulo": "La UCA estimó que la pobreza alcanza al 38,3% de los argentinos y explicó por qué supera al Indec",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnlZN0dzNTlLektVMkJEelk1aE5aZHJlVUtnbmNvT3RsQUdVdy1rd3J4dDU4X3NSTERKczlsVjFXTHdfXzRWb2xlNEpSMVJ0S2tUcU4yNmJRNjR1Tl9nVjd6a2p2ZWNnTXBrTkQ4YlU5NVFnSzdjMjVfZmNZM1VUaEFGRnNFeXBGZXJQdEpXb1ZkSjlpNzFHOENXZk9Cbk1VOGtlakloNnQ0X3pzNkxmUXVmUm5KcnZLNmo2QjBQYmx5QzM4NGxLNWQybkJIMGhLN0pmdA?oc=5",
-   "fecha": "2026-12-02T18:25:18-03:00",
-   "resumen": "La UCA estimó que la pobreza alcanza al 38,3% de los argentinos y explicó por qué supera al Indec    Diario de Cuyo",
-   "medio": "Diario de Cuyo",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 5.4,
-   "medios": [
-    "Cadena 3 Argentina",
-    "Diario de Cuyo",
-    "Infoqom"
-   ]
-  },
-  {
-   "titulo": "Germán Gómez: “El modelo de Milei arrastra a la clase media a la pobreza y a los pobres a la indigencia”",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX2xoLWdMMnVXOUltOWVWYzZtMVhLcG0ydlF3ZnZkc0dRbm84X25SSHBxXzBZbExLZHd0OUtqY1JIYVlFc0NfVjhyd255dHo0NUxVSHdLWFJPUVA2dkx0bDdHRnp3cm5BQlpqYUlmd3ctNUZXQUF4YWFVOWh3VmFJSEdVSGd4NzhwVTV2MXhtMV9JbDVWYkZyVFUycnJNUlMwQjJ0NEVpemQxWUp2dUdwVVJoVVRQYVVzUzVSX05EUmlKcFA1MDhGR3dmV3dKSGV5ZEE?oc=5",
-   "fecha": "2026-12-03T11:28:34-03:00",
-   "resumen": "Germán Gómez: “El modelo de Milei arrastra a la clase media a la pobreza y a los pobres a la indigencia”    La Ventana San Rafael",
-   "medio": "La Ventana San Rafael",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 5.19,
-   "medios": [
-    "La Ventana San Rafael"
    ]
   },
   {
@@ -652,8 +817,54 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 5.14,
+   "score": 3.62,
    "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "AmCham Cuyo celebró en Mendoza un encuentro empresarial con foco en las inversiones y el desarrollo regional",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS2ZLcE9BQVVxRGg2dW54RVQ4dE10U241N1loUy1ZbTBHRFRaY2hJRFFYM251a2J2dXJRLWpaTnBGVHNMQkg3aWxJU0hsQkpyNFZQNGJwNVcxcmF4c0NBVDQxOXpOQWQyQkhWNWx4TUNEM2ZvUnVGTmdLV2dNYVFVQ1I3SEZncnp0QnR4X2pGOXR1QVJYXzl1Vm94Q3hnX0JET2l0QkNiQTRRMHpxTkZDUzUzdk5uR3FYWXEya0c1aTRqdWhHRkJSTHB1NDIwemxfNjVzaVozdDRTMEZLWUpTNUlkWDVSZzM5azhj?oc=5",
+   "fecha": "2026-12-03T07:20:00-03:00",
+   "resumen": "AmCham Cuyo celebró en Mendoza un encuentro empresarial con foco en las inversiones y el desarrollo regional    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.56,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "Germán Gómez: “El modelo de Milei arrastra a la clase media a la pobreza y a los pobres a la indigencia”",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX2xoLWdMMnVXOUltOWVWYzZtMVhLcG0ydlF3ZnZkc0dRbm84X25SSHBxXzBZbExLZHd0OUtqY1JIYVlFc0NfVjhyd255dHo0NUxVSHdLWFJPUVA2dkx0bDdHRnp3cm5BQlpqYUlmd3ctNUZXQUF4YWFVOWh3VmFJSEdVSGd4NzhwVTV2MXhtMV9JbDVWYkZyVFUycnJNUlMwQjJ0NEVpemQxWUp2dUdwVVJoVVRQYVVzUzVSX05EUmlKcFA1MDhGR3dmV3dKSGV5ZEE?oc=5",
+   "fecha": "2026-12-03T11:28:34-03:00",
+   "resumen": "Germán Gómez: “El modelo de Milei arrastra a la clase media a la pobreza y a los pobres a la indigencia”    La Ventana San Rafael",
+   "medio": "La Ventana San Rafael",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.2,
+   "medios": [
+    "La Ventana San Rafael"
+   ]
+  },
+  {
+   "titulo": "Turismo de reuniones: Mendoza Bureau distingue a los referentes que proyectan la provincia al mundo",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQVA4LVdjdU55bEkxaTN5V0J1ajRKNG9hOEVjWU92N2MtOVMzYUEwQ0JpVm96cWdaRS1hNGNWR282TXE5REM1a0hlR2VpOFJBZnhIemdDVUtYT3Bpbm0zOG82c08xbnN2aC04RVNuSFVBdEZ6d1hLaEt3dTVqcHl2UlJqQUxFX0VmeHZxTVFmdm9lU1VwV1ZySjdNOWRIYk9aMEVsU0VXMU84Z3lrUW85S1FnTHkzdGtBdVFoR2kzLUFwaGk3cW1TOEc2bGJWUjJUOG1PZGd3?oc=5",
+   "fecha": "2026-12-03T11:14:00-03:00",
+   "resumen": "Turismo de reuniones: Mendoza Bureau distingue a los referentes que proyectan la provincia al mundo    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.01,
+   "medios": [
+    "Los Andes",
     "MDZ Online"
    ]
   },
@@ -667,7 +878,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 4.35,
+   "score": 2.69,
    "medios": [
     "Diario de Cuyo"
    ]
@@ -682,7 +893,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 4.1,
+   "score": 2.66,
    "medios": [
     "617 News"
    ]
@@ -697,24 +908,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 4.08,
+   "score": 2.65,
    "medios": [
     "El Editor Mendoza"
-   ]
-  },
-  {
-   "titulo": "Santa Fe apuesta a los acuerdos con Mendoza para integrarse a las cadenas de valor de la energía y la minería",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX29ydi1FNzZ1dFVuSDF5dUJmbzJ5dWFqaFlLdlR0Q2V2VUc4U0dYMXRJdW1lejFQYmlWUHZ3MzhacjZwd25yOXFuV2dndTVjdS1KbzBYdkNpcGtoaldqSllwX1NLM1VmeXo5ZEJiUG5DM0NYeTZJR3RDWl9CM3NKY1RnRzdEdnZ4Y094bFVsNE1QRWM4OXZlOGRzMHFXRG95OVVaMkRDNmtJelRIcW9FSzlMRUM4WDNXeE1vNUlRVjYwUGlqZUZKanhzY2JoVjhfM20tNEdheGlsazhkUld6cdIB2gFBVV95cUxQeDlMVkliSVhHR3BtOUdvS2VSMjJHXzhscUNDZE5ZYWJOdjZaRlVCV0N0WE8zV0xTcFRJZkhRclRUcWJVZXRWTHp2eGhDWG5ULVBBOXlWSm1sY1M2bTBlWExETDduMG9odmU3ZWpBbUJJMUQyZmU5MlBWWE5BUXVFOGg2aTZELTM4Ql96cUtyUi1DZ2ZYNXRkbmVzbUc5TnZDY280eko1Q05SaFpEREZoS2xrSWpBSVRKMndveW5aLUV4Mnp3dGZmNk1XN3BpN0duNGlLb3BRUTlwZw?oc=5",
-   "fecha": "2026-12-03T06:55:00-03:00",
-   "resumen": "Santa Fe apuesta a los acuerdos con Mendoza para integrarse a las cadenas de valor de la energía y la minería    Diario Mendoza Today",
-   "medio": "Diario Mendoza Today",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 4.0,
-   "medios": [
-    "Diario Mendoza Today"
    ]
   },
   {
@@ -727,10 +923,57 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.94,
+   "score": 2.56,
    "medios": [
     "Los Andes",
     "Tiempo de San Juan"
+   ]
+  },
+  {
+   "titulo": "Santa Fe apuesta a los acuerdos con Mendoza para integrarse a las cadenas de valor de la energía y la minería",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX29ydi1FNzZ1dFVuSDF5dUJmbzJ5dWFqaFlLdlR0Q2V2VUc4U0dYMXRJdW1lejFQYmlWUHZ3MzhacjZwd25yOXFuV2dndTVjdS1KbzBYdkNpcGtoaldqSllwX1NLM1VmeXo5ZEJiUG5DM0NYeTZJR3RDWl9CM3NKY1RnRzdEdnZ4Y094bFVsNE1QRWM4OXZlOGRzMHFXRG95OVVaMkRDNmtJelRIcW9FSzlMRUM4WDNXeE1vNUlRVjYwUGlqZUZKanhzY2JoVjhfM20tNEdheGlsazhkUld6cdIB2gFBVV95cUxQeDlMVkliSVhHR3BtOUdvS2VSMjJHXzhscUNDZE5ZYWJOdjZaRlVCV0N0WE8zV0xTcFRJZkhRclRUcWJVZXRWTHp2eGhDWG5ULVBBOXlWSm1sY1M2bTBlWExETDduMG9odmU3ZWpBbUJJMUQyZmU5MlBWWE5BUXVFOGg2aTZELTM4Ql96cUtyUi1DZ2ZYNXRkbmVzbUc5TnZDY280eko1Q05SaFpEREZoS2xrSWpBSVRKMndveW5aLUV4Mnp3dGZmNk1XN3BpN0duNGlLb3BRUTlwZw?oc=5",
+   "fecha": "2026-12-03T06:55:00-03:00",
+   "resumen": "Santa Fe apuesta a los acuerdos con Mendoza para integrarse a las cadenas de valor de la energía y la minería    Diario Mendoza Today",
+   "medio": "Diario Mendoza Today",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 2.55,
+   "medios": [
+    "Diario Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "La UCA respondió a las críticas del Gobierno sobre su medición de la pobreza: “Deben actualizar su metodología”",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN01PNURrTXNwd0hzWmpoNjRRNzdDd21zaW9TUTNTNWVTdmFoT2NkMDZ3WG9PZlYyeUtfNkV5SlZOdGx4bUR1ZlRoNmNEbjFPTmk5Q3VyNjJ5YWdLNjVXUnU1ckZ3TWtaM25oUVRoVlcweFBVd2RrdDI3RGNOOGxaRlJWc2kwU3hNdEtYVkhjaVRvT093emZ0d2k4STBaeEpLMDY3SjBsLUpZUjRJUzdCQmhjZS1VdHZqeVJpajF4YnJlcGNVekpnZ0lXakN2c0taTFpkRTZGUnFmX19kLVBCNjV4X1FZYkJp?oc=5",
+   "fecha": "2026-12-03T12:16:01-03:00",
+   "resumen": "La UCA respondió a las críticas del Gobierno sobre su medición de la pobreza: “Deben actualizar su metodología”    Canal26",
+   "medio": "Canal26",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 2.53,
+   "medios": [
+    "Canal26",
+    "Diario El Sol Mendoza",
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "Bajó la morosidad de las familias tras refinanciarse el 25% de las deudas",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMDNMS1NKMGRtTWZvVXd6Yld3NDBaZndUMzRrSUpCUWNIWklDeHkzOU9rZC1FLTVpZGtQcE5YOVdvSHBEQ0JXbGxyRmE3dG5GSFhXdGVLMGstZnZ3U0tkYk5nMi1Tb3BZdTNJN0ZUWVN6ajJlSk15UWkwVWswemIxNVgzeFZkdHNZdlhlNWxZNG9DMnRxWDMwUHVmM25TZEVvbHIxb3lkVUlveE1McVl1RjUwWDhZcWx5dWtaZjQ5a1g2emhUZXJ5S3p2b0d1UkVxalpzTW1QajlTOTU5RVAtajBQdHrSAeoBQVVfeXFMT3RZRnctQWlSS2tCbEMwTjB1ZVBlbTZseTRrOHJCWnlrSWxVTjlWSDFSRThYTjFTNC1kcDRXU3NPVFVhV05PcWM0RFN4eXdldGFWQTY1Sm5IeW1tVnFfRGc1OHpiZDFKdVhSb0dKMWNfajl0VjgyU2I2RWg4LWhrdHl3cGZkWUFuekxoc0Z2NEhnbXFkTWt0RE5LSndLOXI0SGt6b3lTVFFZMW9jaXRoZGFoZXdfYlJUN09yYk4yTFl0WlNQUC1XdTdEbGZtcUFnM3FSb3BpRFVQV2F0Qm1INDhwME52V0pKWUtn?oc=5",
+   "fecha": "2026-12-03T12:00:00-03:00",
+   "resumen": "Bajó la morosidad de las familias tras refinanciarse el 25% de las deudas    El Editor Mendoza",
+   "medio": "El Editor Mendoza",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 2.39,
+   "medios": [
+    "El Editor Mendoza"
    ]
   },
   {
@@ -743,250 +986,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 3.86,
+   "score": 2.25,
    "medios": [
     "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "El riesgo país superó los 1.000 puntos y vuelve a crecer la tensión en los mercados",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXh4cjlBc0ZHSUcyekN0Z1ZJbVZwQXl0QjdoSkNLR255dlFkdklONzM4UHNodGFCbE50Wm1IT0ZRM0FkOVdDTGxIMFFXcjktZGl5NHlRazdIUlBDYXR5Y0hRSjJFMmVfM3FOcmpCdndPTU5kalg4R1FaYnFxeS1ULVBoMHh3cEFCRGt5cU50V0lCYW9RTk4wLWpXNEJfbEhKRFowYVU1aUlhZ1Q2Mk5SRTN1QWdUY2dsMmfSAboBQVVfeXFMUEF4eHI5QXNGR0lHMnpDdGdWSW1WcEF5dEI3aEpDS0dueXZRZHZJTjczOFBzaHRhQmxOdFptSE9GUTNBZDlXQ0xsSDBRV3I5LWRpeTR5UWs3SFJQQ2F0eWNIUUoyRTJlXzNxTnJqQnZ3T01OZGpYOEdRWmJxcXktVC1QaDB4d3BBQkRreXFOdFdJQmFvUU5OMC1qVzRCX2xISkRaMGFVNWlJYWdUNjJOUkUzdUFnVGNnbDJn?oc=5",
-   "fecha": "2026-12-03T10:54:00-03:00",
-   "resumen": "El riesgo país superó los 1.000 puntos y vuelve a crecer la tensión en los mercados    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.66,
-   "medios": [
-    "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "Tras 24 años, una empresa frutícola de Mendoza salió del concurso preventivo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTVByS0VRVUlEWUFyNDA1WHlrMS1xd1NHUHhZYjlvcTE4UkJqMmRONEcwSkozRVFvblFHb3VINUNJMnczSkt2cUtJNE85OTF3WlhQcHBkLXdyNG1TNEkzMjJMNmJuYnEzeDk1LTY0S3YyV1BSWFFrbnNqQXVwcXdqcGhYVmFzSkUwNjhVLW55cWpWaWFJVEhIQkNOSnI1d2lXUUpXZzhGVEw0N2pJb2pVcFhEVdIBswFBVV95cUxQTVByS0VRVUlEWUFyNDA1WHlrMS1xd1NHUHhZYjlvcTE4UkJqMmRONEcwSkozRVFvblFHb3VINUNJMnczSkt2cUtJNE85OTF3WlhQcHBkLXdyNG1TNEkzMjJMNmJuYnEzeDk1LTY0S3YyV1BSWFFrbnNqQXVwcXdqcGhYVmFzSkUwNjhVLW55cWpWaWFJVEhIQkNOSnI1d2lXUUpXZzhGVEw0N2pJb2pVcFhEVQ?oc=5",
-   "fecha": "2026-12-03T10:44:36-03:00",
-   "resumen": "Tras 24 años, una empresa frutícola de Mendoza salió del concurso preventivo    Mendoza Post",
-   "medio": "Mendoza Post",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.64,
-   "medios": [
-    "Mendoza Post"
-   ]
-  },
-  {
-   "titulo": "La pobreza alcanzó al 43,4% de los argentinos en el tercer trimestre, según datos de la UCA",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUFRxeGUwZ3hSQ2dRb2ZUTW1NLU9CSS11YmJVZVRTVHZ5QVFTTWpRSFFfZThKNGRiRWU2Z1kyUHNucEI0NUxDV2poeHhUazE1RC03WTlYMVhOWS02bmxVMkQ4cDc5WmZyS09sVVo5MHA5d19PZmRLNFRxN1Jzc0lXU3NPZzhqbk5JTFBTc3VLYkJvNUNyY2xaa3VyMGU2cUg4NEZkYmhzLVQybm1qaVlsQjBGejR5ZXZDOEpiM0VuVlZDTXdrMkdfbNIBvwFBVV95cUxQY1hiSkJjVkxOMXRsbmZLaldpWlVWV040bkJRQmU4Q2E2VkNLU2YwbzZOaXFMMEQ4WUdhalhvbGktU0NNdWRDOEVxQXJjUjBadDhvaWU0Uzdabm1vNVl1cWh6WThwTThucmxxRXlVTThTdmdCQmxFTGlmWVVLak53dHJhY3ZQeVVOQTJIbjg1TUJuVWd0UWI1ZGRYVi1yUU40SkVnSjg5SWNxQ2IzQTFqdUlfalBwSW5UV01rZlB0aw?oc=5",
-   "fecha": "2026-12-02T21:12:58-03:00",
-   "resumen": "La pobreza alcanzó al 43,4% de los argentinos en el tercer trimestre, según datos de la UCA    Diario Mendoza Today",
-   "medio": "Diario Mendoza Today",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.38,
-   "medios": [
-    "Diario Mendoza Today"
-   ]
-  },
-  {
-   "titulo": "Números que duelen: la pobreza volvió a subir en el país, según la UCA",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjZwSVVQUG9ocS1rVHFKTzNfb2g0LVRmMThSTW0tOHEtOWxKb1c3eTl4VFNLbFJlUlV1VENIbU95TE9qVGo5bWRJanIwTkZOZWYzQVNZOGVwbzhhT1VhUzd0cWhUYmJVVGZlTi15d0hKN1pzMVBiWTdPRWpDN2duMjhvUnZWSko0OWduWDVMZ2FRX0QyMy16NHIxQ2UxWHRESU1Z0gGjAUFVX3lxTFBONnBJVVBQb2hxLWtUcUpPM19vaDQtVGYxOFJNbS04cS05bEpvVzd5OXhUU0tsUmVSVXVUQ0htT3lMT2pUajltZElqcjBORk5lZjNBU1k4ZXBvOGFPVWFTN3RxaFRiYlVUZmVOLXl3SEo3WnMxUGJZN09FakM3Z24yOG9SdlZKSjQ5Z25YNUxnYVFfRDIzLXo0cjFDZTFYdERJTVk?oc=5",
-   "fecha": "2026-12-02T19:13:28-03:00",
-   "resumen": "Números que duelen: la pobreza volvió a subir en el país, según la UCA    Diario Mendoza Today",
-   "medio": "Diario Mendoza Today",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.38,
-   "medios": [
-    "Diario Mendoza Today"
-   ]
-  },
-  {
-   "titulo": "La pobreza trepó al 43,4% y la indigencia también aumentó en el tercer trimestre de 2026",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGJWbGdtQ3dmSkZLaW1kMUVMTi1nTjkyM0hNUHZROTBtYTNIQkY3bE1SbnotUk5iUWZXR2xiOHY0WEdZQVIxWVBGbFZ4WmlvanhKd3R0S1lpQ3VlQVpTRjJ5Y1JfSlJmenMzRklqMUdSanhhRVpvcVcyTzNXTTdzXzk0UHFOMVhPSjBOUVR6Z1I3eWcwZWtuNVNIel9JeDZDMWVDaDU4eE1paUVqb001Nmh6MzVvOTlBVTk1Ry1SSmLSAcABQVVfeXFMTVBiVmxnbUN3ZkpGS2ltZDFFTE4tZ045MjNITVB2UTkwbWEzSEJGN2xNUm56LVJOYlFmV0dsYjh2NFhHWUFSMVlQRmxWeFppb2p4Snd0dEtZaUN1ZUFaU0YyeWNSX0pSZnpzM0ZJajFHUmp4YUVab3FXMk8zV003c185NFBxTjFYT0owTlFUemdSN3lnMGVrbjVTSHpfSXg2QzFlQ2g1OHhNaWlFam9NNTZoejM1bzk5QVU5NUctUkpi?oc=5",
-   "fecha": "2026-12-02T19:05:00-03:00",
-   "resumen": "La pobreza trepó al 43,4% y la indigencia también aumentó en el tercer trimestre de 2026    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.38,
-   "medios": [
-    "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "Según la UCA, la POBREZA ya alcanza a CASI 4 de CADA 10 ARGENTINOS",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX1FLQ3YyOEE5OWNpbC03Z0hZWE5OSER2RU5yaF9LUXNTM1MtYnF3eldMQk9ZenhFeWRzWVNaNDlfVExFX0MyQ0JSVmtwaGNKRFJiMkJaMGQ1TjIzVU1hXzk2eTgwQk1JWW5RR2xObTZnSzFpVlJXLTNISm5TclgxTkg5OGFkdjdpOUHSAYoBQVVfeXFMTl9RS0N2MjhBOTljaWwtN2dIWVhOTkhEdkVOcmhfS1FzUzNTLWJxd3pXTEJPWXp4RXlkc1lTWjQ5X1RMRV9DMkNCUlZrcGhjSkRSYjJCWjBkNU4yM1VNYV85Nnk4MEJNSVluUUdsTm02Z0sxaVZSVy0zSEpuU3JYMU5IOThhZHY3aTlB?oc=5",
-   "fecha": "2026-12-02T19:22:52-03:00",
-   "resumen": "Según la UCA, la POBREZA ya alcanza a CASI 4 de CADA 10 ARGENTINOS    Mendoza Post",
-   "medio": "Mendoza Post",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.38,
-   "medios": [
-    "Mendoza Post"
-   ]
-  },
-  {
-   "titulo": "La advertencia de Lula que mira con temor la economía de Mendoza",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHg4N0w0QTRKb3NQWmd1dlZxbFpNSDNXeGhwYnZFS2h3d2pPTHR3UG83MkktR3JFUEctQnVXWkRpVEZGTm5lZmZaeU5CWE5ORjNyeUNOYy1SdE1fc1hLRm9DTzNYNzd1XzVudExwNHZOS1E4SkVCeE4wZVN0ZFJzd0hkR0ROd2RFaWxxR2dLQ01nUC1TNkdFSkl5TmtoLTYya3hVT3hzMFVpU0VyOUtydWpzMNIBswFBVV95cUxPbHg4N0w0QTRKb3NQWmd1dlZxbFpNSDNXeGhwYnZFS2h3d2pPTHR3UG83MkktR3JFUEctQnVXWkRpVEZGTm5lZmZaeU5CWE5ORjNyeUNOYy1SdE1fc1hLRm9DTzNYNzd1XzVudExwNHZOS1E4SkVCeE4wZVN0ZFJzd0hkR0ROd2RFaWxxR2dLQ01nUC1TNkdFSkl5TmtoLTYya3hVT3hzMFVpU0VyOUtydWpzMA?oc=5",
-   "fecha": "2026-12-03T12:56:26-03:00",
-   "resumen": "La advertencia de Lula que mira con temor la economía de Mendoza    Mendoza Post",
-   "medio": "Mendoza Post",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.36,
-   "medios": [
-    "Mendoza Post"
-   ]
-  },
-  {
-   "titulo": "Reservas y cuentas públicas: los puntos que evaluará el FMI antes de girar US$800 millones",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcEt2QWIwZU9Mb09uanJ0VFFBa1FGSnRhbnlEVUFYeWNmQTZ0VFNqYlZFVDFjRXhzWGNMUVNsZlZuSkJGZHNjQ3U3V2ZibVo1cnFRU19wS3JEU2wxbENJdHQ4ekNDNnRQZGxrVl9mejdrZ19oZ0JrQms3bElHcnljNlVRci04SVlmZDU1RXAyY2llQ0QyV1hPUXY1Z2loZzE0eTY0d1FkMjQ2WXBlb3hfek53OUtwZTM4OF9EQnA0OTItbE5aQXhCa2s3bHZTUWJtYmtHMUFZOXg1Zw?oc=5",
-   "fecha": "2026-12-03T15:26:32-03:00",
-   "resumen": "Reservas y cuentas públicas: los puntos que evaluará el FMI antes de girar US$800 millones    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.34,
-   "medios": [
-    "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "Dólar blue: a cuánto cotizan hoy en Mendoza 3 diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHFZMDlwd1VMaVoxY1k5UWZCbFpocHBHQXNZUEJpM2RCT0diTlBLN1ZUWTRyNGJoNVNSM1o1bWlhcXhqd0R0a0twNWxNd2VwWmNTMTlBT1l1VWJyLTBNekdObm1UNFdiQ1hQS1d4blozT0JqOUZqZkMzX3lzdlc5bmVVekI5YVM1eDJKUXd2aXRydw?oc=5",
-   "fecha": "2026-12-03T11:35:07-03:00",
-   "resumen": "Dólar blue: a cuánto cotizan hoy en Mendoza 3 diciembre 2026    Infocampo",
-   "medio": "Infocampo",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.18,
-   "medios": [
-    "Infocampo"
-   ]
-  },
-  {
-   "titulo": "Turismo de reuniones: Mendoza Bureau distingue a los referentes que proyectan la provincia al mundo",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQVA4LVdjdU55bEkxaTN5V0J1ajRKNG9hOEVjWU92N2MtOVMzYUEwQ0JpVm96cWdaRS1hNGNWR282TXE5REM1a0hlR2VpOFJBZnhIemdDVUtYT3Bpbm0zOG82c08xbnN2aC04RVNuSFVBdEZ6d1hLaEt3dTVqcHl2UlJqQUxFX0VmeHZxTVFmdm9lU1VwV1ZySjdNOWRIYk9aMEVsU0VXMU84Z3lrUW85S1FnTHkzdGtBdVFoR2kzLUFwaGk3cW1TOEc2bGJWUjJUOG1PZGd3?oc=5",
-   "fecha": "2026-12-03T11:14:00-03:00",
-   "resumen": "Turismo de reuniones: Mendoza Bureau distingue a los referentes que proyectan la provincia al mundo    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.14,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Mendoza suma energía limpia: así es el mega parque solar que se inauguró en San Rafael con presencia de Cornejo y Brito",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaGhRMWhsMnJiM3ZaRWhySVZQcFZyemM5UGRBMHV4QWVYQm9vZ1BIeUFueEtKTzJoRVh6dDRyLWVVUmZSRXdTLXZfSmFtWEpRd21Sb0FpX0Z3eU5oRGFOaUpwZWF3MklBdTR5T0UwV1JUSk1tNDZSMGMxeFFwYmFIMC1oN2E2MUlNcWZlLUNiY0lYX01iQnphZml3aGJ5UGYycmxZN1BfSnZpVGFkWFpROC1TZXIxT3oyczZqbkJKQVR6d09weGpkdkdYQkhnRmUzV19uN2lzaXEzb0o0Y2c2VWU0MTZjS1Ri?oc=5",
-   "fecha": "2026-12-02T17:54:57-03:00",
-   "resumen": "Mendoza suma energía limpia: así es el mega parque solar que se inauguró en San Rafael con presencia de Cornejo y Brito    ADNPais",
-   "medio": "ADNPais",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.0,
-   "medios": [
-    "ADNPais"
-   ]
-  },
-  {
-   "titulo": "Licitación millonaria en Seguridad: cómo serán las 45 camionetas diésel que comprará el Gobierno de Mendoza y cuándo se abren las ofertas",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTm1aeVlhNGQ5ZC1HRFd0UjdfRFF3Z2FSWVF6S1VkMWY4UzFON0NsQkxiYWhJT3dYY05HOFh5b1NwZGZseFBWNGY0TG50MjctNk5ESFM1QjdBTDFYVXFBeVdjUXdwckc4c05wY001X0N1VnA2R1ZGejd0bVV5emlESkNINEViTjlMdGR0el9Qc2JsY014b2FoR0lta2tqanJrZ05lbldlYVFYakZReWpZb2hTVEpyRS1XV0pqRWhBbmxDeWJRYURyOFFzdnYxalRqZWtXMFZhR2s3MFhEZXBpSFhxY19wTV9TeFRoTkNHM2lBS3g2SUJUWGJQQUxiNTRa?oc=5",
-   "fecha": "2026-12-03T09:48:12-03:00",
-   "resumen": "Licitación millonaria en Seguridad: cómo serán las 45 camionetas diésel que comprará el Gobierno de Mendoza y cuándo se abren las ofertas    ADNPais",
-   "medio": "ADNPais",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 2.96,
-   "medios": [
-    "ADNPais"
-   ]
-  },
-  {
-   "titulo": "El riesgo país cerró por debajo de los 1.000 puntos mientras el dólar registró variaciones mínimas",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOekpWVmZDWmdCa201S29rUFVXYzg2ekhYQm1EdzJuSHphajRxRzhFbk04aGVJVGl1dk13bDNyLTBXTHlJYm1fU25VMS1MQmlaOVcyTnlaVzMwZkZ2YmhqaGR2RjdoaHk4ek96ZlFsZERueTRpbVlZX0dNNmQ5MS1xQXlhcklpMnozLVBYTXpYMU5jYTNFQjU4RjhWWFFGRnJHUGNHYnJlSHlVVU4yRE9vTWtEVFYxVk1XSzlwU3hhenpmSThnR1FWTDkzV1lCTTVTbjdv0gHYAUFVX3lxTE5TRkxQdVNUSXFqS3ZFc0Y4T05FS1JpbXVjenZzbHE1VWxRTWRxUU1aeDB3N1JtSmJOeDdpaWM5bFpzSlRHNHZUVHd2ZUp1b3RJRkx1QzZPNWdISjJ2ZjAtRDNUVU9mS0NYSE1YYmFSOWp3S2tsZ1lWUXFfTDZtODZvMGRqZWFKVWlncTJDd2xPcEVsS0NmTEZOV1kwSDJ0aUpzZy1mMUx6bVFkMVBHYWptY2VxQm5xZEJ6TmtBVEFWZ3l2bTctZFU4d3dqQ0lJME81c1lTSmhuNw?oc=5",
-   "fecha": "2026-12-03T20:20:00-03:00",
-   "resumen": "El riesgo país cerró por debajo de los 1.000 puntos mientras el dólar registró variaciones mínimas    Diario UNO",
-   "medio": "Diario UNO",
-   "fuente": "Diario Uno",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.93,
-   "medios": [
-    "Diario UNO"
-   ]
-  },
-  {
-   "titulo": "Carlos Ponce sobre los créditos productivos: \"Es algo que Mendoza necesita\"",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdThBUFdDS1ZqaG1HcmM5bi1MRjdCUVl0SlJBZUFIR0JjQXB5RS0tdm80c3FPR0F0VDBCeDBtVEk3U2lFNFFDSDhXVkxwVXBHVUVzdklVcWRLR2EzUW1VbnA3a2FDbHZjUUFYbjIzaWJRZkNXTDBUUHlBMjI1UC1RcGR0OE84U1hxd2phQzRuU09aVzV1ZVZKbGp2LU1LNjFnSlFxY1FRTy1EQUw4a0NZ0gGvAUFVX3lxTFB1OEFQV0NLVmpobUdyYzluLUxGN0JRWXRKUkFlQUhHQmNBcHlFLS12bzRzcU9HQXRUMEJ4MG1USTdTaUU0UUNIOFdWTHBVcEdVRXN2SVVxZEtHYTNRbVVucDdrYUNsdmNRQVhuMjNpYlFmQ1dMMFRQeUEyMjVQLVFwZHQ4TzhTWHF3amFDNG5TT1pXNXVlVkpsanYtTUs2MWdKUXFjUVFPLURBTDhrQ1k?oc=5",
-   "fecha": "2026-12-03T05:21:54-03:00",
-   "resumen": "Carlos Ponce sobre los créditos productivos: \"Es algo que Mendoza necesita\"    Mendoza Post",
-   "medio": "Mendoza Post",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 2.83,
-   "medios": [
-    "Mendoza Post"
-   ]
-  },
-  {
-   "titulo": "YPF tomó un préstamo por US$ 700 millones para financiar exportaciones",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcTMzYnRldEdjT3dEOFk5R2RSVzdxdzRQVUNQNmptS2FwRXd4MHBmeDJOSHRaR0RBQlM0aW9GTFNQMWFkVXI4cEJRV0dNS0J6TnJxTHRORVRMdmZhYTBmRmV3M0ZBekxkTXZGd3BDUmRsR1FMeHRqaHpURTF2RXZXM0thR1h1Mk82eGt4bW52c0ZvNlVPcF9PTmZJbURrWDFCUEVUQkhnUDczSDNWZTRWUGxncUYxRkZzWXB2Si1wVTg?oc=5",
-   "fecha": "2026-12-03T11:05:08-03:00",
-   "resumen": "YPF tomó un préstamo por US$ 700 millones para financiar exportaciones    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.66,
-   "medios": [
-    "Infobae",
-    "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "Se quedó dormido en un tren, despertó en otra ciudad y entró a trabajar en una fábrica: ocho años después la compró y hoy da empleo a más de 300 personas",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPeVAxYWoxRVdNZHFZZzdacUlCYkRmb19EWFFtWGhGMDJyenJrMnppS0dxcjhsMEJFU0RHZGZmWlBCcFVRdzZGX2JxMGNhLUdRNFpVMmVBY0l6RlkwRjUyTm5xTGhoSTJYdGdzQjR4X1h1bVFTZk14THROUlVPampNc2dHbW5NYVVZYjB4TVZ5N2NSYnJPRlJod2VfOE5oY2NITVdJdW56TGlnYzVjSjhVaWZWMkwtcFhmREtxVlFZQVBzXzRWUkZsVTlVWGU2Zno1NVgtQWFMLVFkVWZVX252dFMxSHZhZXZfTVp5TjVRWUo5VGZQenpYbkNfTElIT29IVWh1dWVjUWU0Z0NGMzZzU1dqN3c?oc=5",
-   "fecha": "2026-12-03T16:05:00-03:00",
-   "resumen": "Se quedó dormido en un tren, despertó en otra ciudad y entró a trabajar en una fábrica: ocho años después la compró y hoy da empleo a más de 300 personas    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.56,
-   "medios": [
-    "Los Andes"
    ]
   }
  ],
@@ -1001,31 +1003,58 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 17.67,
+   "score": 11.02,
    "medios": [
     "19640 Noticias",
     "Diario 3",
-    "El Liberal",
     "MendoVoz",
     "Nueva Ciudad",
     "el1.com.ar"
    ]
   },
   {
-   "titulo": "Los datos de la pobreza en la Argentina: el Gobierno cuestionó la medición de la UCA y ratificó la metodología del Indec",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY0E5SUNIMUgxUTAzd21lb21ObGoxNlBYY0Y1X1NmRHdOTWt3TmRIcGV5UGlLaWtMdTJuRWxOQ0pzVTZXTUc3M3B0Q1FhcUdIRGJHdzlBR3BReUZaS0RreXhWWlFIb0FDbnd5c3RSa09WZWYyckNDdE5MZnhvM3hBVms1TC0xZXVnMnVleTU1MEJzUmJwdS1YMWVzQy1ESklndnpsNEs2bV9JeWhxcU1mNUpYYzRqbXNsOWFZZS01SEh6Q3pyWV9Da2w5MEFUcS0zZzh5V2RzclhIRHRla2xJVnVDZ1R4YV9udEZ5RWx6clh3Zjl3RWpF0gGSAkFVX3lxTE90YUE1VkpxZkgwT1FqUVBuWXMyRXpiZGxhYnpFaTVkUUowNWx5UEZXSmpmRkx5RTlQQW85Z1AzYUFXS2xZbTY5bDJaSEJPYVNiNWJKWWxzRFl2UmdJeXRPRnVOdVBVV0ZEbktGRVVpdkFzNktNNEVyaU9VSk0tal9NemtHTjM1LVpuMzZsRHBJY19NN2JFd251UE5MNV9HaGs2Umd6bExyOHloc0VWcWlheXgtY3RtQjItMGs1NDBhNEUyQWRxejljQ1JDeFJqNDF2ZkFyd0RQVmhTeVZGSnlxNWl2OEtoQVdDUUZOdV96RW1XamFOQktSaE5QUzV6TUMxdWlqVk1SVU85Z2VNRDNQNlE?oc=5",
-   "fecha": "2026-12-03T18:52:00-03:00",
-   "resumen": "Los datos de la pobreza en la Argentina: el Gobierno cuestionó la medición de la UCA y ratificó la metodología del Indec    Infobae",
-   "medio": "Infobae",
+   "titulo": "UCA cuestionó a Pettovello por las cifras de pobreza del Indec",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUnJVQnpBWXN1REZqcFU1X2lPYU9HaUZmOXZLcFAtY3FLNFFYYlR2S1JLMGhaSkRjVVdEWUt3SjBqbnVSc0ZGYXJEMzFlN0VTSEFfY3d1dlVXbUkzd1pLU1hKWHpnT2cza1FKdWZNRzhBbEZJVXN1RmliRzVlcjN3Nks1b1JFbzl6bWNORWNvYnZSa0VvcjFKcWJLYWtNVUZxejdVc2VfdTVzZw?oc=5",
+   "fecha": "2026-12-04T13:00:05-03:00",
+   "resumen": "UCA cuestionó a Pettovello por las cifras de pobreza del Indec    Impacto Castex",
+   "medio": "Impacto Castex",
    "fuente": "INDEC/BCRA (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 12.34,
+   "score": 9.94,
    "medios": [
-    "0221",
-    "Diario El Sol Mendoza",
-    "HolaSalta Noticias",
+    "Impacto Castex",
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "El Banco Central publica el REM de noviembre 2026: qué esperan los analistas para la inflación y el dólar",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0lYRGN2TzR5NXR6d3BuaTZZZkVxeE43d0NzY0lSNVNmSHdCSXU0dVEzWF84Tm50QWE5QnFhTlFLa25qeVpkMk1xY2h3aExPaFhOV0Qtc1NXVmxTWXYxWHNsV3ZQNzVUblNjSkRIOHl1Q2NVaDVGNkg3SFp6bHE4TDRwYkNfbE9iR1FoWURVZmNvOTFNSzBHeFhBQjVBWFpDRGRIQjlPUUh0N3BPdzBtNkoxYk1ETWVwTnVleTQ4M213V01Wa21QMXRBeDlmRm12aHFpY2kyYlZoM3FrRkFwOWJqVlPSAewBQVVfeXFMTTlPakxDNko5LTB3YlRWWGxlRXBuLW1CSHlseGxoa1Q4Zi15WElIMWh5UEpHSG1mRDNpa1hqWDBWWDk5TkR5ai0ycV9rd3BvN3V2YWJIUjlJXzg3UXJ3TVVHVUc2MjZSakU3THh3WFdNTy1OVm5aNW1XUmJtU1ZXMlZLYXN0Y0hxVnJMREh2ZFh0VWY2QnlJbkJQY3ZQMVY5TENtZnR1NUFjVG9lN0JOVlpvbHRQZlBWcDhQQXdZLWg4ZWpJQUNlcDM1WDRoWTlpVjlKMUFiZ2VNUnFldlViV2txRFVXTnlGYUlEckI?oc=5",
+   "fecha": "2026-12-04T10:15:06-03:00",
+   "resumen": "El Banco Central publica el REM de noviembre 2026: qué esperan los analistas para la inflación y el dólar    Diario Río Negro",
+   "medio": "Diario Río Negro",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 7.95,
+   "medios": [
+    "Diario Río Negro"
+   ]
+  },
+  {
+   "titulo": "Con el dólar estable, el riesgo país arrancó la jornada en baja y se aleja de los 1.000 puntos",
+   "url": "https://www.infobae.com/economia/2026/12/04/con-el-dolar-estable-el-riesgo-pais-arranco-la-jornada-en-baja-y-se-aleja-de-los-1000-puntos/",
+   "fecha": "2026-12-04T13:34:36-03:00",
+   "resumen": "Las acciones locales perdían impulso mientras los bonos mostraban mejoras. Las compras semanales del Banco Central y el retroceso internacional del petróleo completan el panorama",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 7.68,
+   "medios": [
     "Infobae"
    ]
   },
@@ -1039,7 +1068,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 10.39,
+   "score": 7.42,
    "medios": [
     "Border Periodismo",
     "Diario Huarpe",
@@ -1056,11 +1085,56 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 10.16,
+   "score": 7.18,
    "medios": [
     "Ambito",
     "Flipr.news",
     "NoticiasNet"
+   ]
+  },
+  {
+   "titulo": "Con una caída de producción y exportaciones, la industria automotriz registró una leve mejora en las ventas de noviembre",
+   "url": "https://www.infobae.com/economia/2026/12/04/con-una-caida-de-produccion-y-exportaciones-la-industria-automotriz-registro-una-leve-mejora-en-las-ventas-de-noviembre/",
+   "fecha": "2026-12-04T10:24:29-03:00",
+   "resumen": "Por segunda vez en el año, se vendieron más autos entre las fábricas y los concesionarios que el total de patentamientos del mercado. Es una buena señal parcial, que contrasta con los números en rojo de ventas externas",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 7.09,
+   "medios": [
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "El desencanto industrial: dos de cada tres empresarios creen que el país está peor que hace un año y cae la confianza para 2027",
+   "url": "https://www.infobae.com/economia/2026/12/04/el-desencanto-industrial-dos-de-cada-tres-empresarios-creen-que-el-pais-esta-peor-que-hace-un-ano-y-cae-la-confianza-para-2027/",
+   "fecha": "2026-12-04T14:42:59-03:00",
+   "resumen": "Hace doce meses, el 65% de las compañías esperaba una mejora de la economía nacional, pero apenas el 14% la percibió. Una nueva encuesta de la UIA reveló que persisten las dificultades en materia de ventas, producción, empleo y financiamiento",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 6.91,
+   "medios": [
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este viernes 4 de diciembre",
+   "url": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-viernes-4-de-diciembre-nid04122026/",
+   "fecha": "2026-12-04T13:23:15-03:00",
+   "resumen": "El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 6.69,
+   "medios": [
+    "La Nación"
    ]
   },
   {
@@ -1073,45 +1147,117 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 8.66,
+   "score": 6.46,
    "medios": [
     "Ámbito"
    ]
   },
   {
-   "titulo": "Cómo se mide la pobreza en Argentina: qué diferencias hay entre los indicadores de la UCA y el INDEC",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaHRpcmkxUUg4VHRWeEJnbkcxTkVGUGRFUVIzeHpJOEUyczAtSXNXVTJVSUVZYlFrMlUzWmtPWW8tdGRCSUpkalI5UDJlX3lXbllCWXVQLUdScWl3Q2hZRDE3d2xnZE9RRGtIR3VNQWxTRVR0WGNQLWlnb2xIbmlCR1U4M3k4NThiOTA4QkloU1Uwcl9fRExvMEFtT2tkM0d1SFJuX000NVJUdDJIMXY0QnY3T0Z2ZFhDdnFla0VLbDlIdnpHME9ZZ1Itcy1fRTRfX2c?oc=5",
-   "fecha": "2026-12-03T18:44:35-03:00",
-   "resumen": "Cómo se mide la pobreza en Argentina: qué diferencias hay entre los indicadores de la UCA y el INDEC    Chequeado",
-   "medio": "Chequeado",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
+   "titulo": "Martín Redrado advirtió sobre la tensión financiera y la caída de la economía: \"El equipo tiene fatiga de materiales\"",
+   "url": "https://www.ambito.com/economia/martin-redrado-advirtio-la-tension-financiera-y-la-caida-la-el-equipo-tiene-fatiga-materiales-n6352576",
+   "fecha": "2026-12-04T11:14:00-03:00",
+   "resumen": "El economista hizo foco en los instrumentos que tiene a disposición el gobierno e instó a que el BCRA incorpore nuevas herramientas. Señaló que el gobierno libertario pagará la deuda, pero que persisten interrogantes entre los inversores por los próximos vencimientos.",
+   "medio": "Ámbito",
+   "fuente": "Ámbito",
+   "categoria": "nacional",
+   "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 7.82,
+   "score": 6.34,
    "medios": [
-    "Chequeado",
-    "Sol Play 91.5"
+    "La Nación",
+    "Ámbito"
    ]
   },
   {
-   "titulo": "El Gobierno cuestionó el dato de pobreza de la UCA, el más alto desde 2022 (mobile)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVGc3bUhpbnF4T1F0SF9wRlFTZE9ZWm9ya1FLLWM5VHJpaG9yYmRmVDg4UVgwSnpjbEF5T3pPWWNDU3FlU3dmT010WUZtVGh2ZlZLZW1Ib0pZMXFSNG1PUlAwcXJRWS1POXpHM1dPYUJtc21SSjB6ekRYVHJiUS11MnNtb0wxNU9FS1RkbmdCTjFEYXg2UUd3SXl1bVZnSWRRZTNCOUE3b21ORVpZYU1IMVViUEtkdmVIQ0RRWnAxUlg?oc=5",
-   "fecha": "2026-12-03T10:54:14-03:00",
-   "resumen": "El Gobierno cuestionó el dato de pobreza de la UCA, el más alto desde 2022 (mobile)    Mendoza 24",
-   "medio": "Mendoza 24",
+   "titulo": "La OCDE recortó otra vez su pronóstico para la economía argentina: el PBI crecería solo 0,8% este año",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN3VpOE1tbjJDVmo1UEM3UXU1YWVQLXMtTzgzZGtBTlpHcXlTQ2NGVzhKMVlORzFNaWJveFJPRHJQdkNsSmJPcUItLWZMSnl3cm0xdllkd3VMbUNvSUZ2amxhYllHYlFGc3lkUjZFUW1KMTU5SjBMR1NxZmwwUEM2anJVbmZHdmdqTFJGeHpDOGkxeHQwQWxsY3pJTHluX2tjZmwxOFhXQVFJYTAyb1hsYkxzMnBzOE9KRTdIZlZxS0VsZXFwUlEtUzlQYkd0U05acU1jaUR3?oc=5",
+   "fecha": "2026-12-04T12:17:00-03:00",
+   "resumen": "La OCDE recortó otra vez su pronóstico para la economía argentina: el PBI crecería solo 0,8% este año    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.28,
+   "medios": [
+    "LV12",
+    "Los Andes",
+    "TN"
+   ]
+  },
+  {
+   "titulo": "Cachanosky objetó el superávit fiscal de Milei: “Aumentó la deuda en 55.000 millones de dólares”",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmdnbG53QUV1ZlU4QXBJRkZXS2hOUExrTWpxT1ozYkFtTXNRSTBkSEtIbXYyQ3ExTldDcVktVEdmWFlrcG5kN09JalRIcEtMVy1zUl9EZG9vcW80QjBzb0Y4SVdhWUltZjJ1Q3p3MElGYV9FcC1XaXRkWkI5N1R5eGxvd00yazR1X1o3ZnlaeDE4cW8teVJ3bkhHMUx6Y2VNOTdacFNkVUh2S0ZmMWNaYllhSU43eUNrQ3pMVkVfV2Eza3RLeTNPamUzNA?oc=5",
+   "fecha": "2026-12-04T10:03:49-03:00",
+   "resumen": "Cachanosky objetó el superávit fiscal de Milei: “Aumentó la deuda en 55.000 millones de dólares”    ANDigital",
+   "medio": "ANDigital",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 6.15,
+   "medios": [
+    "ANDigital"
+   ]
+  },
+  {
+   "titulo": "Cuándo se conoce el dato de inflación de noviembre de 2026: la fecha confirmada por el INDEC",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMF9mdER6azRuREJscldPSDdNZVJnNjZTUWJwRkljYksxVzRPcHU0SnpPaFBOR05NVldLeUY5eFVhYV9LMzJlbmNLV3QzSEJiSjQ1MDFnbWJYaUZLZmoxcUxMNWoySndxMmktSFhxZFVha2lJOGxiNVlYa1RIdDNPQ1RudmpWNmxyRjR1eG1rT01oZ3RRM2NxQUxscVFyZUdVOVRaQ2RsaFJ1OUMtVWl3TUlCdEhQTXVFQUVmcA?oc=5",
+   "fecha": "2026-12-04T06:01:49-03:00",
+   "resumen": "Cuándo se conoce el dato de inflación de noviembre de 2026: la fecha confirmada por el INDEC    Clarin.com",
+   "medio": "Clarin.com",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 7.6,
+   "score": 5.89,
    "medios": [
-    "Enfoque Misiones",
-    "La Nación",
-    "Mendoza 24",
-    "Mendoza Post",
-    "Radio 3 Cadena Patagonia",
-    "qpasó"
+    "Clarin.com"
+   ]
+  },
+  {
+   "titulo": "Los sindicatos industriales alertaron por la caída de los salarios y el empleo: “Quieren una Argentina para 15 millones”",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbkZmOGRzLXA2LXRIXzVHcHdOWlBfM25MRTE2RWdkR3pDREI2VDNKYkhUMS00b0hZdkhPR3JVam51NmVXWHM3VTMyVEk5bm9IX3NRTmpvLWM0eWZVYUFiN3BLdEcwOVc0SGN0b1BfaWVTXzNybXlYa2JZNVJuaTV0dGJBa2NvVE96a1pmUFREc3BiblVwWTlVV0J1NGJDS0E2cVkySGFrNFhaSHkxZVRsaW9XTUZOOHhjYmFUc2dwV3FlXzA5d3hXMFQ5cFc4U01jVnIxZmRISGZzNXhRa2JsOHNzUU0?oc=5",
+   "fecha": "2026-12-04T08:19:05-03:00",
+   "resumen": "Los sindicatos industriales alertaron por la caída de los salarios y el empleo: “Quieren una Argentina para 15 millones”    DeGremiales.com",
+   "medio": "DeGremiales.com",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.87,
+   "medios": [
+    "DeGremiales.com"
+   ]
+  },
+  {
+   "titulo": "Fuerte mejora: las exportaciones agroindustriales a la Unión Europea crecieron un 23% y aportaron US$4852 millones",
+   "url": "https://www.lanacion.com.ar/economia/campo/fuerte-mejora-las-exportaciones-agroindustriales-a-la-union-europea-crecieron-un-23-y-aportaron-nid04122026/",
+   "fecha": "2026-12-04T12:46:24-03:00",
+   "resumen": "Entre enero y octubre, la Argentina embarcó 7 millones de toneladas, un 10% más que en el mismo período de 2025; el olivo, las frutas de carozo y el girasol encabezaron las subas en términos porcentuales",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.65,
+   "medios": [
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "Estados Unidos redujo 6.000 puestos de trabajo en noviembre y el crecimiento salarial fue débil",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/04/estados-unidos-redujo-6000-puestos-de-trabajo-en-noviembre-y-el-crecimiento-salarial-fue-debil/",
+   "fecha": "2026-12-04T12:11:17-03:00",
+   "resumen": "El Departamento de Trabajo informó también el viernes que, tras realizar revisiones, se eliminaron 78.000 puestos de trabajo de las cifras publicadas en septiembre y octubre. El desempleo quedó en el 4%",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.57,
+   "medios": [
+    "Infobae"
    ]
   },
   {
@@ -1124,58 +1270,28 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 7.53,
+   "score": 5.56,
    "medios": [
     "100.5",
     "Infobae",
+    "Misiones Cuatro",
     "Perfil"
    ]
   },
   {
-   "titulo": "La UCA ubicó la pobreza en el 43,4% y Pettovello defendió la medición del INDEC",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb29HTURCTk9XTVMtbzdEWTc0RVRUUFdrYmF2cmcyaXZfU3RjN1NLN212RjVrZ1JuT3EyQnNSZ0EwenlyZ2pCOVlFcFEtQXM2eGVMMUVwTEhHbGlBNnU3UkloX2JJdlJjajRsYjE3cW96V0dMTlpsbzBFLVNhejJRTjl3VndLejRqel9kSk1HcG1lUWFtSDRreS1uZjdFa1BHR0o5YXItdXAydndXY2dZNThB0gGyAUFVX3lxTFBvb0dNREJOT1dNUy1vN0RZNzRFVFRQV2tiYXZyZzJpdl9TdGM3U0s3bXZGNWtnUm5PcTJCc1JnQTB6eXJnakI5WUVwUS1BczZ4ZUwxRXBMSEdsaUE2dTdSSWhfYkl2UmNqNGxiMTdxb3pXR0xOWmxvMEUtU2F6MlFOOXdWd0t6NGp6X2RKTUdwbWVRYW1INGt5LW5mN0VrUEdHSjlhci11cDJ2d1djZ1k1OEE?oc=5",
-   "fecha": "2026-12-03T09:25:25-03:00",
-   "resumen": "La UCA ubicó la pobreza en el 43,4% y Pettovello defendió la medición del INDEC    Mendoza Post",
-   "medio": "Mendoza Post",
+   "titulo": "Cómo se mide la pobreza en Argentina: qué diferencias hay entre los indicadores de la UCA y el INDEC",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaHRpcmkxUUg4VHRWeEJnbkcxTkVGUGRFUVIzeHpJOEUyczAtSXNXVTJVSUVZYlFrMlUzWmtPWW8tdGRCSUpkalI5UDJlX3lXbllCWXVQLUdScWl3Q2hZRDE3d2xnZE9RRGtIR3VNQWxTRVR0WGNQLWlnb2xIbmlCR1U4M3k4NThiOTA4QkloU1Uwcl9fRExvMEFtT2tkM0d1SFJuX000NVJUdDJIMXY0QnY3T0Z2ZFhDdnFla0VLbDlIdnpHME9ZZ1Itcy1fRTRfX2c?oc=5",
+   "fecha": "2026-12-03T18:44:35-03:00",
+   "resumen": "Cómo se mide la pobreza en Argentina: qué diferencias hay entre los indicadores de la UCA y el INDEC    Chequeado",
+   "medio": "Chequeado",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 7.14,
+   "score": 5.5,
    "medios": [
-    "El Ágora Digital",
-    "Memo.com.ar",
-    "Mendoza Post"
-   ]
-  },
-  {
-   "titulo": "El Gobierno volvió a criticar el informe de pobreza de la UCA y explicó por qué defiende la metodología del INDEC",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblF1eTIyc3NBd0pYRDFrVGpzbFNwU2dQYVpZSVZaSG9HMWVYd1pBNjJfYy1pQkxPRTVFU2NQSC1VdXRyT2lEdmd3TW40empKQV9MSVJmYTI3TEdmVmNzeWw2NC1HeVhOMWZTUTRYdVRQVWZZMnRjVHlIejJhQVY2a3hSWHVOa0MydG1UZnBTVFgwR2JnRlBzUFB2TVRjam02dk5OdDBpaXkyanRjSUxiSmtjUTVLallTQ1J4R0wzT2VKa0hPdlFfUExaaHlKcVplZ1ROWUFxdDI?oc=5",
-   "fecha": "2026-12-03T23:29:39-03:00",
-   "resumen": "El Gobierno volvió a criticar el informe de pobreza de la UCA y explicó por qué defiende la metodología del INDEC    El Día de Gualeguaychú",
-   "medio": "El Día de Gualeguaychú",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 6.41,
-   "medios": [
-    "El Día de Gualeguaychú"
-   ]
-  },
-  {
-   "titulo": "Alertan que la apreciación del dólar dificultó la compra de reservas necesaria para enfrentar los vencimientos de deuda",
-   "url": "https://www.infobae.com/economia/2026/12/03/alertan-que-la-apreciacion-del-dolar-dificulto-la-compra-de-reservas-necesaria-para-enfrentar-los-vencimientos-de-deuda/",
-   "fecha": "2026-12-03T12:34:11-03:00",
-   "resumen": "Un informe de la Facultad de Ciencias Económicas de la UBA advierte que el menor ritmo de adquisiciones del BCRA de los últimos meses puede complicar el programa financiero. Los riesgos de priorizar la desaceleración de la inflación sobre otros objetivos",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 6.02,
-   "medios": [
-    "Infobae"
+    "Chequeado",
+    "Sol Play 91.5"
    ]
   },
   {
@@ -1188,11 +1304,107 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 5.91,
+   "score": 5.05,
    "medios": [
     "A24.com",
+    "Diario El Día de La Plata",
     "El Litoral",
     "Mendoza Post"
+   ]
+  },
+  {
+   "titulo": "Rosario: la actividad económica cayó casi un 20% y la industria perdió peso en la ciudad",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2xMUHdGX0kyR0NBR2RZb004WVJjXy1ldkk0QTEzQ01zZ09HWlRsa0N3aTlQbjZqSVVIVDVCdUdjSFpXbkdxNm9GU25ndm9kY2pZeGc3b0c4b1FTdWxzMEpqbEplYjcwd2J3dXR6Qzg2X2JGdlhZUlN6Y29TbnYwNURsZkZkTE90QlRadzVuRXprQmFsYWtOTEZpN2NkT2U4eWlQVEVzeFl6MUg0X0FsX0FoSXBzNThHckNqX2NB?oc=5",
+   "fecha": "2026-12-04T14:18:19-03:00",
+   "resumen": "Rosario: la actividad económica cayó casi un 20% y la industria perdió peso en la ciudad    Infocielo",
+   "medio": "Infocielo",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.89,
+   "medios": [
+    "Infocielo"
+   ]
+  },
+  {
+   "titulo": "El Gobierno volvió a criticar el informe de pobreza de la UCA y explicó por qué defiende la metodología del INDEC",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblF1eTIyc3NBd0pYRDFrVGpzbFNwU2dQYVpZSVZaSG9HMWVYd1pBNjJfYy1pQkxPRTVFU2NQSC1VdXRyT2lEdmd3TW40empKQV9MSVJmYTI3TEdmVmNzeWw2NC1HeVhOMWZTUTRYdVRQVWZZMnRjVHlIejJhQVY2a3hSWHVOa0MydG1UZnBTVFgwR2JnRlBzUFB2TVRjam02dk5OdDBpaXkyanRjSUxiSmtjUTVLallTQ1J4R0wzT2VKa0hPdlFfUExaaHlKcVplZ1ROWUFxdDI?oc=5",
+   "fecha": "2026-12-03T23:29:39-03:00",
+   "resumen": "El Gobierno volvió a criticar el informe de pobreza de la UCA y explicó por qué defiende la metodología del INDEC    El Día de Gualeguaychú",
+   "medio": "El Día de Gualeguaychú",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 4.76,
+   "medios": [
+    "El Día de Gualeguaychú"
+   ]
+  },
+  {
+   "titulo": "El Gobierno cuestionó en un informe el índice de pobreza de la UCA y respaldó las estadísticas del INDEC",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVkdYZldVUGp0QTJvUHlUa1dKMTZjalQzTVB2a3NBdEZNekxwX2didmF3WEg4Rm9PMEUxSlJwbWoyNzRwa0tWRkhwT1FuZDJWLUxkcE15VnpLcDV2dzItZmpQU0tacFFfTmVpUFlIbjRDd0JjWWZ3RkF4RGFkSXF0VVpjTW45N3NucjhKOGtJblk1S3ZEQ2ktVWctWVRvaHk0bExNaXV5RWZMMzg3VG04UzYyWHlZU3JVTU1jc20tOHpGaVoxM0gyZ1UzdTJ4Z9IB0wFBVV95cUxQSDlCUzNCTmlIZjZGLWtNMkk1NW1UTnZHaUtXVHM2VkpoUGdrV0JCR1pRajQ2MGQ5TldRUjBSdmYySndjRE1sclRuOThQOVlPenozejFmd1U4cWhYOUxuZkZGSnVUYjdVblU5NEdVZ2FxX0QxSlVpbzYwSllZWEpnbFZrYUhZUEJLcG9QT09MeV9SXzdlbXk1Vk1JSmlIVlZYRkJVSms1WVZZR2d6aUczZVoxRWxreWVDNnpCWS04Wm1zcVlrbEhzcXBOTkxsdTMwTEtF?oc=5",
+   "fecha": "2026-12-03T21:22:00-03:00",
+   "resumen": "El Gobierno cuestionó en un informe el índice de pobreza de la UCA y respaldó las estadísticas del INDEC    A24.com",
+   "medio": "A24.com",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 4.39,
+   "medios": [
+    "A24.com"
+   ]
+  },
+  {
+   "titulo": "Dólar, inflación y actividad: qué proyecta una importante consultora internacional para Argentina",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeEhPdl9uZUZKdWRsS0RIdC03dERIY2NqbVFJYXl2QmxBbzJhWnBQeDFPWHZwYU1nNElSbnZkTkNyaDhHYm9mRGxRUGhPa0pQME5udGtSTTFTb3ZHNHp3ajR3ZzU1MWpfeVpPQjh0TlFfakstX1VaS0x5ZHlqbU1PLXZPSmRMbFBMeUIySm00RlV3LUFYVWVieXM4VndQekJMWXgyaFZhMnhtQlFZMlppZ2ZRazlDd3pnaWdIRF9VeUlZdU5HOXJFRXNmU1B4X3R0d3JyQnUxZm9Sa2xncjFqX2ZBOA?oc=5",
+   "fecha": "2026-12-04T09:43:43-03:00",
+   "resumen": "Dólar, inflación y actividad: qué proyecta una importante consultora internacional para Argentina    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.36,
+   "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "Pettovello cuestionó el dato de pobreza de la UCA",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHIxVjQxTURFNW9ibXF1RHVBcjNhRThoWG5MNWpFaVJndHA2M0lmM0FYN2MyS2ZsUW5ncDhmYmhFR0x1Mi1WcXZ2VjdpaWxoZEM4WHd5XzluMEt4cjNaT3NsX3JfaW5yejY5Z3MtVXp4T1JCNGVLbmI5LVNST0VkUWlWaGwxNjVfelNfWmVVZ9IBjwFBVV95cUxPMHIxVjQxTURFNW9ibXF1RHVBcjNhRThoWG5MNWpFaVJndHA2M0lmM0FYN2MyS2ZsUW5ncDhmYmhFR0x1Mi1WcXZ2VjdpaWxoZEM4WHd5XzluMEt4cjNaT3NsX3JfaW5yejY5Z3MtVXp4T1JCNGVLbmI5LVNST0VkUWlWaGwxNjVfelNfWmVVZw?oc=5",
+   "fecha": "2026-12-03T09:55:50-03:00",
+   "resumen": "Pettovello cuestionó el dato de pobreza de la UCA    Mendoza Post",
+   "medio": "Mendoza Post",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.32,
+   "medios": [
+    "Enfoque Misiones",
+    "La Nación",
+    "Mendoza 24",
+    "Mendoza Post",
+    "Radio 3 Cadena Patagonia",
+    "qpasó"
+   ]
+  },
+  {
+   "titulo": "Anuncio oficial | IRS confirmó un nuevo descuento de hasta 1,700 dólares en crédito fiscal para quienes hagan esta contribución",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLV9GdjRTaUM4clJjSDBQeWFIeGN4MXVSQ2dRbEh4MjhNM21STW1zaHlBcko3aUFRcDBPV244Q1lOcVRWSlA2eHBQLUh1Skk2bWFOX0xxLS1vcVN6MFlmcFJNSHFqN1IzLTdmNE9qY3ZVNTJTNVBaQldUV25BNnh1NUU3NEtSZW50aHJDd2ZWZzlQcEdxamVlLXFkZnh1ZTN5SlBsUEt4QnlaV0VrOFhGV0NBUlFGMi1lSE5JRHRmTE5LaXBXR0N0TWltUm5RYW9GM3dHOTB6U0NIdFZEc1Bjb1Z4bHV2NVBNNUNVV1lfT1I0UUVEWjV6M0tmTzlTTkdYWEZJatIBnwJBVV95cUxNOERiRW1OWkxUVExQWDRSUlVxZmQ1VWRkOTA2czdSLVgwSWt4NmV1TWJLR1hTWnNMbEdjbXg0dEtTOXZNR2wtT0d2ZFk2ZlRKYmFXS1pteExpc0dGWFNtaGlyZ3gzN29SMnVQM09aaHFnU2U4bFMtR2c3ZXE2a3BoVXNuWnFvMzBwcFhvNGRXZHZ4VV90WGVBc3B6VXhYTWQ5OWR4emNNV2dsYkZMN0hEWmpSMjRIRFNNVWF2UHZDa2dVVE9ULUVIa21rRjc0U05OaTdMcFJjeDg2dTloRExjdVRwd0E0dThKYkZvTkxuSGRTazBKa0htUWItLVFfaHltakZiWHk0dHByQ1NiZWtNYldXaGJzcnFHRUowRnNuTQ?oc=5",
+   "fecha": "2026-12-04T08:41:46-03:00",
+   "resumen": "Anuncio oficial | IRS confirmó un nuevo descuento de hasta 1,700 dólares en crédito fiscal para quienes hagan esta contribución    El Cronista",
+   "medio": "El Cronista",
+   "fuente": "El Cronista",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.24,
+   "medios": [
+    "El Cronista"
    ]
   },
   {
@@ -1201,13 +1413,44 @@
    "fecha": "2026-12-03T20:26:58-03:00",
    "resumen": "«Un dato de baja precisión»: el Gobierno cuestionó el 43,4% de pobreza de la UCA y ratificó al INDEC    Eduardo German",
    "medio": "Eduardo German",
-   "fuente": "INDEC/BCRA (GN)",
+   "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 5.88,
+   "alcance": "mendoza",
+   "score": 4.23,
    "medios": [
     "Eduardo German"
+   ]
+  },
+  {
+   "titulo": "La OCDE recortó su pronóstico de crecimiento para Argentina: prevé una suba menor al 1% en 2026",
+   "url": "https://www.ambito.com/economia/la-ocde-recorto-su-pronostico-crecimiento-argentina-preve-una-suba-menor-al-1-2026-n6352697",
+   "fecha": "2026-12-04T15:09:00-03:00",
+   "resumen": "El organismo estima 0,8% de crecimiento para este año, disminuyendo del 1,8% que preveía en septiembre. Además, estipuló una inflación de 33% este año, la más alta entre los países que releva. Los detalles, en la nota.",
+   "medio": "Ámbito",
+   "fuente": "Ámbito",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.19,
+   "medios": [
+    "Economis",
+    "Ámbito"
+   ]
+  },
+  {
+   "titulo": "Entre el dólar y la inflación: cuánto aumentaron los autos 0 km en diciembre y qué modelo bajó de precio",
+   "url": "https://www.infobae.com/economia/2026/12/04/entre-el-dolar-y-la-inflacion-cuanto-aumentaron-los-autos-0-km-en-diciembre-y-que-modelo-bajo-de-precio/",
+   "fecha": "2026-12-04T02:17:52-03:00",
+   "resumen": "Solo una marca decidió mantener sus precios con ajustes mínimos, mientras otras aplicaron subas de hasta 7% en algunos modelos. El detalle de cada una.",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.19,
+   "medios": [
+    "Infobae"
    ]
   },
   {
@@ -1220,7 +1463,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 5.76,
+   "score": 4.1,
    "medios": [
     "Mnews"
    ]
@@ -1235,24 +1478,39 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 5.57,
+   "score": 3.91,
    "medios": [
     "Letra P"
    ]
   },
   {
-   "titulo": "Entre el dólar y la inflación: cuánto aumentaron los autos 0 km en diciembre y qué modelo bajó de precio",
-   "url": "https://www.infobae.com/economia/2026/12/04/entre-el-dolar-y-la-inflacion-cuanto-aumentaron-los-autos-0-km-en-diciembre-y-que-modelo-bajo-de-precio/",
-   "fecha": "2026-12-04T02:17:52-03:00",
-   "resumen": "Solo una marca decidió mantener sus precios con ajustes mínimos, mientras otras aplicaron subas de hasta 7% en algunos modelos. El detalle de cada una.",
-   "medio": "Infobae",
-   "fuente": "Infobae",
+   "titulo": "Dólar, inflación y actividad: qué esperan los analistas para la economía argentina en 2027",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcVp5SkhKcEthaTVKTzduanBRbElmSnN4eWRhQTNZMzRxWnB1WjB0VnppU0RyM01UcUpkM2dYQkNmMllmRF9KTWNJNXFCNWRfa0ZjeF8zV0RSR3lMQmQ1dDA0X3dGdjZpVXo2b0c5anhtX3JsWkdHVzMySHZ4N240MjZMOVhTamFUcnlYNktTcHZRcXZaVDZJUHZlWTBERGZLMkFoQWp3RWg3Y3MwZ1MwbzBIajM4ZThtRmJFVHdfLW40UzhnczdJNk5zS1pMMGRKTklXTUdKWDdpWVpGM05jVC01Zm1BTGdDUUt4ZUszcVFDc2hSV0HSAYoCQVVfeXFMUFJITmpOdFpqTGw1b0EzR0N0ZThoaUpMNE9LSEwzUDhxYTVSWC1JU2U0S0JaLW0zTkNHNDRJNXBQVm1JcmplZERYUEpoLWl5SHdOZmlNQVFuYnRMdnlLSlgyelk2bmwwT1ZBYWdma1JZWWdMVGpqV1lmX2xFcUhkVTRpMDJIRXctdFg4ZnhkYWJrdkwtS0FsaHZUcHg2T2ZFTi0zYXBuejRKYWJJOW5xWHV2ZFBkYnpSd2FocFRZOXYxeHFycGNVQ0lPYWtWMl9WM1ZCd3lTMU9wWmxSckwyenBOS2plTEFCV0piY0xEMEZLdkZYNUZLWks5TkRueDlkNXhXalAzX3dJU3c?oc=5",
+   "fecha": "2026-12-04T05:50:00-03:00",
+   "resumen": "Dólar, inflación y actividad: qué esperan los analistas para la economía argentina en 2027    TN",
+   "medio": "TN",
+   "fuente": "Google News economía argentina",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.52,
+   "score": 3.9,
    "medios": [
-    "Infobae"
+    "TN"
+   ]
+  },
+  {
+   "titulo": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
+   "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-desafiante-dilema-que-enfrenta-el-bcra-2027-n6352424",
+   "fecha": "2026-12-04T00:00:00-03:00",
+   "resumen": "Las mesas miran las reservas, los vencimientos en dólares y el riesgo electoral. Las alternativas de financiamiento y sus costos para la economía.",
+   "medio": "Ámbito",
+   "fuente": "Ámbito",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.88,
+   "medios": [
+    "Ámbito"
    ]
   },
   {
@@ -1265,55 +1523,86 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.39,
+   "score": 3.85,
    "medios": [
     "Infobae",
     "La Nación"
    ]
   },
   {
-   "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandarán los proyectos",
-   "url": "https://www.ambito.com/economia/rigi-aseguran-que-las-pymes-argentinas-ya-producen-el-70-los-bienes-metalmecanicos-que-demandaran-los-proyectos-n6352240",
-   "fecha": "2026-12-03T19:03:00-03:00",
-   "resumen": "El relevamiento fue realizado por ProPymes, el programa de desarrollo de proveedores del Grupo Techint. El estudio también señala que existen capacidades locales para desarrollar la oferta del 30% restante.",
+   "titulo": "El INTA cumple 70 años: los 10 hitos que transformaron para siempre el agro argentino",
+   "url": "https://www.lanacion.com.ar/economia/campo/el-inta-cumple-70-anos-los-10-hitos-que-transformaron-para-siempre-el-agro-argentino-nid04122026/",
+   "fecha": "2026-12-04T13:27:14-03:00",
+   "resumen": "Desde el primer mapa de suelos de la región pampeana hasta la secuenciación genómica de plagas y la exportación de genética local, un recorrido por las innovaciones del organismo que cumple 70 años",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.83,
+   "medios": [
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "Alertan que la apreciación del dólar dificultó la compra de reservas necesaria para enfrentar los vencimientos de deuda",
+   "url": "https://www.infobae.com/economia/2026/12/03/alertan-que-la-apreciacion-del-dolar-dificulto-la-compra-de-reservas-necesaria-para-enfrentar-los-vencimientos-de-deuda/",
+   "fecha": "2026-12-03T12:34:11-03:00",
+   "resumen": "Un informe de la Facultad de Ciencias Económicas de la UBA advierte que el menor ritmo de adquisiciones del BCRA de los últimos meses puede complicar el programa financiero. Los riesgos de priorizar la desaceleración de la inflación sobre otros objetivos",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.81,
+   "medios": [
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "Es oficial por el BOE: Hacienda modifica los formularios fiscales y exige nuevos datos sobre las inversiones en acciones y las ayudas a agricultores y ganaderos",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQaUtwWnkxcXdlaE1kZkhlMFMwVGcyQnFIRVpWT1VDdGctbzREUUZkTzJ1Z1lhQmZVb2FYdnJUWEgzLVhMcWFtNk9XR2hER0w0MVVhTEVoc3NGbGxScWZkMDBaaHNic2t5cldmUVpMWEFSeENxVEZzVklrN25BOVQtanU3eGRPUmVqYW0zaTl6MTJEdDJZZlhicUFFeUQ1SU11SUQ5ZHJxRHpsU2xUYlItRXcwRVh5UUJ3bTRsMEs4YUltdU9SaTRrZlZvQTVKVjBCOGFYYjVlbklvYVE0Tm1SLWxhWEVXZThuT2JzTWJfOGZ3VVhuSVVORWVCQzBZYlRUcXNQQzVZZWpFeHJ4Z3pEbC1DNlBRcXBDTjdzSFFZb1ZLVW5lNVVZS0xicWhJMDjSAcoCQVVfeXFMTjFSc3ZMbG4tRjNNTGdwU094QzZwN29WREtlbzVER2s3MmxxM1BRb2Fhc05aUkR1QTJzekY4NEVtMjZ4VVlZSUUwS1FNTEVjdzFJaV9OWlJybzAzYllYQkRjYlFNSEUtTzJrMWRWRUo0X3FQbmJqemZHMVNRSTNGZWVzcGFBNmFvZ3FOdU05ZXdka1NxajZKNzBIQXZYbHl1YlNrZWtzaHgxTHVhVFo2bm1mRk13MGFkcjJjYjc0T3lmZDM2Z2V4WE80dFFRM0FCaEJIRG93R0RsMmlUY0piZDJ4TTVlVTBqQWIzazdVeEhER3lFRU9KR2hBeWRGbUVzbzBUNTAwcGlXVVJFaWQzclFDX3dxTHEwUC14aVRDVWhwSUc0X2F0VWRXTlo1Z210SUF1LUdZLUhrSHI5RWllZXBTeG9IY0RGNU13?oc=5",
+   "fecha": "2026-12-04T12:49:17-03:00",
+   "resumen": "Es oficial por el BOE: Hacienda modifica los formularios fiscales y exige nuevos datos sobre las inversiones en acciones y las ayudas a agricultores y ganaderos    El Cronista",
+   "medio": "El Cronista",
+   "fuente": "El Cronista",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.77,
+   "medios": [
+    "El Cronista"
+   ]
+  },
+  {
+   "titulo": "Cayó el empleo en EEUU y sorprendió al mercado, pero no cambian las expectativas de suba de tasas de la Fed",
+   "url": "https://www.ambito.com/economia/cayo-el-empleo-eeuu-y-sorprendio-al-mercado-pero-no-cambian-las-expectativas-suba-tasas-la-fed-n6352601",
+   "fecha": "2026-12-04T12:24:00-03:00",
+   "resumen": "La decisión se conoce a pocos días de que la Reserva Federal (Fed) se reuna para decidir si subirá la tasa una última vez antes de que termine el año.",
    "medio": "Ámbito",
    "fuente": "Ámbito",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.26,
+   "score": 3.73,
    "medios": [
     "Ámbito"
    ]
   },
   {
-   "titulo": "Lo que se dice en las mesas: el desafiante dilema que enfrenta el BCRA en 2027",
-   "url": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-el-desafiante-dilema-que-enfrenta-el-bcra-2027-n6352424",
-   "fecha": "2026-12-04T00:00:00-03:00",
-   "resumen": "Las mesas miran las reservas, los vencimientos en dólares y el riesgo electoral. Las alternativas de financiamiento y sus costos para la economía.  ",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 5.2,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Pobreza UCA vs. INDEC: por qué subió al 43,4% y qué miden",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYkZOQm9Lb2xETkhqaXRXRHFNNVpxdmU2cWJoRC1yUlZmTHNTTTM4WFRndGQ4SEVNdXJLa0Y2ZUJReDlmTU05QkZQVHdVOHhQQUF5T08xQlFTSjFEaXpad1RDVWhORTI1cEllWlBxbHBTVEtQY3pCTnFRMUFXN0JhWW56S3JVN0RHMDlZekM0Q0F5M2RMYjduZTlZME0?oc=5",
-   "fecha": "2026-12-03T15:25:00-03:00",
-   "resumen": "Pobreza UCA vs. INDEC: por qué subió al 43,4% y qué miden    En Orsai",
-   "medio": "En Orsai",
+   "titulo": "La UCA defendió su informe de la pobreza y le pidió al Gobierno actualizar los indicadores del Indec",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVVhORHM4Z20tUS1vV0RFMl9qT3lwdXlzTzljY3J3a1VMMHFiS2tucWw4QVgySi1oa3dMa3ktVVVwcWRKTkNpYjAyQ1R6ODZ1NTlpZUxlSFJ1Yl9xQW9ZM0hMVGtIY25QQUd0NmdMUnJaUzJKY0ZMdFRNMXJTdXhGNGxGSThHRTBIYUJyc0V3RHhrenJaUlRabGJFYUVteG1RaUppblRQdGRFM2JpeVNsMmdTdzBHVmZtV0ozdjFlUG9CUUJZdGVveVRQcVViRGoyanp3TlpFdGdGZktpUVdPMzJneERiWnloMlViUnNzNWjSAfYBQVVfeXFMT2c0UnBSRURfbUNxcDdqdERoNWNJeEN0akF3WGJoVTdYSVUwV1FZUXZYUzduUmxpVmd2V192TUVPcDlpcUpLMjBaSUlSVzNpX2RSX2kzQVdzNE1sN2t5WWZhaGcybzJFWXdSbnBGb0g0bFBPYUhaUWVUbUluZTlBWjBDUlU4VFprdmlWb0dMcGRyZWtzeDVSUlVYaVVHSzV2U1BXTkJuRThnOVB0NnNsNlVKdmNGck9US0k2SHVFUXdSX2MxaEF3bDZOYlZDLVoyYVE1VjRidmxBOTBBLVVpSnI2YVJ3elJFMmpnZXdkc2Z4VU01MXhn?oc=5",
+   "fecha": "2026-12-03T11:25:21-03:00",
+   "resumen": "La UCA defendió su informe de la pobreza y le pidió al Gobierno actualizar los indicadores del Indec    Cadena 3 Argentina",
+   "medio": "Cadena 3 Argentina",
    "fuente": "INDEC/BCRA (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 5.01,
+   "score": 3.73,
    "medios": [
-    "En Orsai"
+    "Cadena 3 Argentina",
+    "Nexofin"
    ]
   },
   {
@@ -1326,305 +1615,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.87,
+   "score": 3.54,
    "medios": [
     "Ámbito"
-   ]
-  },
-  {
-   "titulo": "El Gobierno empezó a usar su “bazuca” para contener el dólar y el aumento de la brecha cambiaria",
-   "url": "https://www.infobae.com/economia/2026/12/04/el-gobierno-empezo-a-usar-su-bazuca-para-contener-el-dolar-y-el-aumento-de-la-brecha-cambiaria/",
-   "fecha": "2026-12-04T02:18:25-03:00",
-   "resumen": "En las últimas jornadas se intensificaron las ventas de futuros de tipo de cambio y de bonos ajustados al tipo de cambio oficial para enfrentar la mayor presión dolarizadora. La diferencia entre el oficial y el MEP volvió a ser inferior al 1%",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.6,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Las elecciones de 2027 condicionan el riesgo país: la fuerte brecha entre dos bonos que expone el temor de los inversores",
-   "url": "https://www.infobae.com/economia/2026/12/04/las-elecciones-de-2027-condicionan-el-riesgo-pais-la-fuerte-brecha-entre-dos-bonos-que-expone-el-temor-de-los-inversores/",
-   "fecha": "2026-12-04T02:16:49-03:00",
-   "resumen": "Los rendimientos de la deuda con vencimientos previos y posteriores a los comicios muestran la cautela del mercado ante la continuidad del programa económico, en una jornada marcada por la volatilidad global",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.6,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Créditos en dólares contra exportaciones, el nuevo boom bancario",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUZxSEdkU2xDVW5GUFROYVdZb0FpNjFfT3prNjFGZnB2N1VsZkdSS25YY2JlLTJoSm9rZWlodlgzSDdwODB5QnpnOHYyYjdmSDVuN0hON3NsY2lkNGZsUGM2amdkQlFmYUJPMllUS2Job3lIUkFnOGJ5LW9PWk93ZWJsRUo5LTJKMGVLX1VGbEJGVlNUT3Q5UDItSUdEMFpSNzhUUjcwVHBPbU3SAcYBQVVfeXFMUGYzcW9qSVZxSjhtSzFMU3ZqREM4SWMxTUlLSmp0V3JvZ2gwV3M5b25zSlZGblQtMjZWdTBXbXFfMG14Y1VhTDg1cWxtZnlwa0Rva0JOUnBhRmU0WmhrZGlZb0JzQjRWTk5fcGJ4V3hidDZNTzBqSW1FNFgwOUlyN2tPZDE2aDVwWFNJNkVLYzJfYzFFY1FUMFBnWkJfZ1N3QkZyc3BMZlYzVkxnNTFkT0haYW5yT2l4azV3Z1h2VjBZdzI1czR3?oc=5",
-   "fecha": "2026-12-03T18:25:21-03:00",
-   "resumen": "Créditos en dólares contra exportaciones, el nuevo boom bancario    El Cronista",
-   "medio": "El Cronista",
-   "fuente": "El Cronista",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.42,
-   "medios": [
-    "El Cronista"
-   ]
-  },
-  {
-   "titulo": "Puja entre el Gobierno y la UCA por el dato de pobreza: \"Es hora de que el INDEC actualice los indicadores\"",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNmx3XzktU04zdl84d0NFc24ydjRIWFRTWlduZlN1V1NSTmJ1WmZqcjRLb0d0eHRlVGdIWVdwWV9lZWZhRTBmNW5oRTlmdU4tUUt4ekUxYkZkYU9sZWZiR0JtNkRDd2NoX19RSERUMVBoVE4wSUNUTGtWZU5yTTBKX2NxVTRZMV9VVnJZMERLc3R3SHVYaTdwZ190RzlyRm9wdVV4RHpMZzhMaXlaODVIWVRhZlc2eExEa1R0UWQweExEYXl4eTIxdmt4REpmaV9pMkQwckRqcnBxSzNtWjZfRUEyUVBDNjlIc2p4NHNJU1BPb3NoQ284RU5R0gGIAkFVX3lxTE1QNkdmbE5kc2lnMkU1RE96QXZ3RTducDFMZVBnZFlxdm1RVFd0TFNMcFdjSWo2ajRmNnJoM2RURk1vVVV0THIxN0Y0VU1UU0pIY20zR1lvZ19FNG1tVVRUc2NycFZSaXA3R0w4OFlJTV8xTHdZSjFhTG1tenRWZFRWRDd4NVBXNTJEbThyYTZ6SzYxUzBJX3Bnb3ROUkJSQUdfY0txNHc0Qjk4aWhBeDZpeHJWbXoweVRaRmtxVWlXbXZGSkgzdWRrMEFIdUI2TzdRbFdlR2xtenFBS2dqWFpfRmt1OTk4RHBSSTE1U1l0dmxxYW5QOUp1VDFKZmFhbkwtRFBsRzZJcw?oc=5",
-   "fecha": "2026-12-03T12:01:14-03:00",
-   "resumen": "Puja entre el Gobierno y la UCA por el dato de pobreza: \"Es hora de que el INDEC actualice los indicadores\"    El Canciller",
-   "medio": "El Canciller",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 4.42,
-   "medios": [
-    "El Canciller"
-   ]
-  },
-  {
-   "titulo": "La UCA estimó que la pobreza alcanza al 38,3% de los argentinos y explicó por qué supera al Indec",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnlZN0dzNTlLektVMkJEelk1aE5aZHJlVUtnbmNvT3RsQUdVdy1rd3J4dDU4X3NSTERKczlsVjFXTHdfXzRWb2xlNEpSMVJ0S2tUcU4yNmJRNjR1Tl9nVjd6a2p2ZWNnTXBrTkQ4YlU5NVFnSzdjMjVfZmNZM1VUaEFGRnNFeXBGZXJQdEpXb1ZkSjlpNzFHOENXZk9Cbk1VOGtlakloNnQ0X3pzNkxmUXVmUm5KcnZLNmo2QjBQYmx5QzM4NGxLNWQybkJIMGhLN0pmdA?oc=5",
-   "fecha": "2026-12-02T18:25:18-03:00",
-   "resumen": "La UCA estimó que la pobreza alcanza al 38,3% de los argentinos y explicó por qué supera al Indec    Diario de Cuyo",
-   "medio": "Diario de Cuyo",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.05,
-   "medios": [
-    "Cadena 3 Argentina",
-    "Diario de Cuyo",
-    "Infoqom"
-   ]
-  },
-  {
-   "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este jueves 3 de diciembre",
-   "url": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-jueves-3-de-diciembre-nid03122026/",
-   "fecha": "2026-12-03T11:26:39-03:00",
-   "resumen": "El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.03,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "Una funcionaria de Milei cruzó a la UCA por los datos de pobreza: “La única medición real es la del INDEC”",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1ci02cnNWckxCaDJLTHpBZ0t4VVlaRXVqbUpoVmZMTVdxRzVXdC14UXZBN0VCemtvLXhER2s3RzZnTk03UkRKcUstTXdBWmFMLXh0Qkl5QnJtMWtMWmZ5b0wtYkhENU9JaWZ4c1YwMUI2SXFxLXc?oc=5",
-   "fecha": "2026-12-03T09:26:00-03:00",
-   "resumen": "Una funcionaria de Milei cruzó a la UCA por los datos de pobreza: “La única medición real es la del INDEC”    Diputados Bonaerenses",
-   "medio": "Diputados Bonaerenses",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.97,
-   "medios": [
-    "Diputados Bonaerenses"
-   ]
-  },
-  {
-   "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este viernes 4 de diciembre de 2026",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUhUQmRpR2FJc1YwclFud3pteGxLYktYNVJGMjdkWFpTSFRzTzdMSElGb2ZFTEFVc0xpY0lxbnVvLUZQakpzX0R6QktqY0hMc2JYeWNTZEROeEtIOGlMamJyb1NpXzdlamt4TWh3YUVjR2FEMTB4ZFFkVWJPX1lpUzVuOVIwcHRIbGgzVk03Mm1ydk1LcHBndllCTWdMS3ZwU3FLeWJwbVVNamltVzNxaHBDMGctNjBLWXpvUnljeU7SAcYBQVVfeXFMTUpTX0FKajRRMVNnRUstZUNoaXRNWkRXbUo0amE2Vi0xR2p0allNRVlvdG54Qlp6bWFYRklnN3pQT3VBcmhBdzAyZVd6ZkZJaDlydEJsd1BtV0szZThzQmJnRUZGMVlVanBPVFJDN196M0RMamhvdElnREIweXBtSDF0dXl3T1RRWFJneUJGTGFnZ0xVZkYzUVZSQTZldUwwQ3g2TUhRV3BaSkdUaWtsWUEwS2tUdGhwQ3N6bVhnS055VFdBWmlR?oc=5",
-   "fecha": "2026-12-04T00:00:00-03:00",
-   "resumen": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este viernes 4 de diciembre de 2026    Sitio Andino",
-   "medio": "Sitio Andino",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.9,
-   "medios": [
-    "Clarin.com",
-    "Clarín",
-    "El Cronista",
-    "Infocampo",
-    "La Nación",
-    "Sitio Andino"
-   ]
-  },
-  {
-   "titulo": "Presupuesto 2027: Dib Ashur anticipó un año complejo y puso el foco en sostener el empleo",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOc0RHYlFlcnREajAtSEcxYWF1MnI1U2kzYk9sbGw0bW9SY3c4alN6cFljeFBLZzgyUHJ1OHNlX1F5Q21XNDNTTjhBOG1fdVpoRlJOcGFLQnVLS21XSndvajN0VnJuQ29VMVo0Q2llSFRWb0h6X2NYZDlNWk5xbGZCUWtPYVZaSUxRc2V0V0FSb1VMU2c3NWsyVE1zLVY5YV9EUlFoaWpsU19fYlh4aEZIa1ZTUXlGQmJEVm5QbnNhc1pEZmdKS1FF?oc=5",
-   "fecha": "2026-12-03T19:51:00-03:00",
-   "resumen": "Presupuesto 2027: Dib Ashur anticipó un año complejo y puso el foco en sostener el empleo    Página|12",
-   "medio": "Página|12",
-   "fuente": "Página/12",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.85,
-   "medios": [
-    "Página|12"
-   ]
-  },
-  {
-   "titulo": "El Gobierno cuestionó el informe sobre pobreza que hizo la UCA: “El problema parte de la base estadística del dato”",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWW9yTUFtXzQ3bEp6enE0OW9yZ3pWb01qZVpsUWR3T0U5MzYyMl9uUlB5azM1Yy1LX3RKdFVNV1A3OUw1dDNlMDdfMFIwOG9sUDRpQTJNUFRYVm5iXzU0WExlR0Qwc0Y1UDNwUW5zQnpqSDhpTzdBa0Y5TmVRYm1JTEUxQjRBeDdRMmdOcGhWWEwzaEVhWkREMDdocERGN3g3Vjl6eWx4MWtXQndZRzhrcGt6U2dGUExjekpmLVdCRC1GSUtjbGZrM1BLZWUwbzlDZ0JZbGs2eEZ4bEMzTmNfVnl3?oc=5",
-   "fecha": "2026-12-03T19:33:26-03:00",
-   "resumen": "El Gobierno cuestionó el informe sobre pobreza que hizo la UCA: “El problema parte de la base estadística del dato”    qpasó",
-   "medio": "qpasó",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.44,
-   "medios": [
-    "qpasó"
-   ]
-  },
-  {
-   "titulo": "Litio, energía e inteligencia artificial: Argentina y Corea del Sur buscan sellar una nueva alianza estratégica",
-   "url": "https://www.ambito.com/economia/litio-energia-e-inteligencia-artificial-argentina-y-corea-del-sur-buscan-sellar-una-nueva-alianza-estrategica-n6352375",
-   "fecha": "2026-12-03T20:26:00-03:00",
-   "resumen": "En la apertura del Foro de Comercio e Innovación Corea-ALC 2026, el titular del BID, Ilan Goldfajn, dijo que el organismo prevé destinar u$s18.000 millones a la Argentina entre 2025 y 2027. En tanto, el vice de Economía, José Luis Daza, reivindicó el modelo de desarrollo coreano y trazó un paralelismo con el programa económico de Javier Milei.  ",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.29,
-   "medios": [
-    "Ambito",
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "La producción automotriz cayó 17,8% interanual en noviembre y acumula un retroceso del 15,7% en 2026",
-   "url": "https://www.ambito.com/economia/la-produccion-automotriz-cayo-178-interanual-noviembre-y-acumula-un-retroceso-del-157-2026-n6352413",
-   "fecha": "2026-12-03T21:23:00-03:00",
-   "resumen": "El informe de ADEFA señala que las exportaciones cayeron de forma similar a la producción, pero en la comparación anual las ventas al exterior caen más de 31%. ",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.22,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Sandra Pettovello publicó un descargo tras conocerse el informe de pobreza de la UCA",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdTJPX2ZvdmdkX2t1MTB3N2FodGJTc2N5Rkc5cnNrY1dIa2EwUS0zVVh2YmJQb1dpMzVPenJfTmExWDZ4N3NmS1l0eV80OHFjSWRVTHNnMDVNU3JROWRpRUlFdjNvdjZwdlpVT3hRUzJYRGh6T0RNdHl4b09zVnNwT1VYQlJ0TkN3UXBPak56LXB4V0xGN203eWp4LUE4eGNlMUM1czRSdjBtU3ZXZ0ZjS2I1YUctOGl5Y1BRZWhackJqWnE5dmdjbGtUZzB5SG5tajNqcEE2Zk0?oc=5",
-   "fecha": "2026-12-03T08:22:32-03:00",
-   "resumen": "Sandra Pettovello publicó un descargo tras conocerse el informe de pobreza de la UCA    Política Argentina",
-   "medio": "Política Argentina",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.18,
-   "medios": [
-    "C5N",
-    "Política Argentina"
-   ]
-  },
-  {
-   "titulo": "“Elijo creer”, el mensaje del embajador de Estados Unidos sobre el acuerdo comercial, las reformas y las inversiones en Argentina",
-   "url": "https://www.infobae.com/economia/2026/12/03/elijo-creer-el-mensaje-del-embajador-de-estados-unidos-sobre-el-acuerdo-comercial-las-reformas-y-las-inversiones-en-argentina/",
-   "fecha": "2026-12-03T20:48:38-03:00",
-   "resumen": "En el encuentro de fin de año de AmCham, Peter Lamelas pidió reglas claras y seguridad jurídica, repasó el acuerdo comercial firmado en febrero y ubicó a Vaca Muerta, el litio y el cobre entre las áreas con mayor potencial",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.17,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Según la UCA la pobreza afecta al 38% de los argentinos: por qué da más alto que el Indec y cómo lo mide",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXlpQWF4bFpRVGsybmhGZTEyZ25yWGxGTUVoYjMyeEhadzU5M1luSXpMa09jNTF1ZGNrNkliSzdaVDVRbzFoU2hFLUNVQzFRaktmN2hfSVlKVUdtOU9NYzBmcFNYWXpXRWRTUnV5c2dCbGwwNXJYNXB2T1NRVmxMdHo1M3BySXVCdVJiOW1OanZlQTdNbEFmd0J3dElLVWFITkUyR1E4U1U3TW5md0wwbTloaW5IU3VtaF9YQVp5LWdEeGNGNDllU3c1MXd2YzZnb3FnY05tWEVuVi1SV3M4VdIB-wFBVV95cUxNQS1MUFBaM250QW1UWDVPQS02RHAwVnZlOE1hTENqTkxhV3h5OE1XNDF4emw2cGh3eUhiOXZ6d2Z6MGxQcmdQNS1NbThVVW5FMWlGLUFmUjhHWktYRUFPSkRWM0NqWXBBNzQ4NzdRMFo5WDV6ajllTUw4OTNCYW9ZRGVtMkh5NUFaWC1kdE16YUFSTloyZ0JPOVJ6YlUtZG1BSXRNWGhxa3ZmLV8wVG5RV25rUC1zNFhFQWl3dGZSM29lT2JhWnVRX3RZUTdKbjluMi1SVUdNUWJlaGVTQWw4RDZVbTlPdnd5ZVpVcXBTN1lvb2kxZ3hkSlliNA?oc=5",
-   "fecha": "2026-12-02T20:30:05-03:00",
-   "resumen": "Según la UCA la pobreza afecta al 38% de los argentinos: por qué da más alto que el Indec y cómo lo mide    Infobae",
-   "medio": "Infobae",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.15,
-   "medios": [
-    "Diario Época Corrientes",
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "La nueva cosecha de trigo será la de mayor ingreso de dólares de la historia",
-   "url": "https://www.lanacion.com.ar/economia/campo/la-nueva-cosecha-de-trigo-sera-la-de-mayor-ingreso-de-dolares-de-la-historia-nid03122026/",
-   "fecha": "2026-12-03T19:55:12-03:00",
-   "resumen": "La Bolsa de Cereales de Buenos Aires, que espera una producción de 25 millones de toneladas, aguarda ventas al exterior del ciclo 2026/2027 por US$4686 millones",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.09,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "CABA: aprueban una rebaja en ABL e Impuesto Inmobiliario y cambios en Ingresos Brutos para 2027",
-   "url": "https://www.ambito.com/economia/caba-aprueban-una-rebaja-abl-e-impuesto-inmobiliario-y-cambios-ingresos-brutos-2027-n6352369",
-   "fecha": "2026-12-03T19:00:00-03:00",
-   "resumen": "La Legislatura porteña sancionó el Presupuesto 2027 y las leyes impositivas que tendrán impacto en las boletas de los servicios e impuestos locales. Uno por uno, todos los cambios.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.0,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "YPF tomó un préstamo por US$ 700 millones para financiar exportaciones",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcTMzYnRldEdjT3dEOFk5R2RSVzdxdzRQVUNQNmptS2FwRXd4MHBmeDJOSHRaR0RBQlM0aW9GTFNQMWFkVXI4cEJRV0dNS0J6TnJxTHRORVRMdmZhYTBmRmV3M0ZBekxkTXZGd3BDUmRsR1FMeHRqaHpURTF2RXZXM0thR1h1Mk82eGt4bW52c0ZvNlVPcF9PTmZJbURrWDFCUEVUQkhnUDczSDNWZTRWUGxncUYxRkZzWXB2Si1wVTg?oc=5",
-   "fecha": "2026-12-03T11:05:08-03:00",
-   "resumen": "YPF tomó un préstamo por US$ 700 millones para financiar exportaciones    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.98,
-   "medios": [
-    "Infobae",
-    "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "La UBA advirtió que el atraso cambiario dificulta la compra de reservas para afrontar los vencimientos de deuda",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTzU3YWYtTG1ZVlhUWDkzV3FBT0VZQjNJc2hSRFRBcVgtYzdhZWlLTkw3bV95N2VyUjQydDFiTnBoVmpFcnQ1cUxiTk9idGNYMHFMYVA4SUxsbW1zSElWajVJMmtvNUw2YXBPTWNnaW0xdXNwUk5VSXdfQTNlTWRUTVg0VzBaMzB1TDFyT1BsM3ktVGJrdmYxdV90eVNuOVhzM3lkNkgtRVFzaGp3LU5TMTRyZ1ZNdlFYSk1QbzhEcXFGUHRtX0o0d2xLX1lFeXZSNkUwWTV3bmkwYnBMMmtDcU5Zai1mXzR0OU5SQQ?oc=5",
-   "fecha": "2026-12-03T18:47:36-03:00",
-   "resumen": "La UBA advirtió que el atraso cambiario dificulta la compra de reservas para afrontar los vencimientos de deuda    Perfil",
-   "medio": "Perfil",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 2.98,
-   "medios": [
-    "Perfil"
    ]
   }
  ]
