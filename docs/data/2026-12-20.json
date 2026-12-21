@@ -1,6 +1,37 @@
 {
  "top_mendoza": [
   {
+   "titulo": "Gran Mendoza: 7 de cada 10 personas que buscan empleo ya tienen trabajo",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV05vMWJRMmZPUndXLWhiVm10TUhLa1R3YVFJLTVPb3lDeXljNDBfbEQ0SHRGOEl1a095OG9MSldVWHVQLU03R0l1bkxmaXhlb2hUZkFWNXNFMV9wMWtGSFVaTWFZb1NHQ2JQQ0tOVXBkWGFzSEpDaThpM0hXV196eDl3eEpubjB1OEpQSnRiY2Z3b3BsU3dhVDZfZ1NGSFc3Skhnc0Uyc2FneE1Ob1NSTW1uUTJUb01nbTNKQnQ5b2JPLXZUSnBUb2lxRzhPcE5QX2xV0gHMAUFVX3lxTE1kRWFmdVYxOE5zMDQ3TlB3M1MzWHdXTzE3dlNTc3o3TEpQOVlpd1gzM0Z2RjFUQWxiWE92SDFQWEZ6US0tRlpGUU9OcFkyNXRIU0xadkl6NE4ySGM5NFlfNzllOURNLTBDNVU0aHRjdU1JdjF0OEp5eW13bXFfa1ByS3VjOWVVa2ltVVozcjhSSTJLa0puWWRHcEFueG81dUJYVktQVE81Vk0ydEIwTXZENFJ2bkU4cWpVcmw4R3JsTXlCUV9OYmRMQWNaSg?oc=5",
+   "fecha": "2026-12-20T16:40:00-03:00",
+   "resumen": "Gran Mendoza: 7 de cada 10 personas que buscan empleo ya tienen trabajo    Mendoza Today",
+   "medio": "Mendoza Today",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 12.44,
+   "medios": [
+    "Diario San Rafael",
+    "Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "Con la mirada puesta en las pymes, Emprende Mendoza y Activa Mendoza se reúnen camino al 2027",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGNja3FXa3VNMWxjbmtVUGNfdlA0cXpkRjViUmVZYVZFb3d0ZmF6QWVXREZyZGowTFl0VHRjMVVOOTk4eXExMzJNUDBSclZnRHJMYy1XeldJSnV4LXM5VEFCVHRjUHc2MDY3R0lVcVlDZGZPaHRsRUlGaHJvTWVuUmJ4M1ZDa2JCaVRzci1MSjd1REFEYXFrZmtGQmtaS0ZLcnVUaUNaVWQ1a1o4aENqYmcwdEtNbkRJTEUxUkpnRVJoVlpObTBV?oc=5",
+   "fecha": "2026-12-20T18:20:25-03:00",
+   "resumen": "Con la mirada puesta en las pymes, Emprende Mendoza y Activa Mendoza se reúnen camino al 2027    ADNPais",
+   "medio": "ADNPais",
+   "fuente": "Empleo/SIPA Mendoza (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 11.77,
+   "medios": [
+    "ADNPais"
+   ]
+  },
+  {
    "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este domingo 20 de diciembre de 2026",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVJsSzZ2Tm1sMHBGUmpTRWw2V1R2YnJXOGVocko1NmhVLVZBVzVBeVVFU3N4WDA3N3paOHNya25qSUFLODlmUUZCcXd5MjQ3dlp0TUhRRGVzVkxaYzdOSmlXaTBnekdnbWsyREtpZjhHZUlpN0o2eTh1TGxSSVc1NkpvVEZ3bExaSnJ3anZSX0Y3TjdtZnlSSHRQWHcyRmIycmozYXdHb0FSQ2NUSXlTZkZXcmllRHM2Q1BQX0I1TWRGd9IBxwFBVV95cUxOLTJHYVY5TTNfMmxXXzF6UzBHSnEtbkFoSDYyUFRCeWNaWmJPRDRkOURpdDhyandVOW9Nc1kwZXhiRUJvU3Vmbk0waU5JQVlRZGtWWXFtNi1rWHRFdUlRNmRiSGFXX2pHalRSbUZua25uVXdDREtmSDNRTHZXbnVsNDVHT3hHMmJ0Nmtaa3VieGw5OTdkZkI5Z0pEbXh6LW9hVmxqQmVBTHU2d2YyQUxpTU9QWEVjTk9YWlpvLVBZQWpxQ2hyWmdv?oc=5",
    "fecha": "2026-12-20T07:57:00-03:00",
@@ -10,10 +41,9 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 14.87,
+   "score": 11.26,
    "medios": [
     "Clarin.com",
-    "Clarín",
     "El Cronista",
     "Infocampo",
     "La Nación",
@@ -21,64 +51,33 @@
    ]
   },
   {
-   "titulo": "Cuánto cuesta hoy la Canasta Básica Alimentaria en supermercados tras la deflación de noviembre",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1VaNjdyRWs3eUkwc1BvU3dVYzV3YjQtY3hKMHpUX19NS3RBbDFNSFh5ZEJiRVc1WWx0a19Pa25fQ2phUnA0bHNad0JtWkt2TTNpUUpoN0JEaG1pVGF0akg5dlVPUS1rbjU5Q3dRLWFTM3U5cmQ3WjlGVllINEJ1dFdBcFpvMGVZSGJnTktURG1mZFpsanZpTkg2bl9KYUtmTGxRd2I4OW5OQkZPems2QjdEc1pGZFBRWnJBbGhTaGpORGpaSDhRYVc4VTlkUdIBxwFBVV95cUxOX1d5VzA4UmlteTA1Nk5faUdCeURxZ3ZXQW1pUk1fd0tZaHpNZ19hQXJfeF9GbHB6REctdEdvQXhUYWE2NTA1dTgwQWVzX3JvMC05WjhiUURHRXc1cjNncVAyZ2Q1NS16bUY2SGE3dERUakU1cFZyUy02NGl4eGlobHg3TWJ6dHFiNUlTOWlYYXMydDV0MGtiM05aNnRicjZEZnQ2TERKcHVNSFdSVldxLXltSGN5QWs0M0RPdFNoVXV5QzdRTC1N?oc=5",
-   "fecha": "2026-12-20T07:42:35-03:00",
-   "resumen": "Cuánto cuesta hoy la Canasta Básica Alimentaria en supermercados tras la deflación de noviembre    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
+   "titulo": "Abrió la primera librería en un polo industrial de Mendoza que convive con materiales de construcción",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXRxR09pSVFrZmczZzh4b1pKTkZvczN2UXBNQWFwUDVrWVlmWXgwSHlwYkp3RzM5RV9iMXAyd00zNENwUU1EaVdBbk9WMnRpc2xZM1lScGhrbTVRdndraHpOc09xbTZDNkFYQzZmUnBoUGlkVEt1ZndIeEc1S1o0V0t5ZWhpTm1ldF9xbXhPSDR3UmVzU3JSU1d3emFTWXR6OHNhODlhYmJleERiZUJ2WXQ4b2ZHNzE5d3l4dEQ3QzdaWGxxZ1UzZXMzOXNzNkVKMWRjRm5tU0RaWHRhbS1N0gHkAUFVX3lxTE4tUHJJUTNXMW5sQnVleXdxYUpGby1hVjRZYnp6ZUhMYnpZVDdaRHA1Qnk0M2tvRDZpZDZrdlhIZms3TFpyU2tuV2Fnd1d1aDJMbjFtamNlYTRpMFNPeE5TQ25IQzlDOHM1SlcwU3ZzN3FhR2pfREhjUXpHY0xMSkJQd1k3ZE5fY1ZWTDRlUVpzX0FsV0dhYTJXY1RBdXM0aExrN294aU1Ycmh1YmV1a19LU0pqWktTSFh1RURaSlpNUTlGbTdKUHlZdFBBamV3RnhmVjZ3TXA5bERVdE1NWDZ6OUt3Qw?oc=5",
+   "fecha": "2026-12-20T19:51:00-03:00",
+   "resumen": "Abrió la primera librería en un polo industrial de Mendoza que convive con materiales de construcción    Diario UNO",
+   "medio": "Diario UNO",
+   "fuente": "Diario Uno",
+   "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 11.19,
+   "score": 10.18,
    "medios": [
-    "Mendoza Today",
-    "San Nicolás"
+    "Diario UNO"
    ]
   },
   {
-   "titulo": "Desempleo: más actividad en la cordillera, pero menos empleo",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWRwcURyZjRmaXdmUlZ1cDA3VTRKMFRGNFNLajJBSEZlNWNiV2k0dkxaSDctdmlHWTdBUXRBUURrMm5QRkdPWEhJTGE5czVNWFRKRDQ1aHBacV9FalhsdU1tU2EtekJnNHdFUFJ5aUNWQ3d0bFRoUkw5RnVqZ3dZODBnWE5Cc2NWclowT2xyRmZtYW1VMDF3cmNRYm11MF81bWI4bmJwWQ?oc=5",
-   "fecha": "2026-12-20T10:00:01-03:00",
-   "resumen": "Desempleo: más actividad en la cordillera, pero menos empleo    Impacto Castex",
-   "medio": "Impacto Castex",
-   "fuente": "Empleo/SIPA Mendoza (GN)",
-   "categoria": "oficial",
+   "titulo": "Un divorcio en Mendoza puede costar al menos 20 salarios mínimos: qué se tiene en cuenta y cómo calcularlo",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVUd1LWpaYWhDS3plMVFtR2xLQ2FkYzhnZVotWXRlRHUxY2Q2ZkhrUWRtMi1Db0YxTjJ6YmtiQkdXUWFLWUhGT01SQmR2d29rUkQ0U00xMWNqaHhmY1RueWhmOHdNTm02UWV6eUVVSjBJYVU4azdLbU15T1NlM2pqWkpFRkRpYW5vOFc4VWdBMzhzdURqNlg5SlEwR2ZWNk9temVrbnpfbmJ3Snk0Zk9IUTdMWUswZk91OVdnNjREeUFERFdJV0tueW1rMU85bFdxcS1MQW9ROFpIQzFDZlE?oc=5",
+   "fecha": "2026-12-20T17:30:00-03:00",
+   "resumen": "Un divorcio en Mendoza puede costar al menos 20 salarios mínimos: qué se tiene en cuenta y cómo calcularlo    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 7.64,
+   "score": 7.34,
    "medios": [
-    "Impacto Castex"
-   ]
-  },
-  {
-   "titulo": "Cornejo anticipó una recuperación de la producción de petróleo en Mendoza y ratificó la apuesta por Vaca Muerta",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdmhnLWlVWUZGc3ZaUHFGWEFoMjVUdDJPcU0zZ3NWV0kybFZwQUs2UHlTSEFjcFdudzdFZURSMjRxUHpGS1I3SWRTYVVFUVZuNHEwTFFmTUtfTmxyc3R0THBjQ214b1JORFFTVGJvV09WWGRTeE10SDlORnhmek1kU3hlQ0UxMVBvSi1NM1NyYkR6Ym1JdXIxaHNlWjVYRmlkVnluVVYtVTRCLTl1MkxIalp1Ml9QNVRfemEycENkTGZ4NEhJa0JUUkZXYTlSZDhpekd5QWNVMTBGcW1XMHowT9IB5gFBVV95cUxOMDgyazE2dVJwMUllM1JzbUxzb3o5TVNDYjhhQUVIQ1FaNl9tVVRySkxxWE5BUG1leWJmTDgxVEtPakgzMXJwREtVNkdCTWNtbEVLSGxLcWJZLXNZWW1TTGtfZmxsSUR6NXJQRHdGTWlvcXFEc003WEl6YzBlVXNtWTFtSm1LV2VLVEJjcXBHUUlNQjZPTk0ybzQ5LXZ4LXZBOFBvRkc5RV9KeTQ3Z0c5NE82RWZpcXNvd0pQSnJOeEVoeVE3NngyVFZRSXhtblRvV1pIbjRXMGdCODVPU0dKclNFVVFRQQ?oc=5",
-   "fecha": "2026-12-20T07:14:00-03:00",
-   "resumen": "Cornejo anticipó una recuperación de la producción de petróleo en Mendoza y ratificó la apuesta por Vaca Muerta    Sitio Andino",
-   "medio": "Sitio Andino",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 7.45,
-   "medios": [
-    "Sitio Andino"
-   ]
-  },
-  {
-   "titulo": "La vitivinicultura lideró la pérdida de ingresos del productor entre las economías regionales en 2026",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUEc1RXF6RUFPeXU1Ym1Wb2pHWFZISEtYTFlUNVFoSDAtUU9GcnNQei1FNlU5V29DRHJoZGx4N2hFRmhScTVKdU43c3hYSG9sd0k2LU1tWElWME0yZlExNnNSd2FWY2ZtNVhFUU1IMnlaMEhWbVFKWFRlWEtDWlNRcDJXcnZubGk2Ykt3OHNMcE5iYW1nTGVPNTkySF9ESnl4cDRmeF83a3RxNE10dEJUcnQ0SzFYY1dCaXZ1emF0d0dPdloxNURTNEREb2pvcDhrQlVCeEZ30gHPAUFVX3lxTE5BeDhmTUFmX0FvbTRTdlpQS1ZZQXRkY3d4cUVVVXg2Q0JiWkJDQmFxWDBqRF9PUXJmeko3OERKWU95U190NEp5aUFFY2hlcGw5a2hkLWJJVGQzZjAwTlhac1FoWlJYVWlDcWZyQUxGcTVpSnFFZWRreG5WTF9ocHA5SHFEQThKbnc2dnpSc2Vadm5Wbk4yd3JyNVJSTW5uWUxYQ2U5YmdQYTdRMVU1THFYX0pMTjgyWk93aGdmTUQzcjZjSWRBNWlNZW9fcWlVTQ?oc=5",
-   "fecha": "2026-12-20T11:01:49-03:00",
-   "resumen": "La vitivinicultura lideró la pérdida de ingresos del productor entre las economías regionales en 2026    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 7.42,
-   "medios": [
-    "Mendoza Today"
+    "Los Andes"
    ]
   }
  ],
@@ -89,43 +88,46 @@
    "fecha": "2026-12-20T12:44:00-03:00",
    "resumen": "El desempleo llegó al 8,3% y el FMI advirtió sobre los riesgos para la economía argentina de cara a 2027    Somos Jujuy",
    "medio": "Somos Jujuy",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 8.21,
+   "score": 14.99,
    "medios": [
+    "Canal Doce Misiones",
     "Somos Jujuy"
    ]
   },
   {
-   "titulo": "La baja de la inflación paga: disminuyó el porcentaje de la población que declara no llegar al 20 del mes con sus ingresos",
-   "url": "https://www.infobae.com/economia/2026/12/20/la-baja-de-la-inflacion-paga-disminuyo-el-porcentaje-de-la-poblacion-que-declara-no-llegar-al-20-del-mes-con-sus-ingresos/",
-   "fecha": "2026-12-20T11:47:46-03:00",
-   "resumen": "Según el relevamiento de Zentrix, la proporción de quienes dicen que sus ingresos se agotan a esa altura disminuyó en noviembre más de cinco puntos respecto de octubre. También repuntó la aprobación a Milei, pero incertidumbre económica, ingresos, corrupción y desempleo siguen al tope de las preocupaciones",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 8.01,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Qué dijo el FMI sobre Vaca Muerta, las exportaciones y el empleo tras aprobar los U$S900 millones",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenZTUEVyTjI5d2J4a0o5dXpSS3lPSXFxSTBsTnFxUTNNbWNSbzgwVmhpX3YxeGNFRFV3RkRqUTNJME44VTdzX2tYV3oxckFtME1ZaWpRUldoSDk0eEc4ajk3TnpqbjFIZktjLVVROS1HRjFqYmIxTnBxLVJYLTBfbGVNQUROVFVaTkE0MndEUHhpbzN1WHlVUVFMRnFlWHdPeFNpZWdVYlZlRDlQVDJZdGJ6MklNS01y?oc=5",
-   "fecha": "2026-12-20T15:50:19-03:00",
-   "resumen": "Qué dijo el FMI sobre Vaca Muerta, las exportaciones y el empleo tras aprobar los U$S900 millones    El Litoral",
-   "medio": "El Litoral",
+   "titulo": "Deuda, reservas y empleo: los riesgos que el FMI identificó para la economía argentina en el año electoral",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3duZVY1NF9qS1dZSXlZQVBId3VFUnhTdllkU2FheEV1UVo4SktldFpuMEZadW94dDFKRFRfcVM0d2RYQWthUFY2dm12bktCOVZ1enY1MmdmbzlnMlFYN0k4OFVqOWd3MDRnS191YW5HaExlaG9UZGhNVUl0emI2eUIwcnNwVW5iNDg3MmNLMk1RMDc5NUpBTjlleVFONTJCVVNVby10VTZSazRxNFlMQWcxcGwwa2YwVVA3ZXZsdWhmLWNBRlpfVmVmVdIB3wFBVV95cUxPTnpEUmJ3bVpDcjlJdjJkOHZoczVtZ2FMZmNwWTBmcGRvX0l5RE5DZlNJS2dtM0dabjJZV1VZTDA2ZXp1cHlaczhaMXA5QzZDcWE0ZlFWb0NXelpvOHY1clVBOTFxWW5TYkd2QUg5VnphOTgyWUU1UUhkRmVtaWZaamtpcnhkbXMtbldMWWhkRTNyNU5oVE83VldfcUVPWWg0NXhhbHhtdXVzZWRCaW9Tb1lyRkFYdVJXVnJMdmhlbHFveGZNUndmMENJUDNwU2k3MklFdV9aSlkxc2d6X2Rj?oc=5",
+   "fecha": "2026-12-20T18:03:23-03:00",
+   "resumen": "Deuda, reservas y empleo: los riesgos que el FMI identificó para la economía argentina en el año electoral    TN",
+   "medio": "TN",
    "fuente": "Google News economía argentina",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 7.87,
+   "score": 12.83,
    "medios": [
-    "El Litoral"
+    "La Voz del Pueblo",
+    "TN"
+   ]
+  },
+  {
+   "titulo": "El FMI advirtió sobre la situación del empleo antes de conocerse los datos del INDEC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXFHczJmM28tVm83aFhSZWEwZWRsZkY0aEgwRjFyU1JGckdfb1ZfdjRZMHlHdUhHU2syQWJGNHg4QnJSOWN3dG5yVlRXN3ZObXUwUFZPNVhGOGNrZWQ4WWNWU19yeDlnZmNGZ1ZJWUptV2dRb0tZZGprT3V1NEdqUVVJaHE2em13T1NGZUctTDZHTzdyM0hkTHZzQkdmY3JXUjFIWW95SVlHQQ?oc=5",
+   "fecha": "2026-12-20T15:03:20-03:00",
+   "resumen": "El FMI advirtió sobre la situación del empleo antes de conocerse los datos del INDEC    Ecos Diarios Necochea",
+   "medio": "Ecos Diarios Necochea",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 12.45,
+   "medios": [
+    "Agencia DIB",
+    "Ecos Diarios Necochea"
    ]
   },
   {
@@ -138,25 +140,25 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 7.78,
+   "score": 9.56,
    "medios": [
-    "Infobae"
+    "Infobae",
+    "Mnews diario digital"
    ]
   },
   {
-   "titulo": "INDEC: la inflación de julio fue del 4%",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjU1blJxOUs2QVlERmVjRVRrT0VlZUlBbEVqT1pkWWk1MVdBcWdQbHpGMFVDVFlQTXpTUHZldElLYkRDMFdiR1FrWmFEU3k2N2lmSmtPN29QY01RbVEzS09CTGFPVHRQYXVNb2VRcHlGRDdoZEpSTDVDME5sTUE4aklrajFFbndUS0tFSA?oc=5",
-   "fecha": "2026-12-20T03:48:11-03:00",
-   "resumen": "INDEC: la inflación de julio fue del 4%    Qué Pasa Salta",
-   "medio": "Qué Pasa Salta",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
+   "titulo": "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este año y quintuplicarse en la próxima década",
+   "url": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/",
+   "fecha": "2026-12-20T19:14:42-03:00",
+   "resumen": "El crecimiento del sector estará impulsado inicialmente por los precios internacionales del oro y la expansión del litio, pero el gran salto llegaría a partir de 2030 con la puesta en marcha de los proyectos de cobre, según un informe privado",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 7.41,
+   "score": 9.44,
    "medios": [
-    "BHInfo",
-    "Qué Pasa Salta"
+    "Infobae"
    ]
   }
  ],
@@ -169,17 +171,17 @@
   {
    "fuente": "Los Andes (GN)",
    "ok": true,
-   "notas": 67
+   "notas": 66
   },
   {
    "fuente": "MDZ",
    "ok": true,
-   "notas": 81
+   "notas": 78
   },
   {
    "fuente": "Diario Uno",
    "ok": true,
-   "notas": 22
+   "notas": 28
   },
   {
    "fuente": "El Sol",
@@ -188,13 +190,13 @@
   },
   {
    "fuente": "Unidiversidad",
-   "ok": true,
-   "notas": 0
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aunidiversidad.com.ar+econom%C3%"
   },
   {
    "fuente": "Prensa Gobierno de Mendoza",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.mendoza.gov.ar/prensa/feed/"
+   "ok": true,
+   "notas": 0
   },
   {
    "fuente": "Ámbito",
@@ -204,42 +206,42 @@
   {
    "fuente": "Infobae",
    "ok": true,
-   "notas": 23
+   "notas": 27
   },
   {
    "fuente": "La Nación",
    "ok": true,
-   "notas": 34
+   "notas": 29
   },
   {
    "fuente": "Clarín",
    "ok": true,
-   "notas": 87
+   "notas": 59
   },
   {
    "fuente": "El Cronista",
    "ok": true,
-   "notas": 92
+   "notas": 78
   },
   {
    "fuente": "Página/12",
    "ok": true,
-   "notas": 74
+   "notas": 90
   },
   {
    "fuente": "Google News economía argentina",
    "ok": true,
-   "notas": 43
+   "notas": 48
   },
   {
    "fuente": "Google News Mendoza economía",
    "ok": true,
-   "notas": 54
+   "notas": 56
   },
   {
    "fuente": "DEIE Mendoza",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://deie.mendoza.gov.ar/"
+   "error": "403 Client Error: Forbidden for url: https://www.mendoza.gob.ar/deie/"
   },
   {
    "fuente": "DEIE (GN)",
@@ -254,7 +256,7 @@
   {
    "fuente": "INDEC Cuyo (GN)",
    "ok": true,
-   "notas": 22
+   "notas": 27
   },
   {
    "fuente": "BCRA",
@@ -269,15 +271,46 @@
   {
    "fuente": "Empleo/SIPA Mendoza (GN)",
    "ok": true,
-   "notas": 17
+   "notas": 18
   },
   {
    "fuente": "INDEC/BCRA (GN)",
    "ok": true,
-   "notas": 26
+   "notas": 42
   }
  ],
  "candidatas_mendoza": [
+  {
+   "titulo": "Gran Mendoza: 7 de cada 10 personas que buscan empleo ya tienen trabajo",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV05vMWJRMmZPUndXLWhiVm10TUhLa1R3YVFJLTVPb3lDeXljNDBfbEQ0SHRGOEl1a095OG9MSldVWHVQLU03R0l1bkxmaXhlb2hUZkFWNXNFMV9wMWtGSFVaTWFZb1NHQ2JQQ0tOVXBkWGFzSEpDaThpM0hXV196eDl3eEpubjB1OEpQSnRiY2Z3b3BsU3dhVDZfZ1NGSFc3Skhnc0Uyc2FneE1Ob1NSTW1uUTJUb01nbTNKQnQ5b2JPLXZUSnBUb2lxRzhPcE5QX2xV0gHMAUFVX3lxTE1kRWFmdVYxOE5zMDQ3TlB3M1MzWHdXTzE3dlNTc3o3TEpQOVlpd1gzM0Z2RjFUQWxiWE92SDFQWEZ6US0tRlpGUU9OcFkyNXRIU0xadkl6NE4ySGM5NFlfNzllOURNLTBDNVU0aHRjdU1JdjF0OEp5eW13bXFfa1ByS3VjOWVVa2ltVVozcjhSSTJLa0puWWRHcEFueG81dUJYVktQVE81Vk0ydEIwTXZENFJ2bkU4cWpVcmw4R3JsTXlCUV9OYmRMQWNaSg?oc=5",
+   "fecha": "2026-12-20T16:40:00-03:00",
+   "resumen": "Gran Mendoza: 7 de cada 10 personas que buscan empleo ya tienen trabajo    Mendoza Today",
+   "medio": "Mendoza Today",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 12.44,
+   "medios": [
+    "Diario San Rafael",
+    "Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "Con la mirada puesta en las pymes, Emprende Mendoza y Activa Mendoza se reúnen camino al 2027",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGNja3FXa3VNMWxjbmtVUGNfdlA0cXpkRjViUmVZYVZFb3d0ZmF6QWVXREZyZGowTFl0VHRjMVVOOTk4eXExMzJNUDBSclZnRHJMYy1XeldJSnV4LXM5VEFCVHRjUHc2MDY3R0lVcVlDZGZPaHRsRUlGaHJvTWVuUmJ4M1ZDa2JCaVRzci1MSjd1REFEYXFrZmtGQmtaS0ZLcnVUaUNaVWQ1a1o4aENqYmcwdEtNbkRJTEUxUkpnRVJoVlpObTBV?oc=5",
+   "fecha": "2026-12-20T18:20:25-03:00",
+   "resumen": "Con la mirada puesta en las pymes, Emprende Mendoza y Activa Mendoza se reúnen camino al 2027    ADNPais",
+   "medio": "ADNPais",
+   "fuente": "Empleo/SIPA Mendoza (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 11.77,
+   "medios": [
+    "ADNPais"
+   ]
+  },
   {
    "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este domingo 20 de diciembre de 2026",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVJsSzZ2Tm1sMHBGUmpTRWw2V1R2YnJXOGVocko1NmhVLVZBVzVBeVVFU3N4WDA3N3paOHNya25qSUFLODlmUUZCcXd5MjQ3dlp0TUhRRGVzVkxaYzdOSmlXaTBnekdnbWsyREtpZjhHZUlpN0o2eTh1TGxSSVc1NkpvVEZ3bExaSnJ3anZSX0Y3TjdtZnlSSHRQWHcyRmIycmozYXdHb0FSQ2NUSXlTZkZXcmllRHM2Q1BQX0I1TWRGd9IBxwFBVV95cUxOLTJHYVY5TTNfMmxXXzF6UzBHSnEtbkFoSDYyUFRCeWNaWmJPRDRkOURpdDhyandVOW9Nc1kwZXhiRUJvU3Vmbk0waU5JQVlRZGtWWXFtNi1rWHRFdUlRNmRiSGFXX2pHalRSbUZua25uVXdDREtmSDNRTHZXbnVsNDVHT3hHMmJ0Nmtaa3VieGw5OTdkZkI5Z0pEbXh6LW9hVmxqQmVBTHU2d2YyQUxpTU9QWEVjTk9YWlpvLVBZQWpxQ2hyWmdv?oc=5",
@@ -288,10 +321,9 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 14.87,
+   "score": 11.26,
    "medios": [
     "Clarin.com",
-    "Clarín",
     "El Cronista",
     "Infocampo",
     "La Nación",
@@ -299,19 +331,18 @@
    ]
   },
   {
-   "titulo": "Cuánto cuesta hoy la Canasta Básica Alimentaria en supermercados tras la deflación de noviembre",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1VaNjdyRWs3eUkwc1BvU3dVYzV3YjQtY3hKMHpUX19NS3RBbDFNSFh5ZEJiRVc1WWx0a19Pa25fQ2phUnA0bHNad0JtWkt2TTNpUUpoN0JEaG1pVGF0akg5dlVPUS1rbjU5Q3dRLWFTM3U5cmQ3WjlGVllINEJ1dFdBcFpvMGVZSGJnTktURG1mZFpsanZpTkg2bl9KYUtmTGxRd2I4OW5OQkZPems2QjdEc1pGZFBRWnJBbGhTaGpORGpaSDhRYVc4VTlkUdIBxwFBVV95cUxOX1d5VzA4UmlteTA1Nk5faUdCeURxZ3ZXQW1pUk1fd0tZaHpNZ19hQXJfeF9GbHB6REctdEdvQXhUYWE2NTA1dTgwQWVzX3JvMC05WjhiUURHRXc1cjNncVAyZ2Q1NS16bUY2SGE3dERUakU1cFZyUy02NGl4eGlobHg3TWJ6dHFiNUlTOWlYYXMydDV0MGtiM05aNnRicjZEZnQ2TERKcHVNSFdSVldxLXltSGN5QWs0M0RPdFNoVXV5QzdRTC1N?oc=5",
-   "fecha": "2026-12-20T07:42:35-03:00",
-   "resumen": "Cuánto cuesta hoy la Canasta Básica Alimentaria en supermercados tras la deflación de noviembre    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
+   "titulo": "Abrió la primera librería en un polo industrial de Mendoza que convive con materiales de construcción",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXRxR09pSVFrZmczZzh4b1pKTkZvczN2UXBNQWFwUDVrWVlmWXgwSHlwYkp3RzM5RV9iMXAyd00zNENwUU1EaVdBbk9WMnRpc2xZM1lScGhrbTVRdndraHpOc09xbTZDNkFYQzZmUnBoUGlkVEt1ZndIeEc1S1o0V0t5ZWhpTm1ldF9xbXhPSDR3UmVzU3JSU1d3emFTWXR6OHNhODlhYmJleERiZUJ2WXQ4b2ZHNzE5d3l4dEQ3QzdaWGxxZ1UzZXMzOXNzNkVKMWRjRm5tU0RaWHRhbS1N0gHkAUFVX3lxTE4tUHJJUTNXMW5sQnVleXdxYUpGby1hVjRZYnp6ZUhMYnpZVDdaRHA1Qnk0M2tvRDZpZDZrdlhIZms3TFpyU2tuV2Fnd1d1aDJMbjFtamNlYTRpMFNPeE5TQ25IQzlDOHM1SlcwU3ZzN3FhR2pfREhjUXpHY0xMSkJQd1k3ZE5fY1ZWTDRlUVpzX0FsV0dhYTJXY1RBdXM0aExrN294aU1Ycmh1YmV1a19LU0pqWktTSFh1RURaSlpNUTlGbTdKUHlZdFBBamV3RnhmVjZ3TXA5bERVdE1NWDZ6OUt3Qw?oc=5",
+   "fecha": "2026-12-20T19:51:00-03:00",
+   "resumen": "Abrió la primera librería en un polo industrial de Mendoza que convive con materiales de construcción    Diario UNO",
+   "medio": "Diario UNO",
+   "fuente": "Diario Uno",
+   "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 11.19,
+   "score": 10.18,
    "medios": [
-    "Mendoza Today",
-    "San Nicolás"
+    "Diario UNO"
    ]
   },
   {
@@ -324,7 +355,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 10.23,
+   "score": 7.82,
    "medios": [
     "MendoVoz"
    ]
@@ -339,9 +370,86 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 8.97,
+   "score": 7.63,
    "medios": [
     "Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "Cuánto cuesta hoy la Canasta Básica Alimentaria en supermercados tras la deflación de noviembre",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY1VaNjdyRWs3eUkwc1BvU3dVYzV3YjQtY3hKMHpUX19NS3RBbDFNSFh5ZEJiRVc1WWx0a19Pa25fQ2phUnA0bHNad0JtWkt2TTNpUUpoN0JEaG1pVGF0akg5dlVPUS1rbjU5Q3dRLWFTM3U5cmQ3WjlGVllINEJ1dFdBcFpvMGVZSGJnTktURG1mZFpsanZpTkg2bl9KYUtmTGxRd2I4OW5OQkZPems2QjdEc1pGZFBRWnJBbGhTaGpORGpaSDhRYVc4VTlkUdIBxwFBVV95cUxOX1d5VzA4UmlteTA1Nk5faUdCeURxZ3ZXQW1pUk1fd0tZaHpNZ19hQXJfeF9GbHB6REctdEdvQXhUYWE2NTA1dTgwQWVzX3JvMC05WjhiUURHRXc1cjNncVAyZ2Q1NS16bUY2SGE3dERUakU1cFZyUy02NGl4eGlobHg3TWJ6dHFiNUlTOWlYYXMydDV0MGtiM05aNnRicjZEZnQ2TERKcHVNSFdSVldxLXltSGN5QWs0M0RPdFNoVXV5QzdRTC1N?oc=5",
+   "fecha": "2026-12-20T07:42:35-03:00",
+   "resumen": "Cuánto cuesta hoy la Canasta Básica Alimentaria en supermercados tras la deflación de noviembre    Mendoza Today",
+   "medio": "Mendoza Today",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 7.62,
+   "medios": [
+    "Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "Un divorcio en Mendoza puede costar al menos 20 salarios mínimos: qué se tiene en cuenta y cómo calcularlo",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVUd1LWpaYWhDS3plMVFtR2xLQ2FkYzhnZVotWXRlRHUxY2Q2ZkhrUWRtMi1Db0YxTjJ6YmtiQkdXUWFLWUhGT01SQmR2d29rUkQ0U00xMWNqaHhmY1RueWhmOHdNTm02UWV6eUVVSjBJYVU4azdLbU15T1NlM2pqWkpFRkRpYW5vOFc4VWdBMzhzdURqNlg5SlEwR2ZWNk9temVrbnpfbmJ3Snk0Zk9IUTdMWUswZk91OVdnNjREeUFERFdJV0tueW1rMU85bFdxcS1MQW9ROFpIQzFDZlE?oc=5",
+   "fecha": "2026-12-20T17:30:00-03:00",
+   "resumen": "Un divorcio en Mendoza puede costar al menos 20 salarios mínimos: qué se tiene en cuenta y cómo calcularlo    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 7.34,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "Baja la inflación, pero 6 de cada 10 argentinos necesitan endeudarse antes de terminar el mes, según un informe",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWJ1RzRSZ0RBckxtOTZKcTFzYmd4dV92bVYzTDZ2OTZjVzd3UHMzRVdyYndFelNDLS0xTkdhdkt4N1NZeFNkRVIxQ0pCLWRkQzUzMkMzd2JPbFJ6NURjRzdJVjVFeGx5NHpUbVpVYXA0SmxXeC1SdVZDVGdjdThScXBXcWlWOTIyU19SVjZoZ29oaGMtblFWR25sM1lOUTQtMHdneUt3MzI3U2pCcFpwZmRDbmpyb2VZR0w2QU9pLWZjVHJjSU53NkdGYkpHN1htYU9tbmNBdW43S29kN2t5b2dqOA?oc=5",
+   "fecha": "2026-12-20T18:04:59-03:00",
+   "resumen": "Baja la inflación, pero 6 de cada 10 argentinos necesitan endeudarse antes de terminar el mes, según un informe    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 7.16,
+   "medios": [
+    "El Argentino Diario",
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "Luis Caputo recibirá a la UIA en medio del reclamo por un RIGI industrial y la caída de la producción",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkN2X1FZZHhGMHBqMGhobmVYb21vMU1OQWppamh1dVloOTAwZEFPZ2FoMGV1Z05xYXNKVkE3ajlaa2I5VldGNUJoeHpqMFZFLUQtVG53dFBibUozdm4tZEJnT3JQM0Z1eno3Y1F3U3NoX2RBSkxsbENGbjY3M0xZNFlGRkJRWkt3VFctX2FoMkx1SENkeHZ2WkM2WFBUdmhOdDNuaHJsNXp1M2hEZ1hvWGw1N1lCMkRvTXRibU1yZ2FRdkk5NnhkU2lSbkFBS1ZkZUJaOVFTbGMwWXNtWXZnWXBGMkttTnhFZVFtTw?oc=5",
+   "fecha": "2026-12-20T17:56:39-03:00",
+   "resumen": "Luis Caputo recibirá a la UIA en medio del reclamo por un RIGI industrial y la caída de la producción    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 7.14,
+   "medios": [
+    "MDZ Online",
+    "Nexofin"
+   ]
+  },
+  {
+   "titulo": "Creció el desempleo en el país: subió a 8,3% y afecta a 1,9 millón de argentinos",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFREODROakZJQ05uS3RRckJhWHRDLW9zajBiWDlkSHBveGtQdTJramFHSUQwU0wwVFFYTkFENElJRnlwSk5qaGNNYVlxUWhaS1J2SUdhVGF6MEp4c0tqUk9FWkdDaHlDX0c5RC0yVy1weE41YWNxZGpxZ2Y3VUl1QUJwTU92WXQtZDMyRHA5a25ibHRPQ054WWdnZm5ycHFHR29ZTlc1UlVhbkNzNWVZSXNiSnRTUlN3QU52VzRzU3dfVUx0cjAzQTBZQ3ZkQkhkRnJweG5sbWgtelh4X3pHRk9SYUhPUUHSAewBQVVfeXFMUHdWSWMzU25VYU1pcHdvRTAwTmxvbUNWYVlweWo1UXdud3VsY0xjOTJWUUxlWVd0MmF6YzJ4c2hySXlJYU8xY0JTUGduWm9wZHM1bDBrLUhqYWc1MnhHMV9rODFXYVp1R21vOF84YllEdGZrTUJrMzB6aGxRZGtJbkJzVXByOHpXRF9ubmZoemZScjlPeHFLbGlnNl83V2Y2N3ByT2J2NnUxQTR2b2tXMS10ZU9MTWJzb2pWZHY2V21ReVM3T0VGMUtBWWV2eXFkLUUxODU4Sm5UZmJYS2d6aE9OR21CTUtkR25mRlk?oc=5",
+   "fecha": "2026-12-20T10:38:04-03:00",
+   "resumen": "Creció el desempleo en el país: subió a 8,3% y afecta a 1,9 millón de argentinos    Diario Noticias De La Calle de Misiones",
+   "medio": "Diario Noticias De La Calle de Misiones",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.7,
+   "medios": [
+    "Diario Noticias De La Calle de Misiones"
    ]
   },
   {
@@ -354,40 +462,9 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 7.64,
+   "score": 6.57,
    "medios": [
     "Impacto Castex"
-   ]
-  },
-  {
-   "titulo": "Desempleo en Mendoza: 45 mil personas no tienen trabajo y la desocupación llegó al 8,1%",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkRyY2Y0NWZmd2docU1LR0Q0NjhvUFBEZW1UTk95WE5XREFrZ0pia2JPRFhXOF9QMFBWcVFuTFYtQ0hSdFVSalhOYlhSQmV0OUF4TTdQSXBSMW1ZQlM5dGVDZldzdlRyUnZwUXlsRGlFU0FaRmRmV21hWEpCNmItdExvcUhCVnlPX0duNG5tWktvRkZmLWtDM0xzRFpBa2lFZnBNeDlMR2g2cG5UbGpSUVNtVVBfdnJmdzhn0gHAAUFVX3lxTFA2VVVpQkNMeXNaX252Wm0tODFSb1MtdlFKTjlxUjVkZTJkYlRpVVZjWmhzOGVDQjZBX0U1ZVhpb2dueE05MGpVV1liWXAxMHo1WXhueGVDODRUQ3VZaFE5NXN4S3JHZk9iaFBGVnNkYVBqTm14dFhuVDhlUlc1SE56b285aF9lcndjSnNjNTJDM2pveWNzM0pZM3QzVkp0RmNlU3E4ZVFaUTlUeWdhTWlaLUZpUU5BOExoWndxdXBZWQ?oc=5",
-   "fecha": "2026-12-19T10:00:00-03:00",
-   "resumen": "Desempleo en Mendoza: 45 mil personas no tienen trabajo y la desocupación llegó al 8,1%    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 7.59,
-   "medios": [
-    "Diario Mendoza",
-    "Diario San Rafael"
-   ]
-  },
-  {
-   "titulo": "Cornejo anticipó una recuperación de la producción de petróleo en Mendoza y ratificó la apuesta por Vaca Muerta",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdmhnLWlVWUZGc3ZaUHFGWEFoMjVUdDJPcU0zZ3NWV0kybFZwQUs2UHlTSEFjcFdudzdFZURSMjRxUHpGS1I3SWRTYVVFUVZuNHEwTFFmTUtfTmxyc3R0THBjQ214b1JORFFTVGJvV09WWGRTeE10SDlORnhmek1kU3hlQ0UxMVBvSi1NM1NyYkR6Ym1JdXIxaHNlWjVYRmlkVnluVVYtVTRCLTl1MkxIalp1Ml9QNVRfemEycENkTGZ4NEhJa0JUUkZXYTlSZDhpekd5QWNVMTBGcW1XMHowT9IB5gFBVV95cUxOMDgyazE2dVJwMUllM1JzbUxzb3o5TVNDYjhhQUVIQ1FaNl9tVVRySkxxWE5BUG1leWJmTDgxVEtPakgzMXJwREtVNkdCTWNtbEVLSGxLcWJZLXNZWW1TTGtfZmxsSUR6NXJQRHdGTWlvcXFEc003WEl6YzBlVXNtWTFtSm1LV2VLVEJjcXBHUUlNQjZPTk0ybzQ5LXZ4LXZBOFBvRkc5RV9KeTQ3Z0c5NE82RWZpcXNvd0pQSnJOeEVoeVE3NngyVFZRSXhtblRvV1pIbjRXMGdCODVPU0dKclNFVVFRQQ?oc=5",
-   "fecha": "2026-12-20T07:14:00-03:00",
-   "resumen": "Cornejo anticipó una recuperación de la producción de petróleo en Mendoza y ratificó la apuesta por Vaca Muerta    Sitio Andino",
-   "medio": "Sitio Andino",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 7.45,
-   "medios": [
-    "Sitio Andino"
    ]
   },
   {
@@ -400,9 +477,39 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 7.42,
+   "score": 6.41,
    "medios": [
     "Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "Cornejo anticipó una recuperación de la producción de petróleo en Mendoza y ratificó la apuesta por Vaca Muerta",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdmhnLWlVWUZGc3ZaUHFGWEFoMjVUdDJPcU0zZ3NWV0kybFZwQUs2UHlTSEFjcFdudzdFZURSMjRxUHpGS1I3SWRTYVVFUVZuNHEwTFFmTUtfTmxyc3R0THBjQ214b1JORFFTVGJvV09WWGRTeE10SDlORnhmek1kU3hlQ0UxMVBvSi1NM1NyYkR6Ym1JdXIxaHNlWjVYRmlkVnluVVYtVTRCLTl1MkxIalp1Ml9QNVRfemEycENkTGZ4NEhJa0JUUkZXYTlSZDhpekd5QWNVMTBGcW1XMHowT9IB5gFBVV95cUxOMDgyazE2dVJwMUllM1JzbUxzb3o5TVNDYjhhQUVIQ1FaNl9tVVRySkxxWE5BUG1leWJmTDgxVEtPakgzMXJwREtVNkdCTWNtbEVLSGxLcWJZLXNZWW1TTGtfZmxsSUR6NXJQRHdGTWlvcXFEc003WEl6YzBlVXNtWTFtSm1LV2VLVEJjcXBHUUlNQjZPTk0ybzQ5LXZ4LXZBOFBvRkc5RV9KeTQ3Z0c5NE82RWZpcXNvd0pQSnJOeEVoeVE3NngyVFZRSXhtblRvV1pIbjRXMGdCODVPU0dKclNFVVFRQQ?oc=5",
+   "fecha": "2026-12-20T07:14:00-03:00",
+   "resumen": "Cornejo anticipó una recuperación de la producción de petróleo en Mendoza y ratificó la apuesta por Vaca Muerta    Sitio Andino",
+   "medio": "Sitio Andino",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 6.33,
+   "medios": [
+    "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "Desempleo en Mendoza: 45 mil personas no tienen trabajo y la desocupación llegó al 8,1%",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkRyY2Y0NWZmd2docU1LR0Q0NjhvUFBEZW1UTk95WE5XREFrZ0pia2JPRFhXOF9QMFBWcVFuTFYtQ0hSdFVSalhOYlhSQmV0OUF4TTdQSXBSMW1ZQlM5dGVDZldzdlRyUnZwUXlsRGlFU0FaRmRmV21hWEpCNmItdExvcUhCVnlPX0duNG5tWktvRkZmLWtDM0xzRFpBa2lFZnBNeDlMR2g2cG5UbGpSUVNtVVBfdnJmdzhn0gHAAUFVX3lxTFA2VVVpQkNMeXNaX252Wm0tODFSb1MtdlFKTjlxUjVkZTJkYlRpVVZjWmhzOGVDQjZBX0U1ZVhpb2dueE05MGpVV1liWXAxMHo1WXhueGVDODRUQ3VZaFE5NXN4S3JHZk9iaFBGVnNkYVBqTm14dFhuVDhlUlc1SE56b285aF9lcndjSnNjNTJDM2pveWNzM0pZM3QzVkp0RmNlU3E4ZVFaUTlUeWdhTWlaLUZpUU5BOExoWndxdXBZWQ?oc=5",
+   "fecha": "2026-12-19T10:00:00-03:00",
+   "resumen": "Desempleo en Mendoza: 45 mil personas no tienen trabajo y la desocupación llegó al 8,1%    Diario Mendoza",
+   "medio": "Diario Mendoza",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.08,
+   "medios": [
+    "Diario Mendoza"
    ]
   },
   {
@@ -415,9 +522,24 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 7.03,
+   "score": 6.02,
    "medios": [
     "Mendoza Today"
+   ]
+  },
+  {
+   "titulo": "La carga de Ingresos Brutos ya llegó al 50%: el ranking nacional: ¿cuál es el lugar de Mendoza?",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSzcxS0QzdTRTTXpLdFFxRDUtYzlrSE1tUkNuYzNvdm9GU2VTaFJSUGhQdTd0R2tibnMxN3JuWVVvVGp0QVdGcFBtbVZ6YnVrX3NaRTZiblhpMkp0UXlNcG5EQURKUnE0d0piR05WYncyOTUxMGhKamZBRWF1LXpzY3ExTjBya01sLVRTQkh3cTlSRl9mZDV6SHBMZ0xQdWxXYUd2ekp3NkFXcllZNzZkMUZjY3B3TmtsdHBUQmk2eEVTU3lVZXl2czJocjhrdGRBWVB4RTd2eFE0Z00?oc=5",
+   "fecha": "2026-12-20T17:10:38-03:00",
+   "resumen": "La carga de Ingresos Brutos ya llegó al 50%: el ranking nacional: ¿cuál es el lugar de Mendoza?    Mnews diario digital",
+   "medio": "Mnews diario digital",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 5.82,
+   "medios": [
+    "Mnews diario digital"
    ]
   },
   {
@@ -430,9 +552,58 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.59,
+   "score": 5.77,
    "medios": [
     "Diario UNO"
+   ]
+  },
+  {
+   "titulo": "La desocupación en Argentina, provincia por provincia: dónde se registran las tasas más altas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGl4QThLUVJLanJXWVNkWkFDUk9Sem9rZWlNYko2SkxzTHVyTkc3OENvWnZQdmNEamtjRlV6QWYyN3NKUzVzdTdYaXF5Tzh0ZHhpVGZ1YUFLcVhUdWhmWkF1T1dDQXVJSDAya1NGa21vLVFnY0dYQzdKQ2lzM0FwajdoUXZhMnNva2p3VTlnSnVYOVFQaDlxM29TLTVEY1llNHNBTmlRVDB0a3pYblZzQjFJOXRhLWdUUU1XNkdOdlJlUdIBxwFBVV95cUxQOEw3OEJZaFNBenRtVk1SakRJNGpoaXY0QUx1Wjlvajlwa1E0Wjhya2hFdk9ia2RfOEdhZV81dWRZZHV5dHlOTzMtV21meEx2Q3FoNTF1aG1GZ0dGdzdFam5PZUh4VTgxczRlbUVsd0pUcWlaS2VNeFVabkpIaVJ0REx2SG5BQmtUMF9YMXVnc2ZwZ2pFY0czeGlkQXdlUmNwcm9ZM1dDN3dLLXh0Unp6S21kSDU0MWRFb0pNa29hWE5ielNWXzlV?oc=5",
+   "fecha": "2026-12-20T19:05:04-03:00",
+   "resumen": "La desocupación en Argentina, provincia por provincia: dónde se registran las tasas más altas    Todo Jujuy",
+   "medio": "Todo Jujuy",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.64,
+   "medios": [
+    "Todo Jujuy"
+   ]
+  },
+  {
+   "titulo": "El mapa provincial del desempleo: La Pampa, Córdoba y Buenos Aires lideran la suba nacional al 8,3%",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNc002Ul9aZFRrWkxyRzdOeUQwYWRjV1NkSFRmTXVBVnhmZTRFY3RwaUkzd2VFNUgwYWxGT2drdUpmTE5iUkowR1c0R2p0R3hzNlk1MnI4S21Mb0hZVWx1cm5HRVBvWkxCMzFzUzduOVdqM01oR2JfdWVJalZoVDBhTXM3NUpiODdkX3lLVFFtRHNLTG1wc3F1T1NmTjlFaThGWVJDU1d3MkFKc3drQlhldzhxRkRVMXAzaXl4V0FmLVFYVWpHeWNpZVpNMWxDenFscjhkUWFnbW5DWDJYR1pwVlJNNnhmaUhYc3BHT3VkNTF2NUU2dGlsU9IBhwJBVV95cUxQMGJpV2J6YTJsOEZNcmk4STBIMUowR2FqMUhKaFp4cWV2dEYyQ1FoQV9SU3FWclZOWG94anpraXFHLUY2ZW54M3ZSRGFtLUpoU0thRURtWG16OW80OXB1XzR0eG5rcWhDWHRscHEzLWp5WDFVX3dESndGTEVJX0hKck5Oc2hkbDFjS0R0b1dCWlZjT0xpNy1QRUVmSmhmQlRCMnB3Q3pYb3FOTGlRYVRRY0ZQRVpKZUhydTZLc2tLWGcyZUJKeG1waW56eFd2cVhINVpVYk10TFhRVndDU3FaZGNQYVVqdHdvRDNabVRaSGE3czdCSUY3bUwtRDNwTFdjZ2lmMUFRUQ?oc=5",
+   "fecha": "2026-12-19T10:49:25-03:00",
+   "resumen": "El mapa provincial del desempleo: La Pampa, Córdoba y Buenos Aires lideran la suba nacional al 8,3%    Agencia Noticias Argentinas",
+   "medio": "Agencia Noticias Argentinas",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.4,
+   "medios": [
+    "Agencia Noticias Argentinas",
+    "Diario Democracia",
+    "HOY ROJAS",
+    "Plan B Noticias",
+    "San Nicolás"
+   ]
+  },
+  {
+   "titulo": "Diputados se prepara para tratar el presupuesto y el RIGI en una sesión clave",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeGN3WUFhTTdIWnFielpsVnV6eXJlZS1xYmh2dFlZR1pEbzlyUEgtY1dFV0o2cU9MU1RFRDB4Z1hlN3lnWDRDSDRsYV9GR1hMMTZtN2FQWlJueUdNVU11WjBWOEF1bl9RcmgtaG4tdThqcW1hdmYzR3lDYVNHcmU5T2hEak1TZHc3V19vOEtfRUgtVjVvS3drMnNBY0xyOUJhbVZ5MVZKVFVneFc2VjNrTWNpdXpvNzZrZmhQWFRLVW5Ib0hSMmlKeW85US0?oc=5",
+   "fecha": "2026-12-20T14:53:31-03:00",
+   "resumen": "Diputados se prepara para tratar el presupuesto y el RIGI en una sesión clave    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.27,
+   "medios": [
+    "MDZ Online"
    ]
   },
   {
@@ -445,54 +616,25 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 5.63,
+   "score": 4.86,
    "medios": [
     "Diario Mendoza"
    ]
   },
   {
-   "titulo": "Nochebuena en Mendoza: precios y propuestas gastronómicas para celebrar Navidad",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHNoMy1pZkRaNmpCNTVHYms4VVRGb29IUV9NcUkzZDBLYkY5X2Q5Mzk2ZktqbjRaeGNEaEM0TTRULTJhb013Zm5vN0hDLUFqN2lCUGE0YVJtUTVkQ0p6QldZOFhELUpFcEI2WjY0RkxzSTUyRmZndjROY2NuT1c5amoydDFIcnpoTDcxQUZhS19ZOEhkWDFGMGxqNy03aVA1cW5zQzlJd0kyR21PWVNSSzNBMGplcmQ0bUNV0gHAAUFVX3lxTE1pd2JsN3JlQ0ZNbjE1MkRZRDJENmo0S2VxTTlUZ2hoQ29GV1ltZHBHQlVtME93dEIyc3Z6bl9fX09jMUNhVzZEYjMtbksyeHhRNk5FTDJZQ0ZUbWNfOUlRcGpvNkh0czJqVVNScEdvQmQyRWpnLWJwYk84cTJFWlM2dEZFWDdjWW5HWVlUSTI5SUxVNFZ6MjdudlI5ME1IcjJQcXlndlZqc25kSlVGNkxpWkhFMkg5ZDNXOVpzSlJSUQ?oc=5",
-   "fecha": "2026-12-20T08:01:00-03:00",
-   "resumen": "Nochebuena en Mendoza: precios y propuestas gastronómicas para celebrar Navidad    Sitio Andino",
-   "medio": "Sitio Andino",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 5.22,
-   "medios": [
-    "Sitio Andino"
-   ]
-  },
-  {
-   "titulo": "La UIA se reúne con Caputo para hablar de la caída de la industria, el pacto fiscal y la competencia desleal",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU05NNzF2ajdORkR6REY1NjdCbjhpSS1Ga3dpMjhxNS0tcXdHdzQ1RnR2RDk0b2wyQkNZT3pVX3ozZDJ1Mjk1NDhCWXppYnZwWGhnSzNIVjY3bXdndVBaa2djTEx3UWFUNFVXNjlBel9GSXVzV0UtRnpKWjdPLUN6eVpLUE9maWs2QUxOejlYaGdpVEFWd2hnZm1wX3lhdjUteXlYNDM1cVVKcEVLM0dCNjZrWnQzeG83aTBvcUNqMUJXM0EyQnBTY1NFOTVPZWp5QVR6RmZMNEhxZmlFN0stdS10QTVXQkNS?oc=5",
-   "fecha": "2026-12-20T10:32:23-03:00",
-   "resumen": "La UIA se reúne con Caputo para hablar de la caída de la industria, el pacto fiscal y la competencia desleal    Mnews diario digital",
-   "medio": "Mnews diario digital",
-   "fuente": "INDEC Cuyo (GN)",
+   "titulo": "Las familias pagan mejor sus deudas: la morosidad cayó en octubre, según el Banco Central",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb3RySE80SG1ObHBqMTZlUE9PeUc3SXRoVWIxa25uQ3dlSEd1R3pHYWVSejUzUnBzVG5aT1huTnBZZG1nakNCdjNWZ0NKSUxTeDNxTzBuSnNLeVlRZEdvTUVucVRsY2hpa2FHN3JWakVUMDRXVTR3SlZZNDNOWXotT2RpTEdNNVJ5QkxxdG5QVk0zSURwOUt3cG12STh2RlpXd1dNOWYteVlmcnotcGZzVE9lOWJFQjVfV3VuQ1RkMNIBxAFBVV95cUxPdmJ4WDFpSnV6SGdxU1R6VzhwdFc5U0NDa3JFa2JVSnVUZGtwZkZjVS1kWEZaN1ZVYWtKX0s5akZUdm1lN2V1czgwbGFKZTBzbWY3WjFfN0V0WXNuWGMxeTJ3a0Y0TUdXa1dFN2dwdXZXY1FlWUtKZmpRbUtiUWR2M0RScDMtOUNVREtDcGRUSUZYakdXaXdVY0gyblVVWldVbTZXUnJaYVYtTy1IcWY3OUZkVDRqai0zazI2ZUxLLUJjckJI?oc=5",
+   "fecha": "2026-12-19T09:47:25-03:00",
+   "resumen": "Las familias pagan mejor sus deudas: la morosidad cayó en octubre, según el Banco Central    Diario Mendoza",
+   "medio": "Diario Mendoza",
+   "fuente": "INDEC/BCRA (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 5.17,
+   "alcance": "nacional",
+   "score": 4.78,
    "medios": [
-    "Mnews diario digital"
-   ]
-  },
-  {
-   "titulo": "Mayoristas reclaman una reducción de Ingresos Brutos y advierten por el impacto en los precios",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGUxdTgxbVdFUmVUNTV1VUhFajZSRHhSdWpuTngzNVFFdHdtMHdORGJkRy1aQ09TR21fSWYzd0ZXRTFGS1VqTGVJeGtOUHFLdHdWckVpZ2VGV0tDeVpFeTVrN3M5dm1CSzRvTXdIZGpCNkt0SHZfQVROZlNKc2R5ZURSdjNpTHE3bE9nendUSE9HMUZPNnZQNjR0akZLQzUtZ2tqSmZnenFtVmxVM3VsUEl4X2VRSXNRVlNTYmFzNTFSQTdQd3hUSFVR?oc=5",
-   "fecha": "2026-12-20T15:50:52-03:00",
-   "resumen": "Mayoristas reclaman una reducción de Ingresos Brutos y advierten por el impacto en los precios    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.92,
-   "medios": [
-    "Los Andes"
+    "Diario Mendoza",
+    "somosciclico.com"
    ]
   },
   {
@@ -505,24 +647,70 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 4.83,
+   "score": 4.65,
    "medios": [
-    "Diario El Sol Mendoza"
+    "Diario El Sol Mendoza",
+    "Salta"
    ]
   },
   {
-   "titulo": "Desempleo en Mendoza: tres estadísticas que reflejan la crisis laboral",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDN24zay13eXZKUUlSaGJNODV5ZzNWMFdvTGE0NkRZNl8zZU1GWFNucWlPLW93dk96eDFRX2RWc2NubF9NNjIyREQxd0VSRjZpQk9XSlBseW0zMGtJdlYzdmJmNENGTWE4VFlmelVuRHRJUk9zUnU3UUlsazdSUdIBfkFVX3lxTFBDN24zay13eXZKUUlSaGJNODV5ZzNWMFdvTGE0NkRZNl8zZU1GWFNucWlPLW93dk96eDFRX2RWc2NubF9NNjIyREQxd0VSRjZpQk9XSlBseW0zMGtJdlYzdmJmNENGTWE4VFlmelVuRHRJUk9zUnU3UUlsazdSUQ?oc=5",
-   "fecha": "2026-12-19T09:17:10-03:00",
-   "resumen": "Desempleo en Mendoza: tres estadísticas que reflejan la crisis laboral    Mendoza Post",
-   "medio": "Mendoza Post",
+   "titulo": "La UIA se reúne con Caputo para hablar de la caída de la industria, el pacto fiscal y la competencia desleal",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU05NNzF2ajdORkR6REY1NjdCbjhpSS1Ga3dpMjhxNS0tcXdHdzQ1RnR2RDk0b2wyQkNZT3pVX3ozZDJ1Mjk1NDhCWXppYnZwWGhnSzNIVjY3bXdndVBaa2djTEx3UWFUNFVXNjlBel9GSXVzV0UtRnpKWjdPLUN6eVpLUE9maWs2QUxOejlYaGdpVEFWd2hnZm1wX3lhdjUteXlYNDM1cVVKcEVLM0dCNjZrWnQzeG83aTBvcUNqMUJXM0EyQnBTY1NFOTVPZWp5QVR6RmZMNEhxZmlFN0stdS10QTVXQkNS?oc=5",
+   "fecha": "2026-12-20T10:51:22-03:00",
+   "resumen": "La UIA se reúne con Caputo para hablar de la caída de la industria, el pacto fiscal y la competencia desleal    Mnews diario digital",
+   "medio": "Mnews diario digital",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 4.72,
+   "score": 4.5,
    "medios": [
-    "Mendoza Post"
+    "Mnews diario digital"
+   ]
+  },
+  {
+   "titulo": "Nochebuena en Mendoza: precios y propuestas gastronómicas para celebrar Navidad",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHNoMy1pZkRaNmpCNTVHYms4VVRGb29IUV9NcUkzZDBLYkY5X2Q5Mzk2ZktqbjRaeGNEaEM0TTRULTJhb013Zm5vN0hDLUFqN2lCUGE0YVJtUTVkQ0p6QldZOFhELUpFcEI2WjY0RkxzSTUyRmZndjROY2NuT1c5amoydDFIcnpoTDcxQUZhS19ZOEhkWDFGMGxqNy03aVA1cW5zQzlJd0kyR21PWVNSSzNBMGplcmQ0bUNV0gHAAUFVX3lxTE1pd2JsN3JlQ0ZNbjE1MkRZRDJENmo0S2VxTTlUZ2hoQ29GV1ltZHBHQlVtME93dEIyc3Z6bl9fX09jMUNhVzZEYjMtbksyeHhRNk5FTDJZQ0ZUbWNfOUlRcGpvNkh0czJqVVNScEdvQmQyRWpnLWJwYk84cTJFWlM2dEZFWDdjWW5HWVlUSTI5SUxVNFZ6MjdudlI5ME1IcjJQcXlndlZqc25kSlVGNkxpWkhFMkg5ZDNXOVpzSlJSUQ?oc=5",
+   "fecha": "2026-12-20T08:01:00-03:00",
+   "resumen": "Nochebuena en Mendoza: precios y propuestas gastronómicas para celebrar Navidad    Sitio Andino",
+   "medio": "Sitio Andino",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 4.45,
+   "medios": [
+    "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "La caída de la actividad petrolera convencional genera preocupación por el futuro del empleo en Chubut",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNblFGbDZPOV9sMDBEWFMxQ0hPUW5CMjFhdXU3QkE0WUU5M2NLbDNhU0JKbUpaZ1FlY0dCNkUycUpORlVSdUJJVGhGRkMySkN1R1lfTXE5VFR5ank1LUFRYU1hYUZSY1hTNmNoUkRYWWNidHUzN2xuOV85V0pXY01QOF9hVHN4VC1hODJEdUlzVk11RFJkZTZTcGRMdGlKSWRURHhuTXJsaTIzZVJNaE9CTmNGMXdYLV96akRmc3RScklxdFlLaFNVcFV6RVo0UQ?oc=5",
+   "fecha": "2026-12-20T20:14:06-03:00",
+   "resumen": "La caída de la actividad petrolera convencional genera preocupación por el futuro del empleo en Chubut    El Comodorense",
+   "medio": "El Comodorense",
+   "fuente": "Empleo/SIPA Mendoza (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.35,
+   "medios": [
+    "El Comodorense"
+   ]
+  },
+  {
+   "titulo": "Mayoristas reclaman una reducción de Ingresos Brutos y advierten por el impacto en los precios",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGUxdTgxbVdFUmVUNTV1VUhFajZSRHhSdWpuTngzNVFFdHdtMHdORGJkRy1aQ09TR21fSWYzd0ZXRTFGS1VqTGVJeGtOUHFLdHdWckVpZ2VGV0tDeVpFeTVrN3M5dm1CSzRvTXdIZGpCNkt0SHZfQVROZlNKc2R5ZURSdjNpTHE3bE9nendUSE9HMUZPNnZQNjR0akZLQzUtZ2tqSmZnenFtVmxVM3VsUEl4X2VRSXNRVlNTYmFzNTFSQTdQd3hUSFVR?oc=5",
+   "fecha": "2026-12-20T15:50:00-03:00",
+   "resumen": "Mayoristas reclaman una reducción de Ingresos Brutos y advierten por el impacto en los precios    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.33,
+   "medios": [
+    "Los Andes"
    ]
   },
   {
@@ -535,7 +723,7 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 4.65,
+   "score": 4.05,
    "medios": [
     "MDZ Online"
    ]
@@ -550,37 +738,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 4.62,
-   "medios": [
-    "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "Noticias de Economía de Mendoza, Argentina y el Mundo",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BZDU1U19sdXZBTHJYVWpyYWszNTlWUHl5YlhLdzQ2czRRZ0FwV0lZYldnUUkzdlJ5WHI3ZlhfdzM2OC0xa0Rjc0VRQjFXTHd4MTBN?oc=5",
-   "fecha": "2026-12-20T01:01:38-03:00",
-   "resumen": "Noticias de Economía de Mendoza, Argentina y el Mundo    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.41,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "El petróleo superó a la soja y la Patagonia gana peso en las exportaciones argentinas",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmJYbFJuT1ZrUGQ3OHp1ZXVQNUlfT1dlVE5zaEFlWkxhWmJnajEybG41Mk54VHk2R0V5SUxjV3lMUWU4UHAxX191Zl8tQmlrNmh6SmEyRHVYaU9EeXFsMFZGSlFlS3FQbE9wOXVwLTBHakkzb2swOWN2WEp5R1kwQmxCS2J2aTNZX1N6NEFiUEM5U1RYTkFleGhfNkQ2WG5TZW1vbEFyc01nVVlDT2htNExuTnkxMVZoaE55cWUzVdIBvwFBVV95cUxQbmJYbFJuT1ZrUGQ3OHp1ZXVQNUlfT1dlVE5zaEFlWkxhWmJnajEybG41Mk54VHk2R0V5SUxjV3lMUWU4UHAxX191Zl8tQmlrNmh6SmEyRHVYaU9EeXFsMFZGSlFlS3FQbE9wOXVwLTBHakkzb2swOWN2WEp5R1kwQmxCS2J2aTNZX1N6NEFiUEM5U1RYTkFleGhfNkQ2WG5TZW1vbEFyc01nVVlDT2htNExuTnkxMVZoaE55cWUzVQ?oc=5",
-   "fecha": "2026-12-19T09:16:00-03:00",
-   "resumen": "El petróleo superó a la soja y la Patagonia gana peso en las exportaciones argentinas    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.27,
+   "score": 3.96,
    "medios": [
     "Diario Mendoza"
    ]
@@ -595,71 +753,22 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 4.23,
+   "score": 3.64,
    "medios": [
     "MDZ Online"
    ]
   },
   {
-   "titulo": "El mapa provincial del desempleo: La Pampa, Córdoba y Buenos Aires lideran la suba nacional al 8,3%",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNc002Ul9aZFRrWkxyRzdOeUQwYWRjV1NkSFRmTXVBVnhmZTRFY3RwaUkzd2VFNUgwYWxGT2drdUpmTE5iUkowR1c0R2p0R3hzNlk1MnI4S21Mb0hZVWx1cm5HRVBvWkxCMzFzUzduOVdqM01oR2JfdWVJalZoVDBhTXM3NUpiODdkX3lLVFFtRHNLTG1wc3F1T1NmTjlFaThGWVJDU1d3MkFKc3drQlhldzhxRkRVMXAzaXl4V0FmLVFYVWpHeWNpZVpNMWxDenFscjhkUWFnbW5DWDJYR1pwVlJNNnhmaUhYc3BHT3VkNTF2NUU2dGlsU9IBhwJBVV95cUxQMGJpV2J6YTJsOEZNcmk4STBIMUowR2FqMUhKaFp4cWV2dEYyQ1FoQV9SU3FWclZOWG94anpraXFHLUY2ZW54M3ZSRGFtLUpoU0thRURtWG16OW80OXB1XzR0eG5rcWhDWHRscHEzLWp5WDFVX3dESndGTEVJX0hKck5Oc2hkbDFjS0R0b1dCWlZjT0xpNy1QRUVmSmhmQlRCMnB3Q3pYb3FOTGlRYVRRY0ZQRVpKZUhydTZLc2tLWGcyZUJKeG1waW56eFd2cVhINVpVYk10TFhRVndDU3FaZGNQYVVqdHdvRDNabVRaSGE3czdCSUY3bUwtRDNwTFdjZ2lmMUFRUQ?oc=5",
-   "fecha": "2026-12-19T10:49:25-03:00",
-   "resumen": "El mapa provincial del desempleo: La Pampa, Córdoba y Buenos Aires lideran la suba nacional al 8,3%    Agencia Noticias Argentinas",
-   "medio": "Agencia Noticias Argentinas",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.22,
-   "medios": [
-    "Agencia Noticias Argentinas",
-    "Plan B Noticias",
-    "San Nicolás"
-   ]
-  },
-  {
-   "titulo": "El desempleo trepó al 8,3%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY21RdDFNNlN4OUFkUkozSjhGajNBRmwxTVdhX1E2LVh2NTNIc1NVTGE2QW5vRUQ2N2p0YUwzR0N5RGdFQU9mY3Q0aWQ1UmVLRU9nWXR5YzlFS3ljZ2FPM05DcnR6QVZwRkI3d2dPVzdBcUR2MXpiWkUyN0UyeTJEMVVHVmxZSGtoTE9lcmtmbjJzckpMNy12SkM2aGxTYS1oalHSAacBQVVfeXFMT0NwZ1RDUzl6QlM2OHhFdEw2cHBuLW10X3FwaWtVY2ZQYlZqcE5CUUt0bmx4WDAyakNzN3dJci1TWmF6MW41NVBqbUNJZ3BiNFBjRUt0cVUwMklUcVVoQVVEbTJxVmJ2bHZGZ0xNems2aEVfVTM4NUk1VkdfZTZLYUpoQk5ETXNCMDMtYjVsUmtKQlpKLVhIMF9iOURlaGs2NXpkZmh5ajA?oc=5",
-   "fecha": "2026-12-19T09:05:37-03:00",
-   "resumen": "El desempleo trepó al 8,3%    El Editor Platense",
-   "medio": "El Editor Platense",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.05,
-   "medios": [
-    "Diputados Bonaerenses",
-    "El Ciudadano",
-    "El Editor Platense"
-   ]
-  },
-  {
-   "titulo": "El auge modular en Cuyo: del fenómeno tiny house a la industrialización de la obra",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeU1vejZEODNLZVVTWm90QWV2SDB4NllySmpFQnRvMjZrWXd5c0llMWhsSDhNYVhyLW1TbkItUWhieFFFZExwU0NGZG9ycUQ5LTh5QWltaUYyQ0Zpdi1yNEpidUNNbG5TRlRzZ3FjRG1YRzg3ZE1lUHh4SzA2YS1QRGVqTmlZelUzNVJkRGNIS19GRTBrenlSTVNhWGVwZURWUGtCTUhHODRDazEtNEtOU0hfLUMzckJTN2Nn?oc=5",
-   "fecha": "2026-12-20T00:10:00-03:00",
-   "resumen": "El auge modular en Cuyo: del fenómeno tiny house a la industrialización de la obra    Los Andes",
+   "titulo": "Noticias de Economía de Mendoza, Argentina y el Mundo",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BZDU1U19sdXZBTHJYVWpyYWszNTlWUHl5YlhLdzQ2czRRZ0FwV0lZYldnUUkzdlJ5WHI3ZlhfdzM2OC0xa0Rjc0VRQjFXTHd4MTBN?oc=5",
+   "fecha": "2026-12-20T01:01:38-03:00",
+   "resumen": "Noticias de Economía de Mendoza, Argentina y el Mundo    Los Andes",
    "medio": "Los Andes",
    "fuente": "Los Andes (GN)",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.88,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Construcción modular, hormigón y el mercado de lotes marcan la nueva edición de Cuyo Construye",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGtBNTNRSVJGSk9fZVk2UkU4eXE5VlRhTzAxa1k2MHk0MzFQb1lUTjV4OHNjQXpxUGZlY19odzM1UmN0QnhBS3Y5RkdaQ1d0ZHNxR0t5Q1ZHQ0xqWDdKNm1EMlp5bllxLTBKWTY0SEdDOUZTODRpZ1lkNWlSVWkyOTBCRG5aLU0tNzFRSmJRWEJiYUJnQUFNVmxxV0tWZnZZSEo0YTlVRUxESTE5Rk5IaDVBNXZhY3FUZ1JMZzhnM3V3bDE1SmhISnFLclR6Zw?oc=5",
-   "fecha": "2026-12-20T00:05:00-03:00",
-   "resumen": "Construcción modular, hormigón y el mercado de lotes marcan la nueva edición de Cuyo Construye    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.87,
+   "score": 3.59,
    "medios": [
     "Los Andes"
    ]
@@ -674,24 +783,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 3.86,
+   "score": 3.38,
    "medios": [
     "Marcelo Sapunar"
-   ]
-  },
-  {
-   "titulo": "Las familias pagan mejor sus deudas: la morosidad cayó en octubre, según el Banco Central",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb3RySE80SG1ObHBqMTZlUE9PeUc3SXRoVWIxa25uQ3dlSEd1R3pHYWVSejUzUnBzVG5aT1huTnBZZG1nakNCdjNWZ0NKSUxTeDNxTzBuSnNLeVlRZEdvTUVucVRsY2hpa2FHN3JWakVUMDRXVTR3SlZZNDNOWXotT2RpTEdNNVJ5QkxxdG5QVk0zSURwOUt3cG12STh2RlpXd1dNOWYteVlmcnotcGZzVE9lOWJFQjVfV3VuQ1RkMNIBxAFBVV95cUxPdmJ4WDFpSnV6SGdxU1R6VzhwdFc5U0NDa3JFa2JVSnVUZGtwZkZjVS1kWEZaN1ZVYWtKX0s5akZUdm1lN2V1czgwbGFKZTBzbWY3WjFfN0V0WXNuWGMxeTJ3a0Y0TUdXa1dFN2dwdXZXY1FlWUtKZmpRbUtiUWR2M0RScDMtOUNVREtDcGRUSUZYakdXaXdVY0gyblVVWldVbTZXUnJaYVYtTy1IcWY3OUZkVDRqai0zazI2ZUxLLUJjckJI?oc=5",
-   "fecha": "2026-12-19T09:47:25-03:00",
-   "resumen": "Las familias pagan mejor sus deudas: la morosidad cayó en octubre, según el Banco Central    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.82,
-   "medios": [
-    "Diario Mendoza"
    ]
   },
   {
@@ -704,9 +798,70 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.46,
+   "score": 3.38,
    "medios": [
     "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "Desempleo en Argentina: La Pampa, Córdoba y Buenos Aires registraron las tasas más altas",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWp0dFBjQ09NTW9mOEhGeUwyUEx0NER3bW1WaXdZYVJGUW1KenFVRDhLUk0wYTMzVC1DVC1ocXdUeE9DRXBmYjVYcnFVaENUWHBWNjFyNUtzUl9uamR4SEREUk5PZ1FoTzljUzBlRVdDSGUwR0RyQU1VVWRTNmt4Vmh4Q0d4eExwOVBFOFZXUFF5dVc3NURJTkpkYTIteEJpRHdLWUVNU0RFQk1OZmlIdmpOc2t0R21kdlE1OG1HaEw1YVBaNGhMc3ZpSWwwZw?oc=5",
+   "fecha": "2026-12-19T14:25:00-03:00",
+   "resumen": "Desempleo en Argentina: La Pampa, Córdoba y Buenos Aires registraron las tasas más altas    Diario Popular",
+   "medio": "Diario Popular",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.15,
+   "medios": [
+    "Diario Popular"
+   ]
+  },
+  {
+   "titulo": "El auge modular en Cuyo: del fenómeno tiny house a la industrialización de la obra",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeU1vejZEODNLZVVTWm90QWV2SDB4NllySmpFQnRvMjZrWXd5c0llMWhsSDhNYVhyLW1TbkItUWhieFFFZExwU0NGZG9ycUQ5LTh5QWltaUYyQ0Zpdi1yNEpidUNNbG5TRlRzZ3FjRG1YRzg3ZE1lUHh4SzA2YS1QRGVqTmlZelUzNVJkRGNIS19GRTBrenlSTVNhWGVwZURWUGtCTUhHODRDazEtNEtOU0hfLUMzckJTN2Nn?oc=5",
+   "fecha": "2026-12-20T00:10:00-03:00",
+   "resumen": "El auge modular en Cuyo: del fenómeno tiny house a la industrialización de la obra    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.14,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "Construcción modular, hormigón y el mercado de lotes marcan la nueva edición de Cuyo Construye",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGtBNTNRSVJGSk9fZVk2UkU4eXE5VlRhTzAxa1k2MHk0MzFQb1lUTjV4OHNjQXpxUGZlY19odzM1UmN0QnhBS3Y5RkdaQ1d0ZHNxR0t5Q1ZHQ0xqWDdKNm1EMlp5bllxLTBKWTY0SEdDOUZTODRpZ1lkNWlSVWkyOTBCRG5aLU0tNzFRSmJRWEJiYUJnQUFNVmxxV0tWZnZZSEo0YTlVRUxESTE5Rk5IaDVBNXZhY3FUZ1JMZzhnM3V3bDE1SmhISnFLclR6Zw?oc=5",
+   "fecha": "2026-12-20T00:05:00-03:00",
+   "resumen": "Construcción modular, hormigón y el mercado de lotes marcan la nueva edición de Cuyo Construye    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.13,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "El FMI alertó por los riesgos que enfrenta la Argentina rumbo a 2027 y recortó su previsión de crecimiento",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY1Z4SmltWDcwcl9pNjRFcnZTZFpZdy1iTTJyYnlYWWlzZDFHay10SThTZW5mRUh3NGNjMzR4WFJpck1xQms2RXMzSHpjRVpFYjlNajB2V0FKb2l6OVlmLUJscEFzMmlVWEljdDJGNEpfUGphd2NKQVR4dUVzNnpxTm05UWVPTlBwT0U5ekNKMmZIcnB1RGRJT1htckpQSk1FVG12N0hrSW1tdE5IaGlIWHJ6T1N3Q1FDT0hRTkdJXzFnWVZfM1pJMm1Ib1hqdGVvT1ZtWmNocVdPaklOUEowWjV0emJyNTg1UjJyRWZiQU90TUk?oc=5",
+   "fecha": "2026-12-20T18:40:50-03:00",
+   "resumen": "El FMI alertó por los riesgos que enfrenta la Argentina rumbo a 2027 y recortó su previsión de crecimiento    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 2.91,
+   "medios": [
+    "MDZ Online",
+    "Mnews diario digital"
    ]
   },
   {
@@ -719,105 +874,10 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.41,
+   "score": 2.81,
    "medios": [
     "Crónica, Comodoro Rivadavia",
-    "La Nación",
-    "Mendoza 24"
-   ]
-  },
-  {
-   "titulo": "FMI advierte sobre empleo y le pide al Gobierno de Javier Milei medidas concretas",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaW82T1VEOWtxd3pfTEdKejJkb29yV2lpcUlTQnh5TDRHc3ZGUk5oRl92RkVRSGJjTVVnVW1XdmdSWnlaNDBYeFV5OWZaN0xXdWtrM0UwZGxEOWdhZFlkMktRX1RUS0RQT2RUMzJnTUlaVGVjZmxranRKdDREdUlpTXd5RDNYMUsxeE14TEVpdkNfNll5Y0g3akkwTkJuNjFBOExfcU9ETkZrNkdjMUV5d19QdTZoVUdKeEE?oc=5",
-   "fecha": "2026-12-19T15:53:00-03:00",
-   "resumen": "FMI advierte sobre empleo y le pide al Gobierno de Javier Milei medidas concretas    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.35,
-   "medios": [
-    "El Cronista",
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "El Presupuesto 2027, la última batalla que el Gobierno busca ganar en el año",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmdfR3VBbndFMGVoYkdoYW9DYVJ4R0RGelJTUFZXNERCWURBb3ZhT2J0SlducVVwdWVfY19MWkJLUU9lQzFoVmNrNjk5LWZ6UjdRaHlqYWhjZ1Bic21fSkJ1cm91SDRfbVBfdnhsUkJaODQxNGM3RnBwaDd2Zk03RWFvU1JUU2gxR05QaDd5WHNVYXRkMHV5LXo2U1ctMGxYS0RqX2VPcjMzclRBSHc?oc=5",
-   "fecha": "2026-12-19T14:32:30-03:00",
-   "resumen": "El Presupuesto 2027, la última batalla que el Gobierno busca ganar en el año    Diario El Sol Mendoza",
-   "medio": "Diario El Sol Mendoza",
-   "fuente": "El Sol",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.24,
-   "medios": [
-    "Diario El Sol Mendoza"
-   ]
-  },
-  {
-   "titulo": "Cuánta energía renovable consume la Argentina y qué aporta Mendoza",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcG1RZ3dnWW9ST1A1NXBDUnZXc3ZEdnl1bzFTX3dqUGcwQ0tZLTJ1M3pGbTh4czBSZ0NEM2tKR2t3dUZLMW9Kd1gtQjlZdXY4XzZpRmZHNnZER1VIUGNHNnhfclZwUHF2SHJnWUNTdmJ2anY3THR6LXRMNWh2SlVmcGFPNHg0VTh4aGpTZzVVOHI1Ym1RZVBfbFlyeEJtNjUtYVRPRFM2R2NNQlnSAbABQVVfeXFMTVZka19naWRGUXRtYmFubXhZV3RpN0Y5Q1M5eGkzVER1clJNZGlhY0R6YXZuQWVvV2JJbzdObXE0REJ4cVhHYURlcnBwS2dOM25lWXNjd3RyWXJlcTRia2Qtd3VJX0FDZmlSSVNvTVM3UU5HYUItdGhOdXdsS0JIM184MU1KeFNWTmRSVGhkbFZHOFB0enRIY2dQaFdBZ29CN1oxdWxMRXdmS084NUUtZ2g?oc=5",
-   "fecha": "2026-12-19T20:32:00-03:00",
-   "resumen": "Cuánta energía renovable consume la Argentina y qué aporta Mendoza    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 2.95,
-   "medios": [
-    "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "Superávit comercial: Argentina acumuló casi u$s28.000 millones hasta noviembre de 2026",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2xfeF9hUTNrajEwaVprVUZKZk4tV2JYNTc5cVRwNkxXTTkzb3BvaExxZWdvVGE0TDdZYzVHYzQ1X3ozSXZieHNwNGVZSHIwalRBVmtLQ3FOUFJNUXNRZjZqR2FQc3V5TWZOUFZBelJIUTlBd0J4aU9XdmVzNUh4Q3dRYjVNX2l6ZU5mMUpXVGtLNDU1MVNQLXFpTW1CZ2Q4OUFwQWd2dzlDeDFOaTQwUldBSFBFc0hLSk9hWng4TmN4bXpaSUs40gHHAUFVX3lxTE4zbF94X2FRM2tqMTBpWmtVRkpmTi1XYlg1NzlxVHA2TFdNOTNvcG9oTHFlZ29UYTRMN1ljNUdjNDVfejNJdmJ4c3A0ZVlIcjBqVEFWa0tDcU5QUk1Rc1FmNmpHYVBzdXlNZk5QVkF6UkhROUF3QnhpT1d2ZXM1SHhDd1FiNU1faXplTmYxSldUa0s0NTUxU1AtcWlNbUJnZDg5QXBBZ3Z3OUN4MU5pNDBSV0FIUEVzSEtKT2FaeDhOY3htelpJSzg?oc=5",
-   "fecha": "2026-12-19T09:30:00-03:00",
-   "resumen": "Superávit comercial: Argentina acumuló casi u$s28.000 millones hasta noviembre de 2026    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.92,
-   "medios": [
-    "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "El FMI detalló qué necesita la Argentina para terminar de levantar el cepo al dólar",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzduQ0kzempGZUlnbnE4S3gyM25WX0FJOEpfLXhJUXljSTg3UHJyclBxNUZDU3dTVnVMMUVFOGlRZEZQazJOcHVmMHRkVmRBYlVjTEpWUEI2Wlhac1FONTZFUS0wWlpGLTkzUWpuc2tMSWQtNERFZWxXT0k1VlpXMTF5SlNDVk1CM0NOT1RReHREY0l5eXRIXzExZnh3dm9yaFdUZmVyMkkzemllVjhYdVJFNUlGTW1YWXc1LWNJS3NsZmFWeGdDZkhKQVRrREYzRkk0Wg?oc=5",
-   "fecha": "2026-12-19T16:17:52-03:00",
-   "resumen": "El FMI detalló qué necesita la Argentina para terminar de levantar el cepo al dólar    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.88,
-   "medios": [
-    "El Cronista",
-    "MDZ Online",
-    "Mnews diario digital",
-    "TN"
-   ]
-  },
-  {
-   "titulo": "Cuáles son las ciudades más afectadas por el desempleo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHVoc2pxQmlxT2h4VkpTUnltRXBJcDN4SDE1YmxqNDF1Y1FDeDhoVmdfYVJnMWZ1T1RuZDJyVlFRRXU2Ny1oeVlSYVZrSE42RUxwazAzT2JUNGlMcU9KRjhyTjNlR2lLZGlWRVdtOUFmdGFiX1NHdElWaWZPUXRIN29sQnV0bU9saTUxYWVNTjJNRTjSAZMBQVVfeXFMUEh1aHNqcUJpcU9oeFZKU1J5bUVwSXAzeEgxNWJsajQxdWNRQ3g4aFZnX2FSZzFmdU9UbmQyclZRUUV1NjctaHlZUmFWa0hONkVMcGswM09iVDRpTHFPSkY4ck4zZUdpS2RpVkVXbTlBZnRhYl9TR3RJVmlmT1F0SDdvbEJ1dG1PbGk1MWFlTU4yTUU4?oc=5",
-   "fecha": "2026-12-19T08:30:31-03:00",
-   "resumen": "Cuáles son las ciudades más afectadas por el desempleo    Memo.com.ar",
-   "medio": "Memo.com.ar",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.7,
-   "medios": [
-    "Memo.com.ar"
+    "La Nación"
    ]
   },
   {
@@ -834,67 +894,6 @@
    "medios": [
     "Radio Facundo Quiroga"
    ]
-  },
-  {
-   "titulo": "Raúl Rufeil lanzó su precandidatura a gobernador con eje en el agro",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdDRBWWJNTnp4Q0h0bU1yMjlSX011dDlVeTBzM0E2d183SDJHUEhybzRkTGNCSEJqbDA2TmdtZHd6OFJqc1Y3NXU3dXhjSDdfOUx2SGJlX2VBcUxvWWE4cVBDMF9SLUlzVGhJMVBlVl9xWDZYRVlacENIUFhkQ0tqRDZic0ZWNVplenFzRWFRVkJKdVhVOUhkQU5HYW8za3BPUTE4?oc=5",
-   "fecha": "2026-12-19T09:50:37-03:00",
-   "resumen": "Raúl Rufeil lanzó su precandidatura a gobernador con eje en el agro    Diario El Sol Mendoza",
-   "medio": "Diario El Sol Mendoza",
-   "fuente": "El Sol",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.58,
-   "medios": [
-    "Diario El Sol Mendoza",
-    "Diario Mendoza"
-   ]
-  },
-  {
-   "titulo": "Salario: En tres años perdió poder de compra y cayó la masa total de ingresos formales",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS1ZoeERfWmFLNURVYWJSd0lueUNwcnQ4MlBOQTlOS2hBanhWWl9fTkNPbUowcWJ5VzBWVGxBa2ZIYzhiSGRkZ1hJbjlJekZaMHZubUpHVFhfMGpxMVVaLUZFTjhXaGY5eURpNEZyUU9IOGlFMG5JLU1BNzRSQWlyaXZla3A0amYwVFhQUUEycXdfb0Nvc2tTTTVXMGNmMGJLbDJ4WjFUN3dRQV9VZlZEUkE4NFFfWEdod2t6Sk9DTQ?oc=5",
-   "fecha": "2026-12-20T10:00:00-03:00",
-   "resumen": "Salario: En tres años perdió poder de compra y cayó la masa total de ingresos formales    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Empleo/SIPA Mendoza (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.55,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Proyectan una inversión de U$S 150 millones para crear una red logística de cinco predios en Mendoza",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMU1LeTRiek82QVV5S1NRbGhtWFkwSnViaVhtRk1INURuakpIdE5DdVREU0lyemp0clptR0hBNjVSSlFIalJCMm1OY1d2a2VZWXdsZkhVd2UtbERFdHBtTGN0RHRGeHZDVFd2cFotS2I0SDhWc1RhUTk1QUZhQ09ka1ZqNUJFc0dCMUFmM2dfaXE2UFRmTi1XNS1abF9XZTdNaDhJTUFrY3dhWnZVWEFpVkw0OEpscml5R2hJU2I5U2J6RmItN184U0c4RQ?oc=5",
-   "fecha": "2026-12-19T04:33:00-03:00",
-   "resumen": "Proyectan una inversión de U$S 150 millones para crear una red logística de cinco predios en Mendoza    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.44,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Asado a $3,51 y harina a 57 centavos: los precios en 2001 y cómo cambió el poder de compra",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMWFwaHY5UEZEOGMtRU9RTjhaTy1YaVdibXZKODROcDd1RTFKdENmdzl2M09rczJ5eUxDYUp1dTA5bjBweGJTV3NGbkxlMUFmSklyRlR4eFN4UEdnWDJkSFVPa0RxZFluN0F0WWNwV25PVEc4aUZITEo5ZENnb19yaTdMdmExbkt5S0RhaEJQdXczanN2U3VPb1JnZFlQRmdvSDJBeE9CdzI3UzdHWklMZmRGQnlvelhvTDBv?oc=5",
-   "fecha": "2026-12-20T14:24:09-03:00",
-   "resumen": "Asado a $3,51 y harina a 57 centavos: los precios en 2001 y cómo cambió el poder de compra    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.38,
-   "medios": [
-    "MDZ Online"
-   ]
   }
  ],
  "candidatas_argentina": [
@@ -904,13 +903,155 @@
    "fecha": "2026-12-20T12:44:00-03:00",
    "resumen": "El desempleo llegó al 8,3% y el FMI advirtió sobre los riesgos para la economía argentina de cara a 2027    Somos Jujuy",
    "medio": "Somos Jujuy",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 14.99,
+   "medios": [
+    "Canal Doce Misiones",
+    "Somos Jujuy"
+   ]
+  },
+  {
+   "titulo": "Deuda, reservas y empleo: los riesgos que el FMI identificó para la economía argentina en el año electoral",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3duZVY1NF9qS1dZSXlZQVBId3VFUnhTdllkU2FheEV1UVo4SktldFpuMEZadW94dDFKRFRfcVM0d2RYQWthUFY2dm12bktCOVZ1enY1MmdmbzlnMlFYN0k4OFVqOWd3MDRnS191YW5HaExlaG9UZGhNVUl0emI2eUIwcnNwVW5iNDg3MmNLMk1RMDc5NUpBTjlleVFONTJCVVNVby10VTZSazRxNFlMQWcxcGwwa2YwVVA3ZXZsdWhmLWNBRlpfVmVmVdIB3wFBVV95cUxPTnpEUmJ3bVpDcjlJdjJkOHZoczVtZ2FMZmNwWTBmcGRvX0l5RE5DZlNJS2dtM0dabjJZV1VZTDA2ZXp1cHlaczhaMXA5QzZDcWE0ZlFWb0NXelpvOHY1clVBOTFxWW5TYkd2QUg5VnphOTgyWUU1UUhkRmVtaWZaamtpcnhkbXMtbldMWWhkRTNyNU5oVE83VldfcUVPWWg0NXhhbHhtdXVzZWRCaW9Tb1lyRkFYdVJXVnJMdmhlbHFveGZNUndmMENJUDNwU2k3MklFdV9aSlkxc2d6X2Rj?oc=5",
+   "fecha": "2026-12-20T18:03:23-03:00",
+   "resumen": "Deuda, reservas y empleo: los riesgos que el FMI identificó para la economía argentina en el año electoral    TN",
+   "medio": "TN",
    "fuente": "Google News economía argentina",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 8.21,
+   "score": 12.83,
    "medios": [
-    "Somos Jujuy"
+    "La Voz del Pueblo",
+    "TN"
+   ]
+  },
+  {
+   "titulo": "El FMI advirtió sobre la situación del empleo antes de conocerse los datos del INDEC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXFHczJmM28tVm83aFhSZWEwZWRsZkY0aEgwRjFyU1JGckdfb1ZfdjRZMHlHdUhHU2syQWJGNHg4QnJSOWN3dG5yVlRXN3ZObXUwUFZPNVhGOGNrZWQ4WWNWU19yeDlnZmNGZ1ZJWUptV2dRb0tZZGprT3V1NEdqUVVJaHE2em13T1NGZUctTDZHTzdyM0hkTHZzQkdmY3JXUjFIWW95SVlHQQ?oc=5",
+   "fecha": "2026-12-20T15:03:20-03:00",
+   "resumen": "El FMI advirtió sobre la situación del empleo antes de conocerse los datos del INDEC    Ecos Diarios Necochea",
+   "medio": "Ecos Diarios Necochea",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 12.45,
+   "medios": [
+    "Agencia DIB",
+    "Ecos Diarios Necochea"
+   ]
+  },
+  {
+   "titulo": "De la góndola a las urnas: los seis factores clave que pondrán a prueba la economía en 2027",
+   "url": "https://www.infobae.com/economia/2026/12/20/de-las-urnas-a-la-gondola-los-seis-factores-clave-que-pondran-a-prueba-la-economia-en-2027/",
+   "fecha": "2026-12-20T15:21:05-03:00",
+   "resumen": "Los analistas coinciden en que el calendario electoral condicionará la inversión, el consumo y el financiamiento, pero discrepan sobre cuánto presionará al dólar y qué tan complicado será cumplir con los vencimientos de deuda",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 9.56,
+   "medios": [
+    "Infobae",
+    "Mnews diario digital"
+   ]
+  },
+  {
+   "titulo": "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este año y quintuplicarse en la próxima década",
+   "url": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/",
+   "fecha": "2026-12-20T19:14:42-03:00",
+   "resumen": "El crecimiento del sector estará impulsado inicialmente por los precios internacionales del oro y la expansión del litio, pero el gran salto llegaría a partir de 2030 con la puesta en marcha de los proyectos de cobre, según un informe privado",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 9.44,
+   "medios": [
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "Caputo recibe a la UIA en medio de la preocupación de los industriales por la actividad, el empleo y el Mercosur",
+   "url": "https://www.lanacion.com.ar/economia/caputo-recibe-a-la-uia-en-medio-de-la-preocupacion-de-los-industriales-por-la-actividad-el-empleo-y-nid20122026/",
+   "fecha": "2026-12-20T17:37:52-03:00",
+   "resumen": "Una de cada cuatro empresas prevé reducir personal en los próximos 12 meses; la entidad busca avanzar en un pacto fiscal federal para mejorar la competitividad",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 8.88,
+   "medios": [
+    "La Nación",
+    "TN"
+   ]
+  },
+  {
+   "titulo": "Baja la inflación, pero 6 de cada 10 argentinos necesitan endeudarse antes de terminar el mes, según un informe",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLWJ1RzRSZ0RBckxtOTZKcTFzYmd4dV92bVYzTDZ2OTZjVzd3UHMzRVdyYndFelNDLS0xTkdhdkt4N1NZeFNkRVIxQ0pCLWRkQzUzMkMzd2JPbFJ6NURjRzdJVjVFeGx5NHpUbVpVYXA0SmxXeC1SdVZDVGdjdThScXBXcWlWOTIyU19SVjZoZ29oaGMtblFWR25sM1lOUTQtMHdneUt3MzI3U2pCcFpwZmRDbmpyb2VZR0w2QU9pLWZjVHJjSU53NkdGYkpHN1htYU9tbmNBdW43S29kN2t5b2dqOA?oc=5",
+   "fecha": "2026-12-20T18:04:59-03:00",
+   "resumen": "Baja la inflación, pero 6 de cada 10 argentinos necesitan endeudarse antes de terminar el mes, según un informe    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 8.02,
+   "medios": [
+    "El Argentino Diario",
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "Luis Caputo recibirá a la UIA en medio del reclamo por un RIGI industrial y la caída de la producción",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkN2X1FZZHhGMHBqMGhobmVYb21vMU1OQWppamh1dVloOTAwZEFPZ2FoMGV1Z05xYXNKVkE3ajlaa2I5VldGNUJoeHpqMFZFLUQtVG53dFBibUozdm4tZEJnT3JQM0Z1eno3Y1F3U3NoX2RBSkxsbENGbjY3M0xZNFlGRkJRWkt3VFctX2FoMkx1SENkeHZ2WkM2WFBUdmhOdDNuaHJsNXp1M2hEZ1hvWGw1N1lCMkRvTXRibU1yZ2FRdkk5NnhkU2lSbkFBS1ZkZUJaOVFTbGMwWXNtWXZnWXBGMkttTnhFZVFtTw?oc=5",
+   "fecha": "2026-12-20T17:56:39-03:00",
+   "resumen": "Luis Caputo recibirá a la UIA en medio del reclamo por un RIGI industrial y la caída de la producción    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 8.0,
+   "medios": [
+    "MDZ Online",
+    "Nexofin"
+   ]
+  },
+  {
+   "titulo": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país",
+   "url": "https://www.lanacion.com.ar/economia/los-bancos-internacionales-preparan-creditos-multimillonarios-para-vaca-muerta-pese-al-salto-del-nid20122026/",
+   "fecha": "2026-12-20T18:50:37-03:00",
+   "resumen": "Argentina LNG y TGS avanzan en la obtención de fondos para sus proyectos de inversión; el contraste con el freno de las emisiones de deuda de empresas y provincias y las dificultades del Gobierno para volver a Wall Street",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 7.48,
+   "medios": [
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
+   "url": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
+   "fecha": "2026-12-20T18:38:38-03:00",
+   "resumen": "La productividad de la formación neuquina, muy positiva para la exportación y la generación de nuevos negocios y cadenas de valor, tiene su contracara en otras cuencas",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 7.44,
+   "medios": [
+    "Infobae"
    ]
   },
   {
@@ -923,7 +1064,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 8.01,
+   "score": 6.94,
    "medios": [
     "Infobae"
    ]
@@ -938,24 +1079,24 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 7.87,
+   "score": 6.92,
    "medios": [
     "El Litoral"
    ]
   },
   {
-   "titulo": "De la góndola a las urnas: los seis factores clave que pondrán a prueba la economía en 2027",
-   "url": "https://www.infobae.com/economia/2026/12/20/de-las-urnas-a-la-gondola-los-seis-factores-clave-que-pondran-a-prueba-la-economia-en-2027/",
-   "fecha": "2026-12-20T15:21:05-03:00",
-   "resumen": "Los analistas coinciden en que el calendario electoral condicionará la inversión, el consumo y el financiamiento, pero discrepan sobre cuánto presionará al dólar y qué tan complicado será cumplir con los vencimientos de deuda",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 7.78,
+   "titulo": "Creció el desempleo en el país: subió a 8,3% y afecta a 1,9 millón de argentinos",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdFREODROakZJQ05uS3RRckJhWHRDLW9zajBiWDlkSHBveGtQdTJramFHSUQwU0wwVFFYTkFENElJRnlwSk5qaGNNYVlxUWhaS1J2SUdhVGF6MEp4c0tqUk9FWkdDaHlDX0c5RC0yVy1weE41YWNxZGpxZ2Y3VUl1QUJwTU92WXQtZDMyRHA5a25ibHRPQ054WWdnZm5ycHFHR29ZTlc1UlVhbkNzNWVZSXNiSnRTUlN3QU52VzRzU3dfVUx0cjAzQTBZQ3ZkQkhkRnJweG5sbWgtelh4X3pHRk9SYUhPUUHSAewBQVVfeXFMUHdWSWMzU25VYU1pcHdvRTAwTmxvbUNWYVlweWo1UXdud3VsY0xjOTJWUUxlWVd0MmF6YzJ4c2hySXlJYU8xY0JTUGduWm9wZHM1bDBrLUhqYWc1MnhHMV9rODFXYVp1R21vOF84YllEdGZrTUJrMzB6aGxRZGtJbkJzVXByOHpXRF9ubmZoemZScjlPeHFLbGlnNl83V2Y2N3ByT2J2NnUxQTR2b2tXMS10ZU9MTWJzb2pWZHY2V21ReVM3T0VGMUtBWWV2eXFkLUUxODU4Sm5UZmJYS2d6aE9OR21CTUtkR25mRlk?oc=5",
+   "fecha": "2026-12-20T10:38:04-03:00",
+   "resumen": "Creció el desempleo en el país: subió a 8,3% y afecta a 1,9 millón de argentinos    Diario Noticias De La Calle de Misiones",
+   "medio": "Diario Noticias De La Calle de Misiones",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.7,
    "medios": [
-    "Infobae"
+    "Diario Noticias De La Calle de Misiones"
    ]
   },
   {
@@ -968,10 +1109,25 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 7.41,
+   "score": 6.16,
    "medios": [
     "BHInfo",
     "Qué Pasa Salta"
+   ]
+  },
+  {
+   "titulo": "La desocupación en Argentina, provincia por provincia: dónde se registran las tasas más altas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWGl4QThLUVJLanJXWVNkWkFDUk9Sem9rZWlNYko2SkxzTHVyTkc3OENvWnZQdmNEamtjRlV6QWYyN3NKUzVzdTdYaXF5Tzh0ZHhpVGZ1YUFLcVhUdWhmWkF1T1dDQXVJSDAya1NGa21vLVFnY0dYQzdKQ2lzM0FwajdoUXZhMnNva2p3VTlnSnVYOVFQaDlxM29TLTVEY1llNHNBTmlRVDB0a3pYblZzQjFJOXRhLWdUUU1XNkdOdlJlUdIBxwFBVV95cUxQOEw3OEJZaFNBenRtVk1SakRJNGpoaXY0QUx1Wjlvajlwa1E0Wjhya2hFdk9ia2RfOEdhZV81dWRZZHV5dHlOTzMtV21meEx2Q3FoNTF1aG1GZ0dGdzdFam5PZUh4VTgxczRlbUVsd0pUcWlaS2VNeFVabkpIaVJ0REx2SG5BQmtUMF9YMXVnc2ZwZ2pFY0czeGlkQXdlUmNwcm9ZM1dDN3dLLXh0Unp6S21kSDU0MWRFb0pNa29hWE5ielNWXzlV?oc=5",
+   "fecha": "2026-12-20T19:05:04-03:00",
+   "resumen": "La desocupación en Argentina, provincia por provincia: dónde se registran las tasas más altas    Todo Jujuy",
+   "medio": "Todo Jujuy",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.64,
+   "medios": [
+    "Todo Jujuy"
    ]
   },
   {
@@ -984,9 +1140,24 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 6.39,
+   "score": 5.56,
    "medios": [
     "Ámbito"
+   ]
+  },
+  {
+   "titulo": "La morosidad bajó en octubre, pero el BCRA reveló el impacto de los créditos retirados",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYl9yWklUVjJCTHpDV1VCallOMndsS1Z5ck9vMXZFSGlqczdudTdMU0VHRnRWX1hMTk9UaU14UGxwbENUMW1VemI3alJtOWUyV2JxcUdkZDU2TlBfUkRHZmV5YUxSZ1AtekNqZTdmeGlNUm1xeXNKQ2c4Q2kxdS1TOTFxMzFsUEtQOF9pUWtPNnlEdXA5ak9ySEZTNFlhUEd4R3FkMHRPZ20xdUlFM2ZSc1M4MTFpVHNtWnZCYTdrT20?oc=5",
+   "fecha": "2026-12-20T17:22:22-03:00",
+   "resumen": "La morosidad bajó en octubre, pero el BCRA reveló el impacto de los créditos retirados    Jujuy Al Momento",
+   "medio": "Jujuy Al Momento",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 5.4,
+   "medios": [
+    "Jujuy Al Momento"
    ]
   },
   {
@@ -999,25 +1170,25 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.87,
+   "score": 5.04,
    "medios": [
     "Diario La Provincia San Juan"
    ]
   },
   {
-   "titulo": "Cómo seguirá la desinflación tras la sorpresa positiva de noviembre: el límite que ponen los precios de servicios",
-   "url": "https://www.infobae.com/economia/2026/12/20/como-seguira-la-desinflacion-tras-la-sorpresa-positiva-de-noviembre-el-limite-que-ponen-los-precios-de-servicios/",
-   "fecha": "2026-12-20T01:04:59-03:00",
-   "resumen": "La desaceleración se apoyó en alimentos, verduras y carnes, mientras consultoras advierten que la inercia de los servicios, el dólar y las restricciones de oferta condicionarán el ritmo de baja de los precios",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
+   "titulo": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUVI0LUVfcVRoYUVkUzZFRkRxM0lDeHNCVzNjdmxNTV9KcjBodUNUc1VOajRYNXVTVHNJdXZiMUVCckppLUJoaDBhMnkwVXJpbGJoOEo3ZzVKcm9OOTlBZEF3NWJXVEJpYjRwRXF3YzBKUEM4bm5wNUdFQkJsdm1SUzh6RXdBWllMR3U4WXljeGJ0b0ZpR0o2WkkwRGw0RHh5bS1jQWJGRlQ1VXFwLXVjWGpqT3BMclRBZnhkbHB4djhZQQ?oc=5",
+   "fecha": "2026-12-20T02:12:23-03:00",
+   "resumen": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre    FM Alpina",
+   "medio": "FM Alpina",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 5.4,
+   "score": 4.62,
    "medios": [
-    "Infobae",
-    "Rosario Finanzas"
+    "FM Alpina",
+    "Ámbito"
    ]
   },
   {
@@ -1030,24 +1201,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.16,
+   "score": 4.45,
    "medios": [
     "La Nación"
-   ]
-  },
-  {
-   "titulo": "El FMI advirtió sobre el empleo en Argentina antes de que el Indec informara una desocupación del 8,3% - Diario El Norte",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMl9MR0RiR1ZTVmItSDNfaWczUnBaOEJ1Ti0zSTBPZ0swdlNma3J4MmpGTlNnWEN3VVdCSmJBcHM5cG5ZM2JpTEFXb2xyX0c4X2RvZWJuOG45REZxMGtHSW1TUktRalcydWFhbm9kalptYjlkX2lqd2p0MFlGZURqaUptQ1lRa1E3bDhXN0hkRWpHaHpYWUZ3NjQ0M1ZjTFpYaW56ZFdrX01oQkk4cFlkVGZMbmFVQUYzOGxfQV8yaHhkZnZPWE0wV1pR?oc=5",
-   "fecha": "2026-12-19T19:35:22-03:00",
-   "resumen": "El FMI advirtió sobre el empleo en Argentina antes de que el Indec informara una desocupación del 8,3%    Diario El Norte - San Nicolás",
-   "medio": "San Nicolás",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 5.15,
-   "medios": [
-    "San Nicolás"
    ]
   },
   {
@@ -1060,9 +1216,25 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.13,
+   "score": 4.41,
    "medios": [
     "LA17"
+   ]
+  },
+  {
+   "titulo": "Cómo seguirá la desinflación tras la sorpresa positiva de noviembre: el límite que ponen los precios de servicios",
+   "url": "https://www.infobae.com/economia/2026/12/20/como-seguira-la-desinflacion-tras-la-sorpresa-positiva-de-noviembre-el-limite-que-ponen-los-precios-de-servicios/",
+   "fecha": "2026-12-20T01:04:59-03:00",
+   "resumen": "La desaceleración se apoyó en alimentos, verduras y carnes, mientras consultoras advierten que la inercia de los servicios, el dólar y las restricciones de oferta condicionarán el ritmo de baja de los precios",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.4,
+   "medios": [
+    "Infobae",
+    "Rosario Finanzas"
    ]
   },
   {
@@ -1075,86 +1247,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.09,
+   "score": 4.37,
    "medios": [
     "Infobae"
-   ]
-  },
-  {
-   "titulo": "A 3 años de Gobierno: lo que se logró vs lo que falta",
-   "url": "https://www.infobae.com/opinion/2026/12/20/a-3-anos-de-gobierno-lo-que-se-logro-vs-lo-que-falta/",
-   "fecha": "2026-12-20T00:28:09-03:00",
-   "resumen": "La inflación cedió, el fisco se ordenó y las reservas crecieron. Pero entre una macro estabilizada y una economía cotidiana que todavía no despega hay una distancia que ningún superávit cierra solo",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 5.03,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "El FMI enfatizó la necesidad de que los “ganadores” del modelo económico generen más empleo",
-   "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
-   "fecha": "2026-12-19T19:03:28-03:00",
-   "resumen": "Destacó que el crecimiento de la energía y la minería reconfiguran el perfil y mejoran la sostenibilidad externa de la economía, pero pidió medidas para que “derramen” más hacia sectores hoy rezagados",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 5.03,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Luis Caputo recibirá a los industriales en medio de la preocupación por la actividad económica y los reclamos por la baja de impuestos",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObFg3UldBczJHT1JtUFJyejJodlVqTzJmY1N0SklzLVNSRkRmNHJBVVF2MWlGaV9nVGJDVHFxSWhlcGZBUHo2RnB4TUpUa2VyM0M0TjdBaEJIN3FienhzQ1VOUTZOblAxSTlObnAwa1Z6Y0lYRHR0ajRJSWJMdTl0UVZockprMWhWLWR6bDRzR0V4eUp3RC1uQ1M4dnV1Q0tyZks3bEctcF9xT2dTWjJieGtpUHFGRjA4aUlsT1I4cFlUNG55ZjVLeVV3WjBkQ1pJeHZwMUVmWllncV9kY3pmQ3E5U0VSamw4UmFjMUxvRk5aMVhlWnRTQkdTVELSAZACQVVfeXFMUHo0WFBFUi1WX1QzNmJYR3Z1TF9OY3JOTXZDbkw1bU9IT3RQYkR6bDdtZGpmWDMxdjVFM2l4a3lsRDhKU1VxdjVJbWU4QndJWnN0WG15ZkNGYlF1RlF6QlNIX2s2N0xCcVdzb1JtRWVndzNzR01DOF90OE9fWkxqSHc0NDRXYXhzT3NuU0ZZTHBYRWt1azJBaG1nMHhfODNUamZHeVA0S3M2bUhtYmlnR0JNYUwzWkpTdlpsOEJuM0lKdjlEOTlsY1BvOEhVbm9WaW9veDlHcC03aE1fQTlQaUVjSGU1ZmhqNjJfMmFMdjFtUzJiaWF1ckdPdUdtemViZ0lXRndiNE1zcnU2N2JHNVo?oc=5",
-   "fecha": "2026-12-20T16:20:35-03:00",
-   "resumen": "Luis Caputo recibirá a los industriales en medio de la preocupación por la actividad económica y los reclamos por la baja de impuestos    TN",
-   "medio": "TN",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.98,
-   "medios": [
-    "TN"
-   ]
-  },
-  {
-   "titulo": "Jujuy registró una de las tasas de desocupación más bajas del país, según el INDEC",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONlItaWMwVjNtRC1TeDJqeFhidTRpUnpjTTZXeGFzWFNWajkyN2w2MWF2VGJqblQya0VhUXRWc3I0dHotU295enhvOFJxV3VRb1FJR0hUQ1RRdW1xekQzTFFBbm1rVkozZXl0ZXZ4Qm9INHNLekpzZW5sdVlNRHJDaURPcmw0S1ExZFNkaWtGQ1NFU3I5WmJuMWFWMEVKM2xGZzBGQ3Axa203RHZfTWxLVV84MlA1STEwMnJCWXE0NC1QYW5hTnhxMkVxdU12TnRMdlNPYmJTYzRmdw?oc=5",
-   "fecha": "2026-12-19T20:47:22-03:00",
-   "resumen": "Jujuy registró una de las tasas de desocupación más bajas del país, según el INDEC    Qué Pasa Jujuy",
-   "medio": "Qué Pasa Jujuy",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 4.89,
-   "medios": [
-    "Qué Pasa Jujuy"
-   ]
-  },
-  {
-   "titulo": "El desempleo trepó al 8,3%",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY21RdDFNNlN4OUFkUkozSjhGajNBRmwxTVdhX1E2LVh2NTNIc1NVTGE2QW5vRUQ2N2p0YUwzR0N5RGdFQU9mY3Q0aWQ1UmVLRU9nWXR5YzlFS3ljZ2FPM05DcnR6QVZwRkI3d2dPVzdBcUR2MXpiWkUyN0UyeTJEMVVHVmxZSGtoTE9lcmtmbjJzckpMNy12SkM2aGxTYS1oalHSAacBQVVfeXFMT0NwZ1RDUzl6QlM2OHhFdEw2cHBuLW10X3FwaWtVY2ZQYlZqcE5CUUt0bmx4WDAyakNzN3dJci1TWmF6MW41NVBqbUNJZ3BiNFBjRUt0cVUwMklUcVVoQVVEbTJxVmJ2bHZGZ0xNems2aEVfVTM4NUk1VkdfZTZLYUpoQk5ETXNCMDMtYjVsUmtKQlpKLVhIMF9iOURlaGs2NXpkZmh5ajA?oc=5",
-   "fecha": "2026-12-19T09:05:37-03:00",
-   "resumen": "El desempleo trepó al 8,3%    El Editor Platense",
-   "medio": "El Editor Platense",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.86,
-   "medios": [
-    "Diputados Bonaerenses",
-    "El Ciudadano",
-    "El Editor Platense"
    ]
   },
   {
@@ -1167,7 +1262,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.82,
+   "score": 4.1,
    "medios": [
     "San Nicolás"
    ]
@@ -1182,24 +1277,9 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 4.81,
+   "score": 4.1,
    "medios": [
     "Comercio y Justicia"
-   ]
-  },
-  {
-   "titulo": "Ramiro Castiñeira: “Hay 10% menos de pobreza por el freno de la inflación, que era un saqueo a todos los ingresos de la población”",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQamxMTENMblNDamlTcDdwSE1WdFJ2SEtuNUlHaElUSHg0WndieUpKUU9fZnNBVFNXSGd6U21IOVlHRUtsMnBYTnZKcllmMmljS0pEQjBYOWhkaTJUUFhGRjJFMUVTWXc4anVJbTVESTc5Y2NwN1RxTGhsb3J2Z0hwMUVuRVBMdF9JOEduYlFPc1ZLQmJ5V19aSlZVckxGTTFWM3R0Ui01N05TODVlZXJKSFZBcUxFVC1pR1JSU3QzUzlhNGxUcC05ZGk4VTFpN3RwQm5fR3lnem43Rm5UbHU2T29ZRWI1dUVSNUw5NHZ4WWxqU2swZlZCSGRxTHhlODhjLWR2eG91N1hQQXU5d2M2c195LS1kYllNVlprV2NibjM5d9IBsAJBVV95cUxPOW5wcGZDcC0wU1dOczhqbGZqREllT0V2OF8xZFZicGhlM1lUSjk2NnZZMVB2bzZLd0R5ems4XzRLVVZnYkRxYVVsTFE0dGJXdE5EaHg4R1FjWkVCYW1SOVJMcGplUWRkTlFKNkFiU0RZTVY4T1NJUmxsb2dzRy1INjNRNklKeVU4LXNweUV0TGU4REpMYXJiTjdqanhjNVdYbms0Y2p3b1lGQ2RLRXRuWWFIWEVYUjBJTmFzQUM5M0s0Tl83MV9pQzNfcVdlc3N0Qk9VUTFIYTFJaDFRR1FZZTQ5Vk5KV3J6ejhCQ242Nl9nT291YkZSdnpoeHFMQ0hfUklWMjVGQnhfMXJPNEthOThka1QwSWdULXhMUHR6UlRRVTBkV2FMRXJ3ZHQwUHY3?oc=5",
-   "fecha": "2026-12-20T07:20:00-03:00",
-   "resumen": "Ramiro Castiñeira: “Hay 10% menos de pobreza por el freno de la inflación, que era un saqueo a todos los ingresos de la población”    Agencia Noticias Argentinas",
-   "medio": "Agencia Noticias Argentinas",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.72,
-   "medios": [
-    "Agencia Noticias Argentinas"
    ]
   },
   {
@@ -1212,9 +1292,24 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.68,
+   "score": 4.09,
    "medios": [
     "Ámbito"
+   ]
+  },
+  {
+   "titulo": "A 3 años de Gobierno: lo que se logró vs lo que falta",
+   "url": "https://www.infobae.com/opinion/2026/12/20/a-3-anos-de-gobierno-lo-que-se-logro-vs-lo-que-falta/",
+   "fecha": "2026-12-20T00:28:09-03:00",
+   "resumen": "La inflación cedió, el fisco se ordenó y las reservas crecieron. Pero entre una macro estabilizada y una economía cotidiana que todavía no despega hay una distancia que ningún superávit cierra solo",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.07,
+   "medios": [
+    "Infobae"
    ]
   },
   {
@@ -1227,24 +1322,54 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.6,
+   "score": 4.01,
    "medios": [
     "Infobae"
    ]
   },
   {
-   "titulo": "El FMI proyecta la eliminación total del cepo cambiario entre 2028 y 2030 y exige fortalecer las reservas del Banco Central",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR29DZ2h1d0sxVnFUdUNfVE9WYTJ4R2FQQkRkeHVxejJGYkdNc2ozdlhlMU85dEZnSnZwVUluSnRqSTJxN3pTSkxnVUpmOFRxVVhBelJUclRWd1BxQlBubXc1NHN5UUF2Sk16R04tR2JOd04zajdvbE5YaUlFdGVkVzMxdUkwMFp2UGh5YnhHRjM0N0lQNHRwdlFjdjFPMXdHblpRaEJBMjA4UTltUGJjX0hCdm1zUmlodEY4NC1hWjdlM1pjTHdJYUFmTmo2bHRpdndKOUlOam9aNE1WZndlMEJxTjZHbGpiVHc?oc=5",
-   "fecha": "2026-12-19T18:56:04-03:00",
-   "resumen": "El FMI proyecta la eliminación total del cepo cambiario entre 2028 y 2030 y exige fortalecer las reservas del Banco Central    Diario Neuquino",
-   "medio": "Diario Neuquino",
+   "titulo": "Ramiro Castiñeira: “Hay 10% menos de pobreza por el freno de la inflación, que era un saqueo a todos los ingresos de la población”",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQamxMTENMblNDamlTcDdwSE1WdFJ2SEtuNUlHaElUSHg0WndieUpKUU9fZnNBVFNXSGd6U21IOVlHRUtsMnBYTnZKcllmMmljS0pEQjBYOWhkaTJUUFhGRjJFMUVTWXc4anVJbTVESTc5Y2NwN1RxTGhsb3J2Z0hwMUVuRVBMdF9JOEduYlFPc1ZLQmJ5V19aSlZVckxGTTFWM3R0Ui01N05TODVlZXJKSFZBcUxFVC1pR1JSU3QzUzlhNGxUcC05ZGk4VTFpN3RwQm5fR3lnem43Rm5UbHU2T29ZRWI1dUVSNUw5NHZ4WWxqU2swZlZCSGRxTHhlODhjLWR2eG91N1hQQXU5d2M2c195LS1kYllNVlprV2NibjM5d9IBsAJBVV95cUxPOW5wcGZDcC0wU1dOczhqbGZqREllT0V2OF8xZFZicGhlM1lUSjk2NnZZMVB2bzZLd0R5ems4XzRLVVZnYkRxYVVsTFE0dGJXdE5EaHg4R1FjWkVCYW1SOVJMcGplUWRkTlFKNkFiU0RZTVY4T1NJUmxsb2dzRy1INjNRNklKeVU4LXNweUV0TGU4REpMYXJiTjdqanhjNVdYbms0Y2p3b1lGQ2RLRXRuWWFIWEVYUjBJTmFzQUM5M0s0Tl83MV9pQzNfcVdlc3N0Qk9VUTFIYTFJaDFRR1FZZTQ5Vk5KV3J6ejhCQ242Nl9nT291YkZSdnpoeHFMQ0hfUklWMjVGQnhfMXJPNEthOThka1QwSWdULXhMUHR6UlRRVTBkV2FMRXJ3ZHQwUHY3?oc=5",
+   "fecha": "2026-12-20T07:20:00-03:00",
+   "resumen": "Ramiro Castiñeira: “Hay 10% menos de pobreza por el freno de la inflación, que era un saqueo a todos los ingresos de la población”    Agencia Noticias Argentinas",
+   "medio": "Agencia Noticias Argentinas",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.01,
+   "medios": [
+    "Agencia Noticias Argentinas"
+   ]
+  },
+  {
+   "titulo": "El FMI advirtió sobre el empleo en Argentina antes de que el Indec informara una desocupación del 8,3% - Diario El Norte",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMl9MR0RiR1ZTVmItSDNfaWczUnBaOEJ1Ti0zSTBPZ0swdlNma3J4MmpGTlNnWEN3VVdCSmJBcHM5cG5ZM2JpTEFXb2xyX0c4X2RvZWJuOG45REZxMGtHSW1TUktRalcydWFhbm9kalptYjlkX2lqd2p0MFlGZURqaUptQ1lRa1E3bDhXN0hkRWpHaHpYWUZ3NjQ0M1ZjTFpYaW56ZFdrX01oQkk4cFlkVGZMbmFVQUYzOGxfQV8yaHhkZnZPWE0wV1pR?oc=5",
+   "fecha": "2026-12-19T19:35:22-03:00",
+   "resumen": "El FMI advirtió sobre el empleo en Argentina antes de que el Indec informara una desocupación del 8,3%    Diario El Norte - San Nicolás",
+   "medio": "San Nicolás",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.96,
+   "medios": [
+    "San Nicolás"
+   ]
+  },
+  {
+   "titulo": "La deuda que no refleja el BCRA: casi cuatro de cada diez morosos quedan fuera de sus indicadores",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFltR3ZsUmptUVJmekt1NnhRejJMdk51NlRpaXU1cXI0TWFXYVhoZmZvNS1iOTl6S3gtOHM1LUVlS3lfQ3Y0al83dlg3RFVLSmY5cDZveW5NZ2NTUkRrM2NEOXFFRkJtM2JrNENHSjh6Y1BqUUdPVFRlU1lVRVU4RkF6VzFLSDVQOXpEbWhzNmJwdG5NZ04wZGNUWUh2SmNDNzIxNzlneFJnNlRfUk5TREttcnQ1NE8wWmJqTzYwbWs2Qmtl0gG8AUFVX3lxTFBOUVRyRlRfWXJNQzFtMzFUbjJ6aUo1eXJNcjYxYnd3U1dibGZtNlJSYWtmOXRYNGhpWXR5UjQzVllORE5oUkFucEJFTHB3WUN0UzU5RHB3XzlmelpLQkZ2U2IxQm1lMV9mcHBDc1V2WEVVanZ3c3Y5VThPbjZiUWoyOHRCTWdZZEZ4dkZRQUpzZWdBU2VLNFhpcjE5Q3AzSktMUG5yY0tySENvTDRZdWEweXdvM3pHX2hybGRR?oc=5",
+   "fecha": "2026-12-20T07:00:00-03:00",
+   "resumen": "La deuda que no refleja el BCRA: casi cuatro de cada diez morosos quedan fuera de sus indicadores    Grupo La Provincia",
+   "medio": "Grupo La Provincia",
    "fuente": "INDEC/BCRA (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 4.5,
+   "score": 3.96,
    "medios": [
-    "Diario Neuquino"
+    "Grupo La Provincia"
    ]
   },
   {
@@ -1257,26 +1382,115 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.46,
+   "score": 3.86,
    "medios": [
     "Infobae"
    ]
   },
   {
-   "titulo": "El INDEC registró un aumento de la desocupación durante el tercer trimestre de 2026",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNUQ0QzN1amhiajJ5MTExMGhzdTVJVUFnc0s2aVMwZDlBbWdnX1JHeklJNk5sZXFjbTBkX0dQd3A3MDBBYWZoci1YZ0o5a2NBSUlDSV8zdGtkM2xUWFVUbjhILW1sLUxQMXBlZ1NqR09lN19kUnlzMTYwOFBIM2x5eGUydWRtcnFzdEY1VGd5R0NUa1NrR0l2OE4tRXNSaEVfczc4LXZLU0dxNDlINmt6TGthUEJaeFRkUDZ6d1dTckduM1B3OExB0gG-AUFVX3lxTE9qbVZTa3AwWlRFSDNEM1N3enFTVHd5WDdkVFVuR0NsMk00OGVBQ2w3TnRya2M5eVNBbS0tMDVRMHhkVEljTFlyRngxVGt6d3hxZ3NDYmZhUEVJQlpIdlduUXgxZ1d5Z1dCWVhqaWxjS1BfZ0hRY1dvX21Fc0xMaFJFbTdsRzdCRXZ2eWtsaWZON253X1JXUkZaOG1PRzlSS0JJUkg5bFpIWXE4TVctN3dOeTA2TGZqeVM4Vk1NMEE?oc=5",
-   "fecha": "2026-12-19T10:24:50-03:00",
-   "resumen": "El INDEC registró un aumento de la desocupación durante el tercer trimestre de 2026    Crónica, Comodoro Rivadavia",
-   "medio": "Crónica, Comodoro Rivadavia",
-   "fuente": "INDEC Cuyo (GN)",
+   "titulo": "La economía entró en recesión técnica y acumula 16 meses de caída del empleo privado registrado",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZXhUZkVBYVkyVzV2amY2amFRREJtRXpWNXdUemZ3VS1HdFlYT1hudk13UEhtSGZTZnlnaDJOS3R2em5DMF96VTg5V19KeGNJZHRwUEpBWF9SSU81MEdGem5UOHRPeVNVRVIyZE45QjBTSGZjNlRIaHIyenpvZnUzOU9kbHQ2ZHZIUjZLTFpHbkM5VTE1d2VqWlA5eDByWlZLUW1nZmJUV2FsNmNBbVgybzlHMGdnNlM2RGdNbGdEck9KMU1SeFprbkZSUkNZS0k?oc=5",
+   "fecha": "2026-12-20T20:01:48-03:00",
+   "resumen": "La economía entró en recesión técnica y acumula 16 meses de caída del empleo privado registrado    InfoBAN",
+   "medio": "InfoBAN",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.85,
+   "medios": [
+    "InfoBAN"
+   ]
+  },
+  {
+   "titulo": "El FMI enfatizó la necesidad de que los “ganadores” del modelo económico generen más empleo",
+   "url": "https://www.infobae.com/economia/2026/12/19/el-fmi-enfatizo-la-necesidad-de-que-los-ganadores-del-modelo-economico-generen-mas-empleo/",
+   "fecha": "2026-12-19T19:03:28-03:00",
+   "resumen": "Destacó que el crecimiento de la energía y la minería reconfiguran el perfil y mejoran la sostenibilidad externa de la economía, pero pidió medidas para que “derramen” más hacia sectores hoy rezagados",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.84,
+   "medios": [
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "Jujuy registró una de las tasas de desocupación más bajas del país, según el INDEC",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONlItaWMwVjNtRC1TeDJqeFhidTRpUnpjTTZXeGFzWFNWajkyN2w2MWF2VGJqblQya0VhUXRWc3I0dHotU295enhvOFJxV3VRb1FJR0hUQ1RRdW1xekQzTFFBbm1rVkozZXl0ZXZ4Qm9INHNLekpzZW5sdVlNRHJDaURPcmw0S1ExZFNkaWtGQ1NFU3I5WmJuMWFWMEVKM2xGZzBGQ3Axa203RHZfTWxLVV84MlA1STEwMnJCWXE0NC1QYW5hTnhxMkVxdU12TnRMdlNPYmJTYzRmdw?oc=5",
+   "fecha": "2026-12-19T20:47:22-03:00",
+   "resumen": "Jujuy registró una de las tasas de desocupación más bajas del país, según el INDEC    Qué Pasa Jujuy",
+   "medio": "Qué Pasa Jujuy",
+   "fuente": "INDEC/BCRA (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.09,
+   "alcance": "nacional",
+   "score": 3.82,
    "medios": [
-    "Crónica, Comodoro Rivadavia",
-    "La Nación",
-    "Mendoza 24"
+    "Qué Pasa Jujuy"
+   ]
+  },
+  {
+   "titulo": "El desempleo trepó al 8,3%, el nivel más alto desde 2021",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uMVhfMW56STRUTTJMSVUtdVFSS1JBSGNjUlhGS2Jyb3d6ajBsZklMcWExc2FYN081Ni11UzZfTWVuNVMtUWgzbS1Cb0xfN0dQU0laLVZXYTNaTVV3QXo1dkxyNUtGRFh0LXg0d3pmZlBYaHNNT0l1SVl3cw?oc=5",
+   "fecha": "2026-12-19T10:50:00-03:00",
+   "resumen": "El desempleo trepó al 8,3%, el nivel más alto desde 2021    Diputados Bonaerenses",
+   "medio": "Diputados Bonaerenses",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 3.78,
+   "medios": [
+    "Diario Democracia",
+    "Diputados Bonaerenses"
+   ]
+  },
+  {
+   "titulo": "Inflación de diciembre: las nuevas proyecciones anticipan un cierre de año por debajo del 2%",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHk5d3dIbXNBbU14VWk2Zi14RG9HeFcxSnRScG1Mbmd6LWFETTRRMDVVdDRhZng1SlI4N1lhUzdHWDF6azUxOFlMRzlKQXpPZXFXMi1jdUZpb3BTRlQwZnM1a0Vxal9MN2ZvODhvRG5XMnlwejFmWlJlRFNJcGV6UVV6dGMzV21PMVpHLVhiVFk?oc=5",
+   "fecha": "2026-12-20T13:11:00-03:00",
+   "resumen": "Inflación de diciembre: las nuevas proyecciones anticipan un cierre de año por debajo del 2%    Opinando San Nicolás",
+   "medio": "Opinando San Nicolás",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 3.62,
+   "medios": [
+    "Opinando San Nicolás"
+   ]
+  },
+  {
+   "titulo": "El desempleo en el Gran Rosario trepó al 9,9% y es el cuarto más alto del país de acuerdo al Indec",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFpta2VwMmxBb2lMbENPUFZEOTVqX3ZXX1VuUUxFWnBKTmVENmJhR0Vid2JrSUJCUzI0d2FaQnluMU1MTkhBcjlqY2U4U3RjdktGWktRVlNLaGZlbnEzd2lfdVdfSTQtV1U0dXd1dGpERkJlVGhzbXhFRGtOcU5SM0xvT2dTRk4zZUJ1NGxYRmjSAZYBQVVfeXFMTk5nUHdwX2pLVVpCd3ZFNnk5ckJfZUF4M3drYU5scWxxOVZBMkRkdWU3d3d2cXJ1VkpxMHR6b2lzSk9sRkNXdmNOU0k3YmtkWXNOWlNGeUs2Zmt2YVZCb056ZGNSVW9YbGMzeXAtUDhZNWlhSVJiVXJhTVZvcHo1LWgtYzdaLXp0T1lEQURwdzFJVWJSYS1R?oc=5",
+   "fecha": "2026-12-19T14:28:36-03:00",
+   "resumen": "El desempleo en el Gran Rosario trepó al 9,9% y es el cuarto más alto del país de acuerdo al Indec    El Ciudadano",
+   "medio": "El Ciudadano",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 3.6,
+   "medios": [
+    "El Ciudadano"
+   ]
+  },
+  {
+   "titulo": "A 25 años del estallido social: la pobreza vuelve a acercarse a los niveles del 2001",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUmFhRjVKazZueXV6VlRhS1pLc2k5VlBkLS1JMU1QRF9KS1cwOGtfdmZJUm9vUTdEVkdsUHZpbEVhcmpRaW04czV5UnkzTEo4WUp1dG0zSC02M2hycy01VFRSZ3VoNGQ1YWtJUDJ2THVFSzRxcHRCcklVQXN0eFZVaTZJZVJrQmUwSG9BX2Nhb1ZZNTMtN1U1NkpNWUlReUl6enFyRUlfRHdRT3VYTkhDSDJsTXM2aGhmbnp0eGpNd3dBNy0wdXdrc21aNDJ6NDd0Rm9SR0VhdlExWUltVXN3dtIB5gFBVV95cUxNS29xN1NyVFY3VVFTU1FLR3ZBYVBmZWZjQ2Y3X3N5c1F0LTNXOThGSjZ1MUVkWlJUYjdlZFd0TDMzdGwyS0tiLVVoN01uZnNnSF8zWlpTQ1JwVW1GRHJ6TkdpTzloeFNnRW1scEkxWTR4bENXWHdtaFV4bGdzcDlJeEF5WXVXcVdpZFROTnJ3NVgyc05SS3JHNUJoeWNZam9xWGMxTVl4RWp6UnAwWEFpX21rd3dmem9Gck5POWtCcGtPalNOenpqbFdpdFJ1Wk9haF9hZEh0b1B5S3RwWHJfQXZ3N3hKdw?oc=5",
+   "fecha": "2026-12-20T12:57:15-03:00",
+   "resumen": "A 25 años del estallido social: la pobreza vuelve a acercarse a los niveles del 2001    Diario Noticias De La Calle de Misiones",
+   "medio": "Diario Noticias De La Calle de Misiones",
+   "fuente": "INDEC/BCRA (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "nacional",
+   "score": 3.59,
+   "medios": [
+    "Diario Noticias De La Calle de Misiones"
    ]
   },
   {
@@ -1289,223 +1503,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 3.95,
+   "score": 3.48,
    "medios": [
     "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Clima de Negocios: Marcelo Mindlin, el zar de un imperio energético que participa en mega proyectos por más de USD 40.000 millones",
-   "url": "https://www.infobae.com/economia/2026/12/20/clima-de-negocios-marcelo-mindlin-el-zar-de-un-imperio-energetico-que-participa-en-mega-proyectos-por-mas-de-usd-40000-millones/",
-   "fecha": "2026-12-20T01:05:23-03:00",
-   "resumen": "El dueño de Pampa Energía cerró una semana de anuncios multimillonarios y es uno de los empresarios más activos en el país en los últimos años. RIGIS, planta de urea y data center para IA. Campo y Vaca Muerta. Cómo construyó un imperio que también abarca hidrocarburos, energía, infraestructura y cemento",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.86,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "El gobierno volvió a cuestionar los datos de pobreza de Agustín Salvia, el investigador de la UCA",
-   "url": "https://www.infobae.com/economia/2026/12/19/el-gobierno-volvio-a-criticar-los-datos-de-pobreza-de-agustin-salvia-el-investigador-de-la-uca/",
-   "fecha": "2026-12-19T21:02:17-03:00",
-   "resumen": "Lo hizo Federico Sturzenegger de modo más técnico y respetuoso. Explicó que el método del Observatorio de Deuda Social no mide pobreza “sino que es una encuesta a los pobres”, y comparó sus muestras con las del Indec",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.84,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Menos inflación, menos consumo: las dos caras de un mismo proceso",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0hDU1Iyb3lvUWNEekkyeGkyTldnTE4wb1NubXdLUS16Ui0tVjZxWkRfQjdzdE04T2kzUXI0cy03TXJ1eFdCa29raFJNemJGQXFsVXFqZXN2a0ppU0g1S0xaUWRhRGJyd3NTeHlJOU8xSHR4UlRkaHplWEE2V3QyMjVTeWRlZFUyd0xacHo2VzM?oc=5",
-   "fecha": "2026-12-20T06:00:10-03:00",
-   "resumen": "Menos inflación, menos consumo: las dos caras de un mismo proceso    Clarin.com",
-   "medio": "Clarin.com",
-   "fuente": "Clarín",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.78,
-   "medios": [
-    "Clarin.com"
-   ]
-  },
-  {
-   "titulo": "FMI advierte sobre empleo y le pide al Gobierno de Javier Milei medidas concretas",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaW82T1VEOWtxd3pfTEdKejJkb29yV2lpcUlTQnh5TDRHc3ZGUk5oRl92RkVRSGJjTVVnVW1XdmdSWnlaNDBYeFV5OWZaN0xXdWtrM0UwZGxEOWdhZFlkMktRX1RUS0RQT2RUMzJnTUlaVGVjZmxranRKdDREdUlpTXd5RDNYMUsxeE14TEVpdkNfNll5Y0g3akkwTkJuNjFBOExfcU9ETkZrNkdjMUV5d19QdTZoVUdKeEE?oc=5",
-   "fecha": "2026-12-19T15:53:00-03:00",
-   "resumen": "FMI advierte sobre empleo y le pide al Gobierno de Javier Milei medidas concretas    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.76,
-   "medios": [
-    "El Cronista",
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Desempleo en Salta: el dato del 4,5% que esconde una caída en la cantidad de trabajadores",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWktbTRuNFRyUmpTRXBNLXN3bE56azNCRDNEN0ZMZU5Ya3lPa1N3MGxtajhMNmw3OGpodjN4bkQ2clRTSlpTWnN6dldWZ2NqMHo0bkltZlo3MEhyRTZqeU1iblFZcUtTYUEzQm95M3YyUEhCWVo4WXA1Y2prV3VHanprYTVGOWlMMFFFT0tfaHdJWXlNaUV6LTlvTXlwWXdtb3VISy1QTkw0WFNwYjF3YzFJUHY?oc=5",
-   "fecha": "2026-12-19T15:02:15-03:00",
-   "resumen": "Desempleo en Salta: el dato del 4,5% que esconde una caída en la cantidad de trabajadores    HolaSalta Noticias",
-   "medio": "HolaSalta Noticias",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.69,
-   "medios": [
-    "HolaSalta Noticias"
-   ]
-  },
-  {
-   "titulo": "El desempleo en la región cayó 0,2 % entre el 2° y el 3° trimestre del año",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUnlWOVY5TVpJM0I5Z2hxUkRwSmh1V2FIMmF4MTYxRnY4WU5rM1Vsa0RYdzJfcXJub2kydHlLeHZfQVNndDRHVDlZVk5oNTRubFVmSTFrNDRHQUpfaXRWTWhQU01xY3lkVmtIUnhpYkIxTzFYTHFsbF9UTXZXWGZuekZfaC0wbFliVm9WN3Rmd1o2c0FGRVNPN1djbUkya3JGSk9KNHhLM3VVTkEwVnBtOTJSaVYtX0E2NktKRTdoRmtqYzNoOWQ1ZjNYZDlRdw?oc=5",
-   "fecha": "2026-12-19T14:45:01-03:00",
-   "resumen": "El desempleo en la región cayó 0,2 % entre el 2° y el 3° trimestre del año    Info Blanco Sobre Negro",
-   "medio": "Info Blanco Sobre Negro",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.63,
-   "medios": [
-    "Info Blanco Sobre Negro"
-   ]
-  },
-  {
-   "titulo": "El FMI detalló qué necesita la Argentina para terminar de levantar el cepo al dólar",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzduQ0kzempGZUlnbnE4S3gyM25WX0FJOEpfLXhJUXljSTg3UHJyclBxNUZDU3dTVnVMMUVFOGlRZEZQazJOcHVmMHRkVmRBYlVjTEpWUEI2Wlhac1FONTZFUS0wWlpGLTkzUWpuc2tMSWQtNERFZWxXT0k1VlpXMTF5SlNDVk1CM0NOT1RReHREY0l5eXRIXzExZnh3dm9yaFdUZmVyMkkzemllVjhYdVJFNUlGTW1YWXc1LWNJS3NsZmFWeGdDZkhKQVRrREYzRkk0Wg?oc=5",
-   "fecha": "2026-12-19T16:17:52-03:00",
-   "resumen": "El FMI detalló qué necesita la Argentina para terminar de levantar el cepo al dólar    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.62,
-   "medios": [
-    "El Cronista",
-    "MDZ Online",
-    "Mnews diario digital",
-    "TN"
-   ]
-  },
-  {
-   "titulo": "El FMI había advertido sobre la situación del empleo, poco antes de que se conozca la cifra de INDEC",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzM1T0NOT2tPUkpfbnJEdWpoVGRtVV9KQjBqSVlZNTZ1RkRyMlZpdl9pTEo2RU9xd2Z1UDloWDlWeHluSEp3aEFXZ09VSUUyLTBfRHp3NXp2RkVEczhQeS05c3RZYi1neTFHLVJpRGxjOTdVMENvcDEwVGZDRHdCaEU0TnVtSUgzTHM1M1VPZ1BycHJSN2o1UDZ6b2NKYTBhZzFYbTJwOEZndWZlaW9KdWtUby1BY0VKMzd1Ry15ONIBxAFBVV95cUxQMVo5TjczS0trbkcyUWpudnZiYjRUWjBvcUdZM3FTMlIwR29xckZta1FlODYwbzd1N3JaQmxJdHJydmx0eEJNUWMtT3ZfQlRQQ1hzRG5jQVJrODF2UzFvSlRpdTBMTmVQcGdEQzM3UVVmaVF3NzlycWh2MjBlcFVGOUNna1ZGT3M4OVp1cGNSZmdFSXRmQktZZV9Ya1R5UW52RTJxTllJZkpNUVBJQjA1RXpmbGJoQTZSMU5IRFVYdVhGcDNP?oc=5",
-   "fecha": "2026-12-19T18:32:00-03:00",
-   "resumen": "El FMI había advertido sobre la situación del empleo, poco antes de que se conozca la cifra de INDEC    Agencia DIB",
-   "medio": "Agencia DIB",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.44,
-   "medios": [
-    "Agencia DIB"
-   ]
-  },
-  {
-   "titulo": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre",
-   "url": "https://www.ambito.com/economia/19-12-2026-m-plazo-fijo-30-dias-que-bancos-pagan-tasas-encima-la-inflacion-noviembre-n6357173",
-   "fecha": "2026-12-19T20:00:00-03:00",
-   "resumen": "El último dato del INDEC cambió las cuentas para los ahorristas. Cuánto dinero deja cada entidad si invertís un millón en pesos durante un mes.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.15,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Desempleo en Argentina golpea con mayor fuerza a jóvenes y mujeres",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa1YwckF3eF9iWm1IclBwdGRKUEMtSHdVRDJfR2daY3dYQkc3NWxpbG5zbjRxMGtjd0VDT0RuRE1GY0tzNEdvSW5ZRzBUTHY2Q29OQkNVaU9tNGs2TUxIUzh0aE9JcXF4Q21CS3JWUjRvM1JFR3dBQ3JJd1ZhUXdSZ1NRTlk0MGdmNURSSC1TNFJMa2Z3SExYc0JMb29XZk9qUUF0VA?oc=5",
-   "fecha": "2026-12-19T20:00:10-03:00",
-   "resumen": "Desempleo en Argentina golpea con mayor fuerza a jóvenes y mujeres    sipse.com",
-   "medio": "sipse.com",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.15,
-   "medios": [
-    "sipse.com"
-   ]
-  },
-  {
-   "titulo": "El petróleo se desplomó 25% en dos meses: las estrategias de inversión que recomiendan los especialistas",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSU5MTkwxb2N4b3NRYjQ3QVhGaWJqSjRFOW1QSUJLWldQRTJmZm9EVVhudzhzZk1wbDBtMHpaU1lKTVItdWhhUHRiM1ZBS2ljdEpVUGxkamZqdjBJeElfRHNmQWFhc0pkQ0dGVnJrWExZelpsZUlRcnhGdUxQMloyLUdKU1ZBeTBmQ3lSb2RsRm5tTDAtRi05c0l6eS13RDZRNTNfdkJlMnppR1lHNzU2akRPY2oxdEtiYy1FMUhBYk1rem9ZYng5QTlkWWpiSFo3bE1uVG4yVWtWbUdKZHlz0gH6AUFVX3lxTE5ZZEVLX1hqelEwY0xuUkpITUlnc2taamtaY2FmTVVxemdWWkJ6UTRtRkdTbC1lLVRwdFJmRUhtMEl5Mm9Rc2hpUUNLTGw5WDNVT28wWFFnNzlBMzRBczU3RTJVRng5VzhKV2dsdjZfNk44OU5SRFBBRHc5MHRuRVlWYWJEbmVuX1BGemRPWmdaUmdsNWhQZEk5d2MzNW9zYTVrUThJUGIzZjVjaTZRSGxna2U4YmxtTUxMNk1tVGRWUm93Vm1JeWwtYzJUa1hRbDd0eUxhZzBYMlBxZDBaYUowWjhka1hiME50aXdxejRzaWVmN1ppUVhha0E?oc=5",
-   "fecha": "2026-12-20T07:13:00-03:00",
-   "resumen": "El petróleo se desplomó 25% en dos meses: las estrategias de inversión que recomiendan los especialistas    El Cronista",
-   "medio": "El Cronista",
-   "fuente": "El Cronista",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.14,
-   "medios": [
-    "El Cronista"
-   ]
-  },
-  {
-   "titulo": "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de esta semana",
-   "url": "https://www.lanacion.com.ar/economia/riesgo-pais-en-805-puntos-los-cinco-factores-que-explican-la-fuerte-caida-de-esta-semana-nid19122026/",
-   "fecha": "2026-12-19T16:19:53-03:00",
-   "resumen": "La desaceleración de la inflación, el respaldo de Estados Unidos y el FMI y las victorias oficialistas en el Congreso impulsaron los activos locales",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.08,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "Dan el primer paso para la construcción de un nuevo reactor nuclear en la Argentina",
-   "url": "https://www.lanacion.com.ar/economia/dan-el-primer-paso-para-la-construccion-de-un-nuevo-reactor-nuclear-en-la-argentina-nid19122026/",
-   "fecha": "2026-12-19T12:00:04-03:00",
-   "resumen": "El lunes se publicará la licitación en el Boletín Oficial; tiene como antecedente la iniciativa de la empresa norteamericana Meitner Energy; sería en el marco del Súper RIGI o del RIGI; se crearían unos 2000 empleos",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.06,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "El desempleo subió al 8,3 %, el nivel más alto desde 2021",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnJiUDhxQ0pDRnk2bmI5V3hGMnhRTUg0SzlCTTlpamNDUWFiNVc1WGM1SXhwUDV2Ym5QenlrT1lFTWU0VklVVHR1dGhMYll0QnNBem9CRXF0eG9TZEp4dDZiVU11dWx6R0RsWHRxelFPbjZFUGJhdmJCcHJ3ZGk5YTVVYjBNXzc2Ml9vX1c3TU9sTUhtUWVCcjF5bER5dDVmMTBVTQ?oc=5",
-   "fecha": "2026-12-19T11:26:41-03:00",
-   "resumen": "El desempleo subió al 8,3 %, el nivel más alto desde 2021    Diario Democracia",
-   "medio": "Diario Democracia",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 2.94,
-   "medios": [
-    "Diario Democracia"
    ]
   }
  ]
