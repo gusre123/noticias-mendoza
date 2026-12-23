@@ -1,51 +1,6 @@
 {
  "top_mendoza": [
   {
-   "titulo": "La actividad económica cayó 1,8% interanual en octubre y suma cuatro meses seguidos en baja",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZEZQMlFnZ2wyRzRicDA3NC1BT2EzREEtWVJsNmNRd3Brcy1VMEJjNkg3ak1LWDVFMzBQQXRFNF9QNUlIMFhOYWF0UUJtdWJJVFpDQ252V2FEV21fSU9waWJ2Q1VBOUQ5dVVaZy1RNGVOOHN5Y1p6SGxtWnRJa0VCZWliYjBNUF9vTXZZZTZIb3RnVV94am5xNDk5YUozQ2VIRl9HMnB3Y2xSMHpqYm1rbkdRT0pWNG5LTWpUb0pCS3BuQUNUb3JNTzZ2Z0Vwdw?oc=5",
-   "fecha": "2026-12-21T18:38:04-03:00",
-   "resumen": "La actividad económica cayó 1,8% interanual en octubre y suma cuatro meses seguidos en baja    Diario de Cuyo",
-   "medio": "Diario de Cuyo",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 41.95,
-   "medios": [
-    "617 News",
-    "A24.com",
-    "Agencia de noticias",
-    "Cadena 3 Argentina",
-    "Canal26",
-    "Diario de Cuyo",
-    "Economis",
-    "El Aragueño",
-    "El Economista",
-    "El Nuevo Herald",
-    "El País Diario",
-    "Elonce.com",
-    "Forbes Argentina",
-    "Hoy Día Córdoba",
-    "Infobae",
-    "LU22 Radio Tandil",
-    "La Arena",
-    "La Jornada Web",
-    "MDZ Online",
-    "Me Lo Dijo Pérez",
-    "Mendoza Post",
-    "Nexofin",
-    "Patagonia Press",
-    "Plan B Noticias",
-    "Política Argentina",
-    "Radio Sudamericana",
-    "Telefe Rosario",
-    "Tendencia de Noticias",
-    "Urgente24",
-    "mnews.com.ar",
-    "puntal.com.ar"
-   ]
-  },
-  {
    "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este martes 22 de diciembre de 2026",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmZsRjBrazAwd0lHeVZ1dHlDcjRLTm1QLVM4ZFdNZFctRkJRUExzZnM1NnN5OVh0U2c5QjZrY0wwa09QMUZpRmhsbE9laHQ2VDVMczAwSzNXcnNQbV9xZl8tVTVSRmFpZV9iNm9TQl9lTzhDUzF3V2tUYjI4cEhxeTlmV01Hc2FPRFg4OG9odkdSbnI1ck1OeG5McElsd0NzV1dRNWpFMG1JZnhvNmJQS1hPVDNqakUwc2pRQy0wa0rSAcYBQVVfeXFMTnZnaFJ4NWl4TzZPRUFXRVk0elJfd2l3STgtUmw4eVR1bDZmZ0hGbTNkZzdsLTJzeEE0Y2FOc2NHRGhFRmpvZ0FkOWxwNWttYzczczByUFZGOTU4VnJEclJhS2Q2QUJsWGRxQ2RUUl9ZcmthWEJtaXc1MlZKYkFHN19ha3NQTmdiMDlqd1hOMUZ2Q2d2Z01mX3hDemVwblZsZm9RZzBTU1hsdGo5Z0U4eENXUmhDc0lWTnJvRk4xRmZZYm1xY1FB?oc=5",
    "fecha": "2026-12-22T06:56:00-03:00",
@@ -55,15 +10,30 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 17.18,
+   "score": 11.8,
    "medios": [
     "Cadena 3 Argentina",
     "Clarin.com",
     "El Cronista",
-    "El Zonda",
     "La Nación",
     "MinutoYA",
     "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "El Gobierno prorrogó la gestión estatal de cuatro represas mendocinas mientras prepara una nueva privatización",
+   "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-prorrogo-la-gestion-estatal-de-cuatro-represas-mendocinas-mientras-prepara-una-nueva-privatizacion/",
+   "fecha": "2026-12-22T14:03:36-03:00",
+   "resumen": "El Sistema Hidroeléctrico Los Nihuiles seguirá en manos de la empresa provincial hasta septiembre de 2027. Nación y Mendoza preparan una licitación que prevé entregar una concesión de 30 años y vender el 100% de la firma al sector privado",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 10.01,
+   "medios": [
+    "Infobae",
+    "Rosario Finanzas"
    ]
   },
   {
@@ -76,44 +46,99 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 12.49,
+   "score": 9.65,
    "medios": [
     "Los Andes"
    ]
   },
   {
-   "titulo": "El Banco Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk5wRjUwRGRqaXBWdkhrZzdCSEVSQnRySGNGNEgyLUhwR1pLNzBxUzEyVjBhcHJybkdfWG9rRGJtMzFYYS1JRmR0dkFaLTd6N0JpcVRIcjJsLWlwdVRRQnE0Nlk4aEVrbklrd0FnMXRBblA5ZEZqeW5sS0tGVV9mVDhWWFF0WFBhTnhpVU81WDkyMHpFS0NfU1E4a2MwZUhXajhaQkJ2U1NvSjNSUG9YaHpSYUw2aDJUTHE2WGlhdklmS2dmS2NOM0g5aTlDV0hibEt0R0R1UVdIRUV1ZE9SbVBzR0lwd0RraFhmNDRkUV8?oc=5",
-   "fecha": "2026-12-22T10:51:34-03:00",
-   "resumen": "El Banco Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
+   "titulo": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGhHS0hzREJxSlVELWxTd2FlWU1iZE4yR0E1aERCYU1wUmxwN01CSjlSRUJraGc5QUNJTTFiTHI1MVBISTFJSWl1YW9Hd3pLRTlBUXdCVzZhT3MzVnNkWnBCZTR0WHo2U19XbHBfVmZqVUFFUGhUXzdoeW85TVZtT2gyM2c2aWc4RTJEbnYxWUs3OVNUUDh3V2hYbnAtcHNQWWNYZjdvWTVhSlhsMHdr?oc=5",
+   "fecha": "2026-12-22T02:33:04-03:00",
+   "resumen": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)    Mendoza 24",
+   "medio": "Mendoza 24",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 7.22,
+   "score": 9.52,
    "medios": [
-    "Infobae",
-    "MDZ Online"
+    "Mendoza 24",
+    "San Nicolás"
    ]
   },
   {
-   "titulo": "La industria metalúrgica mendocina tuvo un leve repunte, pero alertan falta de ritmo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYU42bm5hLS1kS3BCYzNIeU8xOFFTVlhRdXdpYXJuSHFjbVN3ZTVqdUI0c3NsVmw1SnEyS255aU51MGdpcTYtYXFqeHBXQU9ZQy1qak1GSThkOG1YRzQzZHI5UU4wb1N1eDVwaUVfSDBWZVp1aUZWUXozclJnNWtzMVI1N2xnTVZRaV9IV3VkTVRwRXlYU01zRzVJLXAxRUY2U3Y1RjlGeFVxdUZJNnBIWFFxQXNJdk1W?oc=5",
-   "fecha": "2026-12-21T15:54:46-03:00",
-   "resumen": "La industria metalúrgica mendocina tuvo un leve repunte, pero alertan falta de ritmo    Diario El Sol Mendoza",
+   "titulo": "La Corte dejó firmes cinco fallos de Mendoza que bajan las cuotas de los UVA",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDhQWW92akpUaXZaS3hqazdyX2hyQVk3a0FmTjNwNXh4RGx6a0UtTmcwYkh2dVc2eldONHlkWEZDUTU3cFdYNzF3Q3FSaXgta01FeUo1R05WSDVGYUdDalBzRENaTGgwWFdiZWNFLXMzWThJU1YzMVo2UWhkTExzZUM0dkF2UEI3MHhZQ1VNRlVqV3hOTFVQRnYteVdJLThiWUw2Y2JYZWJMMGJMZTV3?oc=5",
+   "fecha": "2026-12-22T19:18:33-03:00",
+   "resumen": "La Corte dejó firmes cinco fallos de Mendoza que bajan las cuotas de los UVA    Diario El Sol Mendoza",
    "medio": "Diario El Sol Mendoza",
    "fuente": "El Sol",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.67,
+   "score": 9.37,
    "medios": [
-    "Diario El Sol Mendoza"
+    "Diario El Sol Mendoza",
+    "Página|12"
    ]
   }
  ],
  "top_argentina": [
+  {
+   "titulo": "La actividad económica cayó 1,8% interanual en octubre, aunque se mantuvo estable respecto de septiembre",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGZySGdPZTJ4eG9GNlhZcXlKV1I4NHBvdWlDaWpBZnlORTFaVDQ4cTM5R1h4MHlvZXloWDRnTWhxT1JobmFFdkxkUGVDZVRoODZuREF3WE5TWDJ0dnlXN2trV1lkRWZ0d29xbUtuYTJsNU83S0lLWjQyUmtWc1JkZm9nX21sd2ZIbXBWZlRjdEZqX1VQTGZXazlpM0hkY2tZVl9kd29Wa3VJLS0xV2s2Y2QwbGp3blFPSmI0?oc=5",
+   "fecha": "2026-12-21T16:43:36-03:00",
+   "resumen": "La actividad económica cayó 1,8% interanual en octubre, aunque se mantuvo estable respecto de septiembre    617 News",
+   "medio": "617 News",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 14.08,
+   "medios": [
+    "617 News",
+    "Agencia de noticias",
+    "Cadena 3 Argentina",
+    "Canal26",
+    "Diario Neuquino",
+    "Diario de Cuyo",
+    "El Economista",
+    "El Nuevo Herald",
+    "El País Diario",
+    "Forbes Argentina",
+    "Hoy Día Córdoba",
+    "Infobae",
+    "LU22 Radio Tandil",
+    "MDZ Online",
+    "Me Lo Dijo Pérez",
+    "Mendoza Post",
+    "Mnews diario digital",
+    "Nexofin",
+    "Patagonia Press",
+    "Política Argentina",
+    "Tendencia de Noticias",
+    "Urgente24",
+    "puntal.com.ar",
+    "Ámbito"
+   ]
+  },
+  {
+   "titulo": "Dólar, inflación y actividad económica: las seis claves del Presupuesto 2027 que aprobó Diputados",
+   "url": "https://www.infobae.com/economia/2026/12/22/dolar-inflacion-y-actividad-economica-las-seis-claves-del-presupuesto-2027-que-aprobo-diputados/",
+   "fecha": "2026-12-22T15:52:31-03:00",
+   "resumen": "La ley sancionada incorpora un acuerdo por los recursos para las universidades nacionales y establece las metas fiscales y las previsiones macroeconómicas con las que el Gobierno planea atravesar el año electoral",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 12.98,
+   "medios": [
+    "Diario Neuquino",
+    "Infobae"
+   ]
+  },
   {
    "titulo": "Tras entrar en recesión, la economía en octubre se mantuvo estancada, según el INDEC – Ricardo Raul Benedetti",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92S0FVRG1OZFlBZ3NrRTRuV3laOG1ieFVTNWtfN2tUYkZ4eFB6TVZKZEtRdHdYV1VrVUd3?oc=5",
@@ -124,84 +149,48 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 12.05,
+   "score": 10.64,
    "medios": [
-    "América Económica",
     "Clarin.com",
     "Diario 13 San Juan",
     "Howl.link",
     "Impacto Castex",
-    "TeleSol Diario"
+    "Nexofin",
+    "TeleSol Diario",
+    "qpasó"
    ]
   },
   {
-   "titulo": "La economía argentina se estancó en octubre, según datos del Indec",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWwzOEFBVmVGV2xsVENZMGRINV9YbUVIa3FMY011VHcwS3B0M0RQMzV2STFwVTF0NXpiN3p5cUUwdGZUNjFTU1BjTnp3TUN1YXdQcDd2bGZWdUZRaU44Qk5Yb3c0VkplYzZJSExvNVZTTXR1T0ZKTVlRemkxRjRoT3FncEVfVGRWSm1ZY3I3OXFTRDlnS1lQdEFxcE5lS3QzdzN1R1g2akRIMG1x0gGmAUFVX3lxTE1STHJEYWlETzczWVVHWHRzU194Y2F5Y0N1VUw3cExNS0RyZm43NG9vMVJaaWNuSXkydHNndUk2bFRhYl9NSDFlaElBMTNGNlU1ck4yaURwaE0tQTZ3TDBwbWFBbkhFd3hkVkFpR2JXSy04SzhaelJad21DNldpOXFTSUh5cGZlYVNMbGpvdkIzZUI4Mkxic212b0dWVElOS3RoTHlJWXc?oc=5",
-   "fecha": "2026-12-21T17:49:57-03:00",
-   "resumen": "La economía argentina se estancó en octubre, según datos del Indec    Crónica, Comodoro Rivadavia",
-   "medio": "Crónica, Comodoro Rivadavia",
+   "titulo": "La balanza de pagos registró un superávit de US$790 millones en el tercer trimestre y creció la deuda externa",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVVET0V6WEtDRHJFVTR2YWFGSmpRaW13dTRDM2c0cmdNWkkxU1h2bkZvdy1ORmFXcm85VEYtVnMyNDFGZVVQWC1UOUNVMUlndVlkd2w4TlI1UnRDM3JZcTQ0cGlYLTNDbEhTcGNZVzJpMGFxc0EyWDZtdEJLME16NW1HSmlfcXA5M2ZJbmI5NlJlcGJwal9sdFZOblRhV0pyU3l5X0xyWmhsUEduNWRKUmltWXdRSk9OcHVIWmowekZZUTh5cnFpOTNmOTRycFNNVDVV?oc=5",
+   "fecha": "2026-12-22T17:13:19-03:00",
+   "resumen": "La balanza de pagos registró un superávit de US$790 millones en el tercer trimestre y creció la deuda externa    RoadShow",
+   "medio": "RoadShow",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 10.97,
+   "score": 9.44,
    "medios": [
-    "Crónica, Comodoro Rivadavia",
-    "Diario El Sol Mendoza",
-    "El Tribuno",
-    "InfoBaires24",
-    "Los Andes",
-    "NoticiasNQN",
-    "Revista Más Industrias",
-    "Sitio Andino",
-    "revistaenterate.com.ar",
-    "www.libertaddigital.com.ar"
+    "Página|12",
+    "RoadShow",
+    "Ámbito"
    ]
   },
   {
-   "titulo": "Por qué nunca antes entraron tantos dólares por el comercio exterior como en 2026",
-   "url": "https://www.lanacion.com.ar/economia/record-de-us30000-millones-nunca-antes-entraron-tantos-dolares-por-el-comercio-exterior-como-en-2026-nid22122026/",
-   "fecha": "2026-12-22T13:44:36-03:00",
-   "resumen": "El saldo a favor entre exportaciones e importaciones de bienes será casi 60% mayor que el máximo de 2024; la suba de los precios internacionales y el salto de la energía explican buena parte de la mejora",
-   "medio": "La Nación",
-   "fuente": "La Nación",
+   "titulo": "Vaca Muerta: YPF y Shell presentaron un RIGI por USD 23.000 millones para explotar petróleo no convencional",
+   "url": "https://www.infobae.com/economia/2026/12/22/vaca-muerta-ypf-y-shell-presentaron-un-rigi-por-usd-23000-millones-para-explotar-petroleo-no-convencional/",
+   "fecha": "2026-12-22T19:27:39-03:00",
+   "resumen": "Del proyecto también participan Pluspetrol (20%) y Gas y Petróleo del Neuquén (10%). Prevé una inversión estimada de USD 23.068 millones entre 2026 y 2051",
+   "medio": "Infobae",
+   "fuente": "Infobae",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 9.91,
+   "score": 9.07,
    "medios": [
+    "Infobae",
     "La Nación"
-   ]
-  },
-  {
-   "titulo": "El desempleo castiga la economía argentina: 8,3% de paro antes de la reelección de Milei",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODdOV3luU3JlX0E1bkJIc3dJd085MUZVQnVhdmRFUU0xdDR0MlBvTFE0U05OMW5zV3pHcUJRRFFFWEVuVkRiaXNyOWJaNVBsX21OdnlwdHFjNmlzRTliVmZDTE1DNmJoLTBVSXl1UGZIQmpCNmllLTlWWDROdFNZV3lxVnE?oc=5",
-   "fecha": "2026-12-22T13:07:48-03:00",
-   "resumen": "El desempleo castiga la economía argentina: 8,3% de paro antes de la reelección de Milei    MONCLOA.COM",
-   "medio": "MONCLOA.COM",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 9.57,
-   "medios": [
-    "LaRepublica.co",
-    "MONCLOA.COM"
-   ]
-  },
-  {
-   "titulo": "BBC News Mundo. . 🇦🇷 🇦🇷 🇦🇷 Argentina en recesión\n\nLa economía argentina atraviesa una nueva contracción. \n\nEn este video @agustinalatourrette te explica las causas de la recesión técnica, los efectos del ajuste económico de Milei y por qué algunos economistas hablan de una Argentina con dos economías que avanzan en direcciones opuestas.\n\n📍 Haz clic en nuestra bio para leer la nota completa. \n\n📸 Getty\n\n#Argentina #JavierMilei #Recesión #EconomíaArgentina #Inflación #Desempleo #BBCMundo",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUtYS0JGM1FHTjFMeUtWRmd6ZkRILWY1alJUbzRFZllJODhmMmxBWHowdTRicmFDaGxKVUhHU29MVy1ZdUpiM3VVdWUwTDdaanBROUV3NFNIb1FfSlhHT0Q1MWt1d0JydnJGOFZTVFNUTnY1enVxU2E5WGFDdHBHdDVtR1doNWtqeTkwUzFtZVRiSjRNck5QeHU1YUEyZEpwQ3J4VkpZSzd1R3hlT0VkeDNJaGVjSUd5aTI3U01UV3JjSFVMWnpJaXJHYTRrdWdndFpUSERzbDFiSy1tdms4NGROeGNhckYxQXcyTzZmUQ?oc=5",
-   "fecha": "2026-12-22T11:27:55-03:00",
-   "resumen": "BBC News Mundo. . 🇦🇷 🇦🇷 🇦🇷 Argentina en recesión\n\nLa economía argentina atraviesa una nueva contracción. \n\nEn este video @agustinalatourrette te explica las causas de la recesión técnica, los efectos del ajuste económico de Milei y por qué algunos economistas hablan de una Argentina con dos economías que avanzan en direcciones opuestas.\n\n📍 Haz clic en nuestra bio para leer la nota completa. \n\n📸 Ge",
-   "medio": "Facebook",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 9.38,
-   "medios": [
-    "Facebook"
    ]
   }
  ],
@@ -214,17 +203,17 @@
   {
    "fuente": "Los Andes (GN)",
    "ok": true,
-   "notas": 73
+   "notas": 71
   },
   {
    "fuente": "MDZ",
    "ok": true,
-   "notas": 84
+   "notas": 65
   },
   {
    "fuente": "Diario Uno",
    "ok": true,
-   "notas": 40
+   "notas": 55
   },
   {
    "fuente": "El Sol",
@@ -249,37 +238,37 @@
   {
    "fuente": "Infobae",
    "ok": true,
-   "notas": 60
+   "notas": 63
   },
   {
    "fuente": "La Nación",
    "ok": true,
-   "notas": 55
+   "notas": 72
   },
   {
    "fuente": "Clarín",
    "ok": true,
-   "notas": 90
+   "notas": 55
   },
   {
    "fuente": "El Cronista",
    "ok": true,
-   "notas": 93
+   "notas": 88
   },
   {
    "fuente": "Página/12",
    "ok": true,
-   "notas": 74
+   "notas": 91
   },
   {
    "fuente": "Google News economía argentina",
    "ok": true,
-   "notas": 97
+   "notas": 94
   },
   {
    "fuente": "Google News Mendoza economía",
    "ok": true,
-   "notas": 70
+   "notas": 61
   },
   {
    "fuente": "DEIE Mendoza",
@@ -299,7 +288,7 @@
   {
    "fuente": "INDEC Cuyo (GN)",
    "ok": true,
-   "notas": 35
+   "notas": 25
   },
   {
    "fuente": "BCRA",
@@ -309,65 +298,20 @@
   {
    "fuente": "Capital Humano (empleo)",
    "ok": true,
-   "notas": 1
+   "notas": 0
   },
   {
    "fuente": "Empleo/SIPA Mendoza (GN)",
    "ok": true,
-   "notas": 12
+   "notas": 10
   },
   {
    "fuente": "INDEC/BCRA (GN)",
    "ok": true,
-   "notas": 47
+   "notas": 46
   }
  ],
  "candidatas_mendoza": [
-  {
-   "titulo": "La actividad económica cayó 1,8% interanual en octubre y suma cuatro meses seguidos en baja",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZEZQMlFnZ2wyRzRicDA3NC1BT2EzREEtWVJsNmNRd3Brcy1VMEJjNkg3ak1LWDVFMzBQQXRFNF9QNUlIMFhOYWF0UUJtdWJJVFpDQ252V2FEV21fSU9waWJ2Q1VBOUQ5dVVaZy1RNGVOOHN5Y1p6SGxtWnRJa0VCZWliYjBNUF9vTXZZZTZIb3RnVV94am5xNDk5YUozQ2VIRl9HMnB3Y2xSMHpqYm1rbkdRT0pWNG5LTWpUb0pCS3BuQUNUb3JNTzZ2Z0Vwdw?oc=5",
-   "fecha": "2026-12-21T18:38:04-03:00",
-   "resumen": "La actividad económica cayó 1,8% interanual en octubre y suma cuatro meses seguidos en baja    Diario de Cuyo",
-   "medio": "Diario de Cuyo",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 41.95,
-   "medios": [
-    "617 News",
-    "A24.com",
-    "Agencia de noticias",
-    "Cadena 3 Argentina",
-    "Canal26",
-    "Diario de Cuyo",
-    "Economis",
-    "El Aragueño",
-    "El Economista",
-    "El Nuevo Herald",
-    "El País Diario",
-    "Elonce.com",
-    "Forbes Argentina",
-    "Hoy Día Córdoba",
-    "Infobae",
-    "LU22 Radio Tandil",
-    "La Arena",
-    "La Jornada Web",
-    "MDZ Online",
-    "Me Lo Dijo Pérez",
-    "Mendoza Post",
-    "Nexofin",
-    "Patagonia Press",
-    "Plan B Noticias",
-    "Política Argentina",
-    "Radio Sudamericana",
-    "Telefe Rosario",
-    "Tendencia de Noticias",
-    "Urgente24",
-    "mnews.com.ar",
-    "puntal.com.ar"
-   ]
-  },
   {
    "titulo": "Dólar hoy y dólar blue en Mendoza: a cuánto cotiza este martes 22 de diciembre de 2026",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmZsRjBrazAwd0lHeVZ1dHlDcjRLTm1QLVM4ZFdNZFctRkJRUExzZnM1NnN5OVh0U2c5QjZrY0wwa09QMUZpRmhsbE9laHQ2VDVMczAwSzNXcnNQbV9xZl8tVTVSRmFpZV9iNm9TQl9lTzhDUzF3V2tUYjI4cEhxeTlmV01Hc2FPRFg4OG9odkdSbnI1ck1OeG5McElsd0NzV1dRNWpFMG1JZnhvNmJQS1hPVDNqakUwc2pRQy0wa0rSAcYBQVVfeXFMTnZnaFJ4NWl4TzZPRUFXRVk0elJfd2l3STgtUmw4eVR1bDZmZ0hGbTNkZzdsLTJzeEE0Y2FOc2NHRGhFRmpvZ0FkOWxwNWttYzczczByUFZGOTU4VnJEclJhS2Q2QUJsWGRxQ2RUUl9ZcmthWEJtaXc1MlZKYkFHN19ha3NQTmdiMDlqd1hOMUZ2Q2d2Z01mX3hDemVwblZsZm9RZzBTU1hsdGo5Z0U4eENXUmhDc0lWTnJvRk4xRmZZYm1xY1FB?oc=5",
@@ -378,31 +322,30 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 17.18,
+   "score": 11.8,
    "medios": [
     "Cadena 3 Argentina",
     "Clarin.com",
     "El Cronista",
-    "El Zonda",
     "La Nación",
     "MinutoYA",
     "Sitio Andino"
    ]
   },
   {
-   "titulo": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGhHS0hzREJxSlVELWxTd2FlWU1iZE4yR0E1aERCYU1wUmxwN01CSjlSRUJraGc5QUNJTTFiTHI1MVBISTFJSWl1YW9Hd3pLRTlBUXdCVzZhT3MzVnNkWnBCZTR0WHo2U19XbHBfVmZqVUFFUGhUXzdoeW85TVZtT2gyM2c2aWc4RTJEbnYxWUs3OVNUUDh3V2hYbnAtcHNQWWNYZjdvWTVhSlhsMHdr?oc=5",
-   "fecha": "2026-12-22T02:33:04-03:00",
-   "resumen": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)    Mendoza 24",
-   "medio": "Mendoza 24",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 13.03,
+   "titulo": "El Gobierno prorrogó la gestión estatal de cuatro represas mendocinas mientras prepara una nueva privatización",
+   "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-prorrogo-la-gestion-estatal-de-cuatro-represas-mendocinas-mientras-prepara-una-nueva-privatizacion/",
+   "fecha": "2026-12-22T14:03:36-03:00",
+   "resumen": "El Sistema Hidroeléctrico Los Nihuiles seguirá en manos de la empresa provincial hasta septiembre de 2027. Nación y Mendoza preparan una licitación que prevé entregar una concesión de 30 años y vender el 100% de la firma al sector privado",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 10.01,
    "medios": [
-    "Mendoza 24",
-    "San Nicolás"
+    "Infobae",
+    "Rosario Finanzas"
    ]
   },
   {
@@ -415,9 +358,79 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 12.49,
+   "score": 9.65,
    "medios": [
     "Los Andes"
+   ]
+  },
+  {
+   "titulo": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGhHS0hzREJxSlVELWxTd2FlWU1iZE4yR0E1aERCYU1wUmxwN01CSjlSRUJraGc5QUNJTTFiTHI1MVBISTFJSWl1YW9Hd3pLRTlBUXdCVzZhT3MzVnNkWnBCZTR0WHo2U19XbHBfVmZqVUFFUGhUXzdoeW85TVZtT2gyM2c2aWc4RTJEbnYxWUs3OVNUUDh3V2hYbnAtcHNQWWNYZjdvWTVhSlhsMHdr?oc=5",
+   "fecha": "2026-12-22T02:33:04-03:00",
+   "resumen": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)    Mendoza 24",
+   "medio": "Mendoza 24",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 9.52,
+   "medios": [
+    "Mendoza 24",
+    "San Nicolás"
+   ]
+  },
+  {
+   "titulo": "La Corte dejó firmes cinco fallos de Mendoza que bajan las cuotas de los UVA",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDhQWW92akpUaXZaS3hqazdyX2hyQVk3a0FmTjNwNXh4RGx6a0UtTmcwYkh2dVc2eldONHlkWEZDUTU3cFdYNzF3Q3FSaXgta01FeUo1R05WSDVGYUdDalBzRENaTGgwWFdiZWNFLXMzWThJU1YzMVo2UWhkTExzZUM0dkF2UEI3MHhZQ1VNRlVqV3hOTFVQRnYteVdJLThiWUw2Y2JYZWJMMGJMZTV3?oc=5",
+   "fecha": "2026-12-22T19:18:33-03:00",
+   "resumen": "La Corte dejó firmes cinco fallos de Mendoza que bajan las cuotas de los UVA    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 9.37,
+   "medios": [
+    "Diario El Sol Mendoza",
+    "Página|12"
+   ]
+  },
+  {
+   "titulo": "La actividad económica cayó 1,8% interanual en octubre, aunque se mantuvo estable respecto de septiembre",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGZySGdPZTJ4eG9GNlhZcXlKV1I4NHBvdWlDaWpBZnlORTFaVDQ4cTM5R1h4MHlvZXloWDRnTWhxT1JobmFFdkxkUGVDZVRoODZuREF3WE5TWDJ0dnlXN2trV1lkRWZ0d29xbUtuYTJsNU83S0lLWjQyUmtWc1JkZm9nX21sd2ZIbXBWZlRjdEZqX1VQTGZXazlpM0hkY2tZVl9kd29Wa3VJLS0xV2s2Y2QwbGp3blFPSmI0?oc=5",
+   "fecha": "2026-12-21T16:43:36-03:00",
+   "resumen": "La actividad económica cayó 1,8% interanual en octubre, aunque se mantuvo estable respecto de septiembre    617 News",
+   "medio": "617 News",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 9.32,
+   "medios": [
+    "617 News",
+    "Agencia de noticias",
+    "Cadena 3 Argentina",
+    "Canal26",
+    "Diario Neuquino",
+    "Diario de Cuyo",
+    "El Economista",
+    "El Nuevo Herald",
+    "El País Diario",
+    "Forbes Argentina",
+    "Hoy Día Córdoba",
+    "Infobae",
+    "LU22 Radio Tandil",
+    "MDZ Online",
+    "Me Lo Dijo Pérez",
+    "Mendoza Post",
+    "Mnews diario digital",
+    "Nexofin",
+    "Patagonia Press",
+    "Política Argentina",
+    "Tendencia de Noticias",
+    "Urgente24",
+    "puntal.com.ar",
+    "Ámbito"
    ]
   },
   {
@@ -430,86 +443,195 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 12.24,
+   "score": 8.05,
    "medios": [
-    "BAE Negocios",
     "El Litoral",
-    "Mendoza Today",
-    "Radio Rafaela"
+    "La Nueva Mañana",
+    "Mendoza Today"
    ]
   },
   {
-   "titulo": "La economía argentina se estancó en octubre, según datos del Indec",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWwzOEFBVmVGV2xsVENZMGRINV9YbUVIa3FMY011VHcwS3B0M0RQMzV2STFwVTF0NXpiN3p5cUUwdGZUNjFTU1BjTnp3TUN1YXdQcDd2bGZWdUZRaU44Qk5Yb3c0VkplYzZJSExvNVZTTXR1T0ZKTVlRemkxRjRoT3FncEVfVGRWSm1ZY3I3OXFTRDlnS1lQdEFxcE5lS3QzdzN1R1g2akRIMG1x0gGmAUFVX3lxTE1STHJEYWlETzczWVVHWHRzU194Y2F5Y0N1VUw3cExNS0RyZm43NG9vMVJaaWNuSXkydHNndUk2bFRhYl9NSDFlaElBMTNGNlU1ck4yaURwaE0tQTZ3TDBwbWFBbkhFd3hkVkFpR2JXSy04SzhaelJad21DNldpOXFTSUh5cGZlYVNMbGpvdkIzZUI4Mkxic212b0dWVElOS3RoTHlJWXc?oc=5",
-   "fecha": "2026-12-21T17:49:57-03:00",
-   "resumen": "La economía argentina se estancó en octubre, según datos del Indec    Crónica, Comodoro Rivadavia",
-   "medio": "Crónica, Comodoro Rivadavia",
+   "titulo": "RIGI industrial: qué le propuso la UIA a Caputo y cómo podría impactar en Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnVlS2pGc2Q0QWpVX3haaHFKeUZfWlZVVTF6cldORDYyNVdyU3Rka0Y4VzYxVjdFNGhLS3pBeF9IM0o4VG5LcTgwM0lBLW92ak5KRnB1dUhHZTJoUkdhRWQ2bnpBa1RpSnVDeUU2bzB6aTFmX3RhUU5oeTR3VnhHUmJEQ01VaHFOdTBpbXRZaEhHMDhwLTdHenZFWnl5dFpqSUp5NzV6Yzhkbzh1Q09zeDNSNjEwa1XSAbwBQVVfeXFMTk9LVEI3cjBPWjBQRk04eUdHUm5yb0hwcDEwdl9Eeks5d3RUUUxkVGVHV3ZQMnQzMGdFSUppMzJjb2pFcm5mTlFIRmpkWlRzbHN3RElua1RyMHpMeW9iRndOT0xmaGVOaGtxeUlOMEhQbWUyUENaYmUtZG9KUzBNM2RYRWlBck5nbHRfaXM0U2Q2QTJKM2t2anlINGNIS25qVWUyWEhkZjBON2hoaVBWT1E1RDBUYzVTZjhVRWg?oc=5",
+   "fecha": "2026-12-22T15:55:00-03:00",
+   "resumen": "RIGI industrial: qué le propuso la UIA a Caputo y cómo podría impactar en Mendoza    Diario Mendoza",
+   "medio": "Diario Mendoza",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 8.01,
+   "medios": [
+    "Diario Mendoza"
+   ]
+  },
+  {
+   "titulo": "La balanza de pagos registró un superávit de US$790 millones en el tercer trimestre y creció la deuda externa",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVVET0V6WEtDRHJFVTR2YWFGSmpRaW13dTRDM2c0cmdNWkkxU1h2bkZvdy1ORmFXcm85VEYtVnMyNDFGZVVQWC1UOUNVMUlndVlkd2w4TlI1UnRDM3JZcTQ0cGlYLTNDbEhTcGNZVzJpMGFxc0EyWDZtdEJLME16NW1HSmlfcXA5M2ZJbmI5NlJlcGJwal9sdFZOblRhV0pyU3l5X0xyWmhsUEduNWRKUmltWXdRSk9OcHVIWmowekZZUTh5cnFpOTNmOTRycFNNVDVV?oc=5",
+   "fecha": "2026-12-22T17:13:19-03:00",
+   "resumen": "La balanza de pagos registró un superávit de US$790 millones en el tercer trimestre y creció la deuda externa    RoadShow",
+   "medio": "RoadShow",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 7.75,
+   "score": 7.86,
    "medios": [
-    "Crónica, Comodoro Rivadavia",
-    "Diario El Sol Mendoza",
-    "El Tribuno",
-    "InfoBaires24",
-    "Los Andes",
-    "NoticiasNQN",
-    "Revista Más Industrias",
-    "Sitio Andino",
-    "revistaenterate.com.ar",
-    "www.libertaddigital.com.ar"
+    "Página|12",
+    "RoadShow",
+    "Ámbito"
    ]
   },
   {
-   "titulo": "El Banco Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk5wRjUwRGRqaXBWdkhrZzdCSEVSQnRySGNGNEgyLUhwR1pLNzBxUzEyVjBhcHJybkdfWG9rRGJtMzFYYS1JRmR0dkFaLTd6N0JpcVRIcjJsLWlwdVRRQnE0Nlk4aEVrbklrd0FnMXRBblA5ZEZqeW5sS0tGVV9mVDhWWFF0WFBhTnhpVU81WDkyMHpFS0NfU1E4a2MwZUhXajhaQkJ2U1NvSjNSUG9YaHpSYUw2aDJUTHE2WGlhdklmS2dmS2NOM0g5aTlDV0hibEt0R0R1UVdIRUV1ZE9SbVBzR0lwd0RraFhmNDRkUV8?oc=5",
-   "fecha": "2026-12-22T10:51:34-03:00",
-   "resumen": "El Banco Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019    MDZ Online",
-   "medio": "MDZ Online",
-   "fuente": "MDZ",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 7.22,
-   "medios": [
-    "Infobae",
-    "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "Dato del Indec: la economía no mejoró en octubre y acumula cuatro meses consecutivos de caída interanual",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWk9vUU9STjNlcnVMMGYtLTJyMXZnTTZyMUs3bVVrcnNuR3BNcWVRcUxSSXh4V3c3UWp3UVB3WEdyUTI4d19zXy02aWNySW1Eei1IaThPeldna2F1RS1zMW5kaFR2R0lzWjNPb0R2Nl9sM2NCemoyaFV3MVZqcU1fRjZnOGEybTZlLUxzb2hjbV9wVS1jRlQzWFJfemNSNlpmSXpIQmRkUW5wTXdJWVFNTXlReFhReEZXbUpGR2J2bm9nVGl3TUJ0TmZxMzQ1ZWVvYXlVUA?oc=5",
-   "fecha": "2026-12-22T04:01:32-03:00",
-   "resumen": "Dato del Indec: la economía no mejoró en octubre y acumula cuatro meses consecutivos de caída interanual    Diario del Oeste",
-   "medio": "Diario del Oeste",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 6.89,
-   "medios": [
-    "Border Periodismo",
-    "Diario Huarpe",
-    "Diario del Oeste",
-    "La Nación",
-    "Nuevo Diario de Salta"
-   ]
-  },
-  {
-   "titulo": "La industria metalúrgica mendocina tuvo un leve repunte, pero alertan falta de ritmo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYU42bm5hLS1kS3BCYzNIeU8xOFFTVlhRdXdpYXJuSHFjbVN3ZTVqdUI0c3NsVmw1SnEyS255aU51MGdpcTYtYXFqeHBXQU9ZQy1qak1GSThkOG1YRzQzZHI5UU4wb1N1eDVwaUVfSDBWZVp1aUZWUXozclJnNWtzMVI1N2xnTVZRaV9IV3VkTVRwRXlYU01zRzVJLXAxRUY2U3Y1RjlGeFVxdUZJNnBIWFFxQXNJdk1W?oc=5",
-   "fecha": "2026-12-21T15:54:46-03:00",
-   "resumen": "La industria metalúrgica mendocina tuvo un leve repunte, pero alertan falta de ritmo    Diario El Sol Mendoza",
+   "titulo": "Mendoza, entre las provincias con los salarios privados más bajos del país",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGZERVFySFNHZW9mU3JIakNqTjhYbkkyY2R5VFFIakw2RmFaRUpITFM4REdQbWpmeFFCLU04X0ppLTg1OE9zUjhZbUx2dDgwX2YxRUlfNHpQT05aeUg5ZXUzS2FSbjRKSVdRbVFGZ3htZm9GUF83UjdsTWRZRjRETGdkRm5tZG1wRFpkUlpnNFpEMEFJTGloSGYxRE81WkJOZHF6RmZqSHphY0U?oc=5",
+   "fecha": "2026-12-22T20:17:21-03:00",
+   "resumen": "Mendoza, entre las provincias con los salarios privados más bajos del país    Diario El Sol Mendoza",
    "medio": "Diario El Sol Mendoza",
    "fuente": "El Sol",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.67,
+   "score": 7.68,
    "medios": [
     "Diario El Sol Mendoza"
+   ]
+  },
+  {
+   "titulo": "Historias que nos marcaron: ¿te acordás de los Petrom? cuando los mendocinos cobraban y hacían las compras con bonos",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVhsc3JNTlljVXU5OFNTTDZzVm5UT2lMRTNwZWJXZzhKQkV4R29OeThOSUc3YW05OTF3cE5sQ2hMRVA0VGt2TklBcENKd2ZQbEY5dE4tRktLVFUxaEZtNTQ4RVpHSjZ3Z0xycEE2STVhQlpUbUdlWFFieWFuNlIzcUs3N2JwbXRSSno4eTY1ZDloQ1prMGw0NTk2bW90Um1PU1pVMEJ0N1c1RmMtWnFrQmZOTE1IM3lKc2xQY19uV0tUTHlTWTQxalZTcUxCUFQwRi1qRUYxcFNmOWJaSnc?oc=5",
+   "fecha": "2026-12-22T16:15:00-03:00",
+   "resumen": "Historias que nos marcaron: ¿te acordás de los Petrom? cuando los mendocinos cobraban y hacían las compras con bonos    Diario San Rafael",
+   "medio": "Diario San Rafael",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 7.24,
+   "medios": [
+    "Diario San Rafael"
+   ]
+  },
+  {
+   "titulo": "Diputados convirtió en ley el Presupuesto 2027 tras los cambios en el Senado",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUtnTWh4aWNEbjJXMnFsbWktOUc1dXlJV2ZBcGFVQTZlX2g4N1lIdTVkNmxKcmxRMG5HSW9KemQ4Z2d6aDBxaWc0X2ZkSnhEcW9iVkdSd1Z3WjVzZldQTHBNVDduQmZpb1ktZnpHd0FLUkJ5cVIzN2liOEpETWdxR3RFTzRFekxRTnlreXlaNHVRMmRaVlNwTE02RlIzM08wZnEtM3dVUVZLUGdPNGc?oc=5",
+   "fecha": "2026-12-22T15:35:31-03:00",
+   "resumen": "Diputados convirtió en ley el Presupuesto 2027 tras los cambios en el Senado    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.79,
+   "medios": [
+    "Diario El Sol Mendoza"
+   ]
+  },
+  {
+   "titulo": "El Súper RIGI es ley: qué cambiará para los megaproyectos de IA y qué implica para Mendoza",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5XcGdualhJYkx2X182VTNPYUZnYVVmRmEwRHlScURpNTQza1FvTGNWTmhuZGxkaW9WaFFDQXJNRloyR0VKcjgwa0pwZGhPcGUxVEo2THRYZjY4NGlhZ1hLMVNuY2JGZ0MzOWdrd3J0VTVURE5aai1tb19obUJUajU4MEhNYXVUSDVvVVZQYVBoTHdkbU9rUHRJOERmV2gyNGhTeEhteVRDeThCS1HSAbMBQVVfeXFMUENYWUFKRVVfOWEwbUVBUzNkeTcwdXBkZW9zUnNMVTN1MlVocjgxdlBBM0o5QXVFOVRDWDRra1E5YzBoaGRhNUNBUkpaa0dURjd0NDB2MGRGZjVjS3JuMXhiWmRYcGluT2NXMnNaQjh6UGlyNEJCNllrSVMtM3M0YzhsRmo1aEU2R3hjU2xyU1FoTzdtMllyTmt0OTdXUkhUSTg5NVUwTDFhNFpQMUZob0dvWTA?oc=5",
+   "fecha": "2026-12-22T17:46:00-03:00",
+   "resumen": "El Súper RIGI es ley: qué cambiará para los megaproyectos de IA y qué implica para Mendoza    Diario Mendoza",
+   "medio": "Diario Mendoza",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "mendoza",
+   "score": 6.65,
+   "medios": [
+    "Diario Mendoza"
+   ]
+  },
+  {
+   "titulo": "Diputados convirtió en leyes el Presupuesto 2027 y el Súper RIGI",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjNWRDNvUGxpV2pRX3dmUE9hWjNpeFlDM1cyQ2s4Z19Oei1fbERNV1N4NTA0azlrYlpacDc0dlRmczdfTHEyNlFjWHFEZk5oenlFUFgtMnFJUnJoTWMwaHFjcEQweEwxRVNtdDFVV2ZneElxSUtaUTZnd1ZfbUdwSFlnYzRVa1l1UWJOUWRyS2FUN0VfaV9xX2lzZ0ZUZ1B0Mk5xekh1emp4d2RD0gGyAUFVX3lxTE50emk0R1NvOGpwMjVQb25kWnRhUGMyUjYyeDR4Vm1VYzV2LXVGbTJQN1FiYXp4LXZybWh6djJWM0N0bEp6UndnR3pzZlZWU1ktZG5Pek40aGVlVmJ1anVLeUk4ZnFDck9BYlQ1b2VyYy1WdjZscGNlZkRiN2tyOUdvUk50emU3RE5KOHN0ZjVzajNSQ1pPclN3Y2p6ZVljLVZkbUZtZXJ2RnZuWXpXZ0FwUGc?oc=5",
+   "fecha": "2026-12-22T15:45:00-03:00",
+   "resumen": "Diputados convirtió en leyes el Presupuesto 2027 y el Súper RIGI    Diario UNO",
+   "medio": "Diario UNO",
+   "fuente": "Diario Uno",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.56,
+   "medios": [
+    "Diario UNO",
+    "Mnews diario digital"
+   ]
+  },
+  {
+   "titulo": "El Presupuesto 2027 es ley: cuánto dinero recibirán universidades, y a cuánto dice que llegarán inflación y dólar",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQURONUZTM0hlNndraHJhaU8xc0VHMjRXSkdDQ0o4bHFuZG81dm1jZ3JGRktMeWtIYjNxT0RkaHVHNmtLd2t3UWxiMm5kWDFXMmRtWTUzQUkwNV9ROWxRRGYzd2NaQ3FUWWRGbl9DRUQ2ZGN5WS15UENuUkFPaG8wdUZjQ1FYSUFVbUJNSWdkcXpxVE85ZENTYkJaT3hvZmRIWmJ4QVUya2YzMXVoVkE2aWlJME12eDhSdDdXcllwTHF5WmE4XzZwTnpMX28yM0x1Nm9LVWFmdVZvdUNJYkg5M0hwR0FSVDJoMFliUG55c09kNmJ1MVd3S3liUGlNWmxicjd0V0lhbw?oc=5",
+   "fecha": "2026-12-22T17:09:30-03:00",
+   "resumen": "El Presupuesto 2027 es ley: cuánto dinero recibirán universidades, y a cuánto dice que llegarán inflación y dólar    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.54,
+   "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "Las exportaciones agroindustriales alcanzaron un récord de 117 millones de toneladas",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3Bob2FlM1NVd0pIeEkwRXdGV0hfMzJWWGdIcVRqb2tZcmxybDNRWjRzYkVLbFl3RXBCTU9XdWhxRERhdDJHUGs1aFNHX0hqdC11OGtVdGROZmkxZ3B5WXltVzVOT28yQTZwU2xPUkJ5ZXJwSFF3UDYtYnhhX2ZfN3RHLWZEVHdnSjhwQWFxNHgyZFZGbzJhMlpjOXp0WkRuWWkyUVRsMERObzNfS0JaTWJpX2x0YTBUeldpcXVQY1VCbG9zVDRwUVBzOHM2RDdGbnNfaGpB?oc=5",
+   "fecha": "2026-12-22T14:54:22-03:00",
+   "resumen": "Las exportaciones agroindustriales alcanzaron un récord de 117 millones de toneladas    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.15,
+   "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "Banco Nación reactivó una línea especial para reprogramar créditos vitivinícolas",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORmdsSjdvb3dLUTRwT1A3Q1hIbGFUb0xaaWt3R3lISERtdVVOdTRsRG16WFZBQ0ZYNGFmWFc4Mi16Vml4VFBqWnFHTWZHRTljYzB4NjYxOS1ENzlmdVZRZkJvVE9pWWRiUEhoOW9OVlVHdGJLWjdhcUFjLU5DYzhnVFU2am1pTkxua3U0d0IxWUp5WkZtQ0FKcTZhNElnekk0NmJTWThGQkEzWk45N3RIUnR2Rl8yU0k4YXfSAb8BQVVfeXFMUHQ1WHRnNEY2MkFUVDB6VDNBWWNQN3ItbEVyOHVQQXRhRFdwMDVSRFVVN00xd2FQRERSTDVmcmFSVVNCanY2NFhpYkJmLW9mR1pDRVpOS0dtSWU1UlVsSlluaXpwRWd1NHpkNWFwVkgwNzhLcWVJbHZwZGEtU3QyOGFJU0NTSFFlOHAzSDZBRmVPMk1kQkk3anFTT21xWEF3WHNXRXIzOUEwbG9HUEt3dFd6Tm5FblJJdlB4X0t5eW8?oc=5",
+   "fecha": "2026-12-22T19:48:00-03:00",
+   "resumen": "Banco Nación reactivó una línea especial para reprogramar créditos vitivinícolas    Diario UNO",
+   "medio": "Diario UNO",
+   "fuente": "Diario Uno",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.83,
+   "medios": [
+    "Diario UNO"
+   ]
+  },
+  {
+   "titulo": "Ya es ley el Súper RIGI: cómo funcionará el nuevo régimen para atraer inversiones",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaU4zbml5YmpNdjJoYl9hNHV3V1B1azhkelJWaUZpZkZJN0swYnVMbkh3blVEbzRka0hlYnU3VWpLeG1Pd3l2Vk9Zc3B0S2x3T2lOaTMwc0NLc0RRc0RQWENGUWVZSC1icjRpdUlrV3F3SHczMnBMMFV4MGwyQWg1azdjdGozWkYtUm9Ec050ckJuMG1nQ1hJVXBFNTFZVE1kVXlIQjJYYjVYTVZRZnZhQWw3a0VrOVQ5R1pEV0xB?oc=5",
+   "fecha": "2026-12-22T15:55:00-03:00",
+   "resumen": "Ya es ley el Súper RIGI: cómo funcionará el nuevo régimen para atraer inversiones    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 5.27,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "Qué es el ARTI: las claves del acuerdo comercial entre Argentina y Estados Unidos cuyo tratamiento quedó postergado",
+   "url": "https://www.infobae.com/economia/2026/12/22/que-es-el-arti-los-puntos-clave-del-acuerdo-comercial-entre-argentina-y-los-eeuu-que-trata-hoy-el-senado/",
+   "fecha": "2026-12-22T15:31:50-03:00",
+   "resumen": "El Senado no reunió quórum para debatir el entendimiento firmado en febrero, que prevé concesiones arancelarias, compromisos regulatorios y medidas vinculadas con inversiones",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.22,
+   "medios": [
+    "Agencia Noticias Argentinas",
+    "Infobae"
    ]
   },
   {
@@ -522,9 +644,32 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.31,
+   "score": 4.83,
    "medios": [
     "OPI Santa Cruz"
+   ]
+  },
+  {
+   "titulo": "La economía argentina se estancó en octubre, según datos del Indec",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWwzOEFBVmVGV2xsVENZMGRINV9YbUVIa3FMY011VHcwS3B0M0RQMzV2STFwVTF0NXpiN3p5cUUwdGZUNjFTU1BjTnp3TUN1YXdQcDd2bGZWdUZRaU44Qk5Yb3c0VkplYzZJSExvNVZTTXR1T0ZKTVlRemkxRjRoT3FncEVfVGRWSm1ZY3I3OXFTRDlnS1lQdEFxcE5lS3QzdzN1R1g2akRIMG1x0gGmAUFVX3lxTE1STHJEYWlETzczWVVHWHRzU194Y2F5Y0N1VUw3cExNS0RyZm43NG9vMVJaaWNuSXkydHNndUk2bFRhYl9NSDFlaElBMTNGNlU1ck4yaURwaE0tQTZ3TDBwbWFBbkhFd3hkVkFpR2JXSy04SzhaelJad21DNldpOXFTSUh5cGZlYVNMbGpvdkIzZUI4Mkxic212b0dWVElOS3RoTHlJWXc?oc=5",
+   "fecha": "2026-12-21T17:49:57-03:00",
+   "resumen": "La economía argentina se estancó en octubre, según datos del Indec    Crónica, Comodoro Rivadavia",
+   "medio": "Crónica, Comodoro Rivadavia",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 4.49,
+   "medios": [
+    "Crónica, Comodoro Rivadavia",
+    "Diario El Sol Mendoza",
+    "El Tribuno",
+    "InfoBaires24",
+    "Los Andes",
+    "NoticiasNQN",
+    "OPI Santa Cruz",
+    "Revista Más Industrias",
+    "Sitio Andino"
    ]
   },
   {
@@ -537,24 +682,9 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 6.06,
+   "score": 4.14,
    "medios": [
     "Ciudadano News"
-   ]
-  },
-  {
-   "titulo": "Mendoza recibirá inversiones por US$ 130 millones para impulsar la actividad petrolera y explorar Vaca Muerta",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ0hUT052Z19wbWN5YVBfMGk4dVBZNTJQcWRCLWVWLXExdzlZY2FpSEN5aVlMem4zTmZVNUJpTXlPQzFQR2NyVlFlZ0ljODdSYTVwc2FoVDVhMm9fNEN2NGlxNDdDUVNWRk1HR3ZVMy1LVEFEZHcyUE1CQU84M2IwdThYdEp2MHJjZ3k4eHRENThxY19xSHpKeFgxa29tdTF4dEVVWFVJWTNhYjRMNFJEakxudHVqNUhJTnR6ZmFlTkVCd085UE4zS2lxaGVqMzNLVDdaWDVQXzJDYWoxM2pVWFZNVThpc0c2THFJLWVIZw?oc=5",
-   "fecha": "2026-12-22T10:37:11-03:00",
-   "resumen": "Mendoza recibirá inversiones por US$ 130 millones para impulsar la actividad petrolera y explorar Vaca Muerta    Noticias \"d\"",
-   "medio": "Noticias \"d\"",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 5.97,
-   "medios": [
-    "Noticias \"d\""
    ]
   },
   {
@@ -567,24 +697,39 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 5.78,
+   "score": 4.12,
    "medios": [
     "Los Andes"
    ]
   },
   {
-   "titulo": "Súper martes en el Congreso: se vota Presupuesto, Súper RIGI y Acuerdo Comercial con Estados Unidos",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdjFmbVZURWpPUmQxWmdOWldPdnZBUzV5ZkFqcnRWcnJZV2VXdVJjdlNKaURiZ2dHQkg5XzNOYW9pNlJuTHF4c0xBUGYwR3ZvQzJvZTRUa0Y4bHpuSG1ROGVTYzUzMUt3M0xJZWlfckM1SDhvT3RpMjhVOEFuMjlsNm9ydDVkMFNSbC0wVXRYTDBaZExoSWFVSWdIXzI4UVZkckpoM0ZUR0pfQW5mV0YybU4ydDE3MGxpc0ZEWFk2SVYxMlVDbWZoMGxXR1NJNXkzT1M00gHYAUFVX3lxTFBCZUZJdUdSZTBTNlM5MVJDb3BldVlGc09lejBPLW1JS2IxOGFuSXpwRVZwVUQxRXd4eXJoNndZMkl6MWhHSWRpVTM2U2tJM29UY2pscmxWeGNqdkNFMWZoRkhVazhET2RERGhtVGJjNEJMMjY4dHhsNlo3V1dGSW9nQ3lVWHBYTEc1NHNvN0RiMDF5cFVSZ2NoQXJwQk5VNWhYaHA0SHd2Y3dxRjlNc2h2NWU3NGhUT2dvcm5tU0k1TzJ6TnZNUU0wTDBJLUxINHRieEN5ZmFZbg?oc=5",
-   "fecha": "2026-12-22T10:43:00-03:00",
-   "resumen": "Súper martes en el Congreso: se vota Presupuesto, Súper RIGI y Acuerdo Comercial con Estados Unidos    Diario UNO",
-   "medio": "Diario UNO",
-   "fuente": "Diario Uno",
+   "titulo": "La industria metalúrgica mendocina tuvo un leve repunte, pero alertan falta de ritmo",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYU42bm5hLS1kS3BCYzNIeU8xOFFTVlhRdXdpYXJuSHFjbVN3ZTVqdUI0c3NsVmw1SnEyS255aU51MGdpcTYtYXFqeHBXQU9ZQy1qak1GSThkOG1YRzQzZHI5UU4wb1N1eDVwaUVfSDBWZVp1aUZWUXozclJnNWtzMVI1N2xnTVZRaV9IV3VkTVRwRXlYU01zRzVJLXAxRUY2U3Y1RjlGeFVxdUZJNnBIWFFxQXNJdk1W?oc=5",
+   "fecha": "2026-12-21T15:54:46-03:00",
+   "resumen": "La industria metalúrgica mendocina tuvo un leve repunte, pero alertan falta de ritmo    Diario El Sol Mendoza",
+   "medio": "Diario El Sol Mendoza",
+   "fuente": "El Sol",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 5.75,
+   "score": 4.12,
    "medios": [
-    "Diario UNO"
+    "Diario El Sol Mendoza"
+   ]
+  },
+  {
+   "titulo": "La deuda externa de Argentina alcanza un récord de 330.147 millones de dólares",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdTRqMVY2ZTFsNTZRTnhVY0Z0Rnl0SVNrTXAtUVpmYWNzU3FUeUJWdVBVOEhSeUsydE81dVRKSlhLTzlyU3B1TExpanRXeWVzTmd2d285a2RFT09keWFpeVhzV1JlMW1PMHdNT2FzbUNlOXFqOUlaRUNTMm0zVUpfRHQtZ09FeEVKMXFlUnJzcVBKVDJ1RzNqS0Q4ZVRRblNpM1NkcmdJWC1yWTZ0SXNRTUx3eXRuOG9DbUg4X0NUZ0xrenlyNG10NFVn0gHkAUFVX3lxTFBLaVVwZE4yUS1XOHV4NGoweUFRbkxjaHpWRTVRZW1yX1ZMMzJTM1Q3cEliV2JqUlVaZXpfbnZlOTdGSkZqTC0wZzBzWUNuLTJHTFpBbnhjTF83M1BkMk1UeFpWYjB4SzdrOFpMbEJiN0VhR2J2cjFIb2NDSVhLd0MtTWtOVUE5Y3lMY01pWG00SzFJYUVOT2hhbVNtcTlTb1VlYVNwdjV6WVZVOXdmVmFyZHAwZHpoN2M2NVRLRy1uejlNYnhzcTl1SFVoNVNmbTN2WXJLM3pycmZxWnRESDlSN003MQ?oc=5",
+   "fecha": "2026-12-22T16:45:00-03:00",
+   "resumen": "La deuda externa de Argentina alcanza un récord de 330.147 millones de dólares    Infobae",
+   "medio": "Infobae",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.88,
+   "medios": [
+    "Infobae"
    ]
   },
   {
@@ -597,7 +742,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 5.59,
+   "score": 3.6,
    "medios": [
     "El Argentino Diario"
    ]
@@ -612,115 +757,86 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 5.51,
+   "score": 3.58,
    "medios": [
     "Mendoza Post"
    ]
   },
   {
-   "titulo": "El Gobierno libertario analiza poner controles a Shein y Temu: Caputo recibió a los industriales",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTURwNG1EV18zd1VlakVYU1NBTU1zNWs1Tmk3Ykd4UDM5eDJORG1hUng5ZUduOUEyZW4xSTdnMy1aZWR5UTkyTlh0NnNPYnlHNmFNdlk4ejBNM3Z6MUU5aEVyTU9MYUFjWFlpd2h2MVg4X1dwXzgwc0xPdGlvcWh0RGRHay16emlMZll1QnhTZldRN2pwbEpjb25fc3Y3YmNmRU5McEJNekh0YTBIcEQ1a2xXNEhaNFNneGxIaTNWNDh5N0xDeWNhMzM3RVB3MWpL0gHHAUFVX3lxTE52YTNkSWFuZW9IOTc3NFc5Z2VkdnUyVkw0V0tXeE54cVFNclRsQjhMM3BXcm5PaTVPUlhrTmJCcXVzN00xRWZwY0JxLXcwRWZya3NyUUpyWkdxVGpqSW9BVF9kanlhYkU0MkpYLV95VVlZa3lrR19lM21tLUdHSnowbk9HVjNNVXI2OFpUYVRFU2xxaFo0SkRzNFR4MXF1QmxQZ1RRZEdQY0gydjk5dURwSjlKSWFPcWlQNTBUX01lRDg3dGxjMEU?oc=5",
-   "fecha": "2026-12-21T17:01:12-03:00",
-   "resumen": "El Gobierno libertario analiza poner controles a Shein y Temu: Caputo recibió a los industriales    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.98,
-   "medios": [
-    "Mendoza Today"
-   ]
-  },
-  {
-   "titulo": "Desocupación, tarifas e ingreso disponible condicionan la recuperación",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVlvMmlCaHBfazdDV0R5Z1FVWGQ4QlgxZm50UUc4Y3hJR01tSUFGV3dOQlo1WW5qS0NzOEsxbzhyNFFVSGk0M093X1ZDZTNMRzQ1ZFdKWlJibXVRWlVNS1huUGVjZXRUWGYxaHN2Zjh5SnhjbEVNMjJOV3RFMnZBOU4tTFI1S3JNNDZZLWJRRHdCQUstYjVXR1JUQ2UtbmhFN3NGcVBDVDc5V0XSAaQBQVVfeXFMTXM4c0MzaC0wQU9sNTR0ZTI3d2RSR3Q3d0hSeWxfSU1kalZWVUJWTVVEYkkxQVdmTzhna3VOSEVEeUo0S1NhVHAtb0tTVVIxbF90ZWhDcXJ2X2VadkJwaUk2ZTZ3ZFEyb1VUSWhKcjQ2NE53ZzdTc3o2WE1xcTdzNTRhMjhCN0UxM1VUUHVqUko1bnBNcDRUazZwc0ZXMWk4VEcxTXQ?oc=5",
-   "fecha": "2026-12-21T09:13:23-03:00",
-   "resumen": "Desocupación, tarifas e ingreso disponible condicionan la recuperación    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.71,
-   "medios": [
-    "Mendoza Today"
-   ]
-  },
-  {
-   "titulo": "El Banco Nación activó medidas para el sector vitivinícola para la Vendimia",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXpWYlRPUkgwV3JkWFVfcUpjRzJOa3dlN0pWZ0g4N1hLV2t5UFE3UENSNTJHeFhuTjQxVWlVejdmbFE0bzctWWotZVliTzVkd3VMV3JxZDN4Q1dydVQzY1lsZms1ZzVDZmhrRGt0d1lYczROdWI0VlMyM3JaMkQ4c1RHNzVzRW1tSGVoZFJtUnpmb2xORUE5MkYyVExtZi1NdmxFdXVyMG9wZGFsN0M1MG5sdWhYOEZrVjRXaGNRY205dEhzOHEyNmx3?oc=5",
-   "fecha": "2026-12-21T14:00:00-03:00",
-   "resumen": "El Banco Nación activó medidas para el sector vitivinícola para la Vendimia    MDZ Online",
+   "titulo": "El Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk5wRjUwRGRqaXBWdkhrZzdCSEVSQnRySGNGNEgyLUhwR1pLNzBxUzEyVjBhcHJybkdfWG9rRGJtMzFYYS1JRmR0dkFaLTd6N0JpcVRIcjJsLWlwdVRRQnE0Nlk4aEVrbklrd0FnMXRBblA5ZEZqeW5sS0tGVV9mVDhWWFF0WFBhTnhpVU81WDkyMHpFS0NfU1E4a2MwZUhXajhaQkJ2U1NvSjNSUG9YaHpSYUw2aDJUTHE2WGlhdklmS2dmS2NOM0g5aTlDV0hibEt0R0R1UVdIRUV1ZE9SbVBzR0lwd0RraFhmNDRkUV8?oc=5",
+   "fecha": "2026-12-22T10:51:34-03:00",
+   "resumen": "El Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019    MDZ Online",
    "medio": "MDZ Online",
    "fuente": "MDZ",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 4.14,
+   "score": 3.41,
    "medios": [
-    "MDZ Online",
-    "Ámbito"
+    "Infobae",
+    "MDZ Online"
    ]
   },
   {
-   "titulo": "Mayra Mendoza cruzó a Caputo por el crédito de CAF: “Deuda para pagar deuda”",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNF9LaXBTb0dqS1hpWHRINmdPYVg2RE55Z09xZmxHTjUtN3pJemRiVERVYUNIb2tNajFwUEVWcTVWWXFRbXU2cmE4OXluZDJNYmxEMGt2RkhuMjh3RWpGTzBfYVRkNU5EcktCVFRLUXNrVHF4QUlETktfZVJQY2IwLTQzY1N1aDMxamdBcVRuY09WTEx5Q1haQnF1SWpCa05acUVOTE5TR1laNmc4X1JqOW5iWU41SEJ2MlJubGVzWVItUdIBxgFBVV95cUxPRzhJX2lHZ09BY1pYa1JFay1VLUdPbVA3WEFqV25HTElGMW1ZSksyY2lFSHpfTVVEQzBpWVcwaDdnZ08zWFY4QkZxVmpYRlJHMUlBaXlfel9tQ1FJSVgxWWk4Wm1QNGVGeWEwVExLcC1odHFKenJsaW44XzZRbkkycFAtOUhaczJZXzZsbVhib2dFU3RnNzQwQkJzUDcwVkRFOTJWWUZWekxXN240UVpmb1QtbmZuWFNYWnZ0U2FIU29Td2F5VEE?oc=5",
-   "fecha": "2026-12-21T14:45:00-03:00",
-   "resumen": "Mayra Mendoza cruzó a Caputo por el crédito de CAF: “Deuda para pagar deuda”    Codigo Baires",
-   "medio": "Codigo Baires",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.9,
-   "medios": [
-    "Codigo Baires"
-   ]
-  },
-  {
-   "titulo": "Sindicatos realizan huelga en Argentina en reclamo al gobierno de Milei por salarios y empleos",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFJlbFdNcUdJbkE1ZGVMS3JsV1NaY1dZNG4xdDlxYUY1S25za3JhWXNSYzdNN3dTbWEtUVR6bjgzY3lXVjY3dkg1VmtPWHZlZ1hoWmVLQzd0VzFRcEM4SDdCRTgza2wtQ0lNRWh2Q3pQN1dpOVh2dVRWQUF0T1luU013cG42ZmR1eWF6dDBhOUdCU0cwQndwRExEazdndlBpSXY3VnZEVGVlS3dWRlljRlU3ckIyMmNtMUVfVHNyTURaRmNyUzh5TlZ5Nlpqd2PSAdQBQVVfeXFMT0pMRkpXb2JkWjIzdm13WkYzZ3VxMlBfclhvckRDTFRlYTQ4aW1wejJCOVZXbmdxTEJ5VVFJeTc5R3FJRUp3Um8yak44V0twWUwwSjFobkQ5UUhDcmVucnY3ZHNxWWY1MXA4cExGSE5RYlVxd0lreXFxTWdSMXJwRDZ6Zk5sSV9lWkFWWFhCUHEzVHoxaXRKZzluRmE1bWRlTzdlYWswUkNsdS03aVlQTG5lM2FxTWloRDhiUV8tSXJsNTh6U3AtU3RmaVdjdjB5RDI1Sm8?oc=5",
-   "fecha": "2026-12-21T12:47:00-03:00",
-   "resumen": "Sindicatos realizan huelga en Argentina en reclamo al gobierno de Milei por salarios y empleos    www.ecotvpanama.com",
-   "medio": "www.ecotvpanama.com",
-   "fuente": "Empleo/SIPA Mendoza (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.87,
-   "medios": [
-    "Yahoo Finanzas",
-    "www.ecotvpanama.com"
-   ]
-  },
-  {
-   "titulo": "Exportaciones: proyectan un nuevo récord para el año 2027",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOekRBTHpkekE1ZUZveWcwenVNR09pZjlmTDVRN0kxN09ickMtRzZpeFNzeUUtTWpCZmYzNUdvOVZhY05RSU02ZC16M3lVZlp0OGEySlQ4N0ZrUnBoVkNNeTFYN2FqUXNFOHlSbkJnTjNVNFY4cUg2VWp3SDR5WVg4VjlGcVRIckhfWERUU1c1WnVneV9oVDFPWV8xN1FlRTZjVXc3X3VCSlpuc0RlMU44c0YxcDVGczh5aXB6ZXd3RXNMZUJ3VFdGSEd5WEVqajjSAc8BQVVfeXFMTnpEQUx6ZHpBNWVGb3lnMHp1TUdPaWY5Zkw1UTdJMTdPYnJDLUc2aXhTc3lFLU1qQmZmMzVHbzlWYWNOUUlNNmQtejN5VWZadDhhMkpUODdGa1JwaFZDTXkxWDdhalFzRTh5Um5CZ04zVTRWOHFINlVqd0g0eVlYOFY5RnFUSHJIX1hEVFNXNVp1Z3lfaFQxT1lfMTdRZUU2Y1V3N191QkpabnNEZTFOOHNGMXA1RnM4eWlwemV3d0VzTGVCd1RXRkhHeVhFamo4?oc=5",
-   "fecha": "2026-12-21T09:29:06-03:00",
-   "resumen": "Exportaciones: proyectan un nuevo récord para el año 2027    Mendoza Post",
-   "medio": "Mendoza Post",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.79,
-   "medios": [
-    "Mendoza Post"
-   ]
-  },
-  {
-   "titulo": "Un grupo empresario prevé aumentar un 25% las exportaciones en industrias clave",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0JSdWEydkRVU2VHM3pfd3hGd3NEbGFWTTZmc3lSdnhsWlpJMTdiMi1mN1k1TWFHUGJxMDFkRFZVMXJlQk9wQ2RtNVU4QlZqMnhMcEZHUWVFdm5Ia2xMdkplLWxnR1BUZ0RUM3p6aEJrVHpycHNNYS1iWXNrYm44d1FBVDZTU09tMU1VSUltRERpc3V2Vy1iajZqUnY0dmpJdlZ3VXlXWFBVTTg0NHc3RFZnVFlyQTJTMTRmM3cxdEV4aW9TZHdjSU9KSmlvUQ?oc=5",
-   "fecha": "2026-12-21T19:12:36-03:00",
-   "resumen": "Un grupo empresario prevé aumentar un 25% las exportaciones en industrias clave    MDZ Online",
+   "titulo": "El Súper RIGI es ley: qué es, qué beneficios otorga y qué cambios sumó el Congreso",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDF4YVlfb0lwcWZUMVdfdElIb1dSRGFmaTlmQXhrY3BRdTVGWmxrYklMZlowcWd6LTZlXzE5cXRVYy1oYURzRUQ2WXFRYkwwRHN5by1yNU44eWZ0R2NZR3ZDODg2aG5BT0pwYXNTWDQ4RmNhUzU4bXFiMWJhUmVMQjRDSWFTbXRzZDNmTlNuWXdPa1BUWXNFM3B1SFRTOEdPZjluYm5PbVJiazJlTm5OdGxzV2pCZC0wcTl0cTBIb0ROZnFadVJVczYzVU1FbGt1?oc=5",
+   "fecha": "2026-12-22T18:16:00-03:00",
+   "resumen": "El Súper RIGI es ley: qué es, qué beneficios otorga y qué cambios sumó el Congreso    MDZ Online",
    "medio": "MDZ Online",
    "fuente": "MDZ",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.51,
+   "score": 3.37,
    "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "Consumo masivo: las ventas se recuperan en noviembre, pero aún siguen 2% abajo en el total del año",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3QzaTFxaVRyUUx2bGFtMTh3eklHVEhCekgtV1I1OEhjbHExQ04xN3N1TG16YzBMZHpOVy1NbmlBWjJQd2FZWkxVdnMwakJUaXdyTTUzaUpnUlJ5Y3ZseHhWd2ZkQUpYd1ZkUUYwWEZTaUJpOG1rdWYwLURGM1R2U3VJZXdyd1ptalFlNlNKNHJITy1iODV1OFR3YmRfMmxJREJtZG50T3p6R2FPdHdfWE5wSC12d2VXcWdqVHZncFVBUEZJaDRHZW9QV1EwanBHRG9oWHlYNkN4YzFaYXM5ZnYyV2o?oc=5",
+   "fecha": "2026-12-22T16:34:29-03:00",
+   "resumen": "Consumo masivo: las ventas se recuperan en noviembre, pero aún siguen 2% abajo en el total del año    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.22,
+   "medios": [
+    "MDZ Online"
+   ]
+  },
+  {
+   "titulo": "Las exportaciones de carne acumulan ingresos récords por USD 4.768,5 millones hasta noviembre",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmR1ZElxalNJZjBhQ0dVci1pVXNTUUFSYTJqdldNbFl5eUJEVjItc0pEdzh5bDA1UnozaUNVNDY5emZoNU5WSjBodzBlSHFYSXpwRGdzXzV5S2xaU2dGUVFUdUl6aU52cVMtUkNRaGhNLUhwVTVLVTVjZmdraERhTHF3U3p6bzJwMVlaZ004QW01bnFIVGZvRDlnbmdidElQYktoY0xHNEdZNDVCeWk4aVd6b2ZTekNXdUx5OXJEc29Edw?oc=5",
+   "fecha": "2026-12-22T14:46:00-03:00",
+   "resumen": "Las exportaciones de carne acumulan ingresos récords por USD 4.768,5 millones hasta noviembre    Los Andes",
+   "medio": "Los Andes",
+   "fuente": "Los Andes (GN)",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 3.06,
+   "medios": [
+    "Los Andes"
+   ]
+  },
+  {
+   "titulo": "El riesgo país rebota y toca los 790 puntos básicos",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGd1QkozaEdLX2ZMb3cyMHI0aEo5SG1ncDlUN2ttTlo5ODBGUS05Q3A1VHpGQ25MNDhFTVpvN0hUR2pMWDQ1WWtLbXdVSXVieVNaT3lBTnd5YXRqZU9PMlVUTVhJRngxLTB5YTJPNXh6U3RfY1RRX1ZQZ01mdmFsTm85ZmpsYlA5RVhrRE5NcC1DVnhVaVlHNGNQdU81TVd5N1RMa0xtTHlkYldpOUxyWEx1bWhSZHc?oc=5",
+   "fecha": "2026-12-22T11:04:10-03:00",
+   "resumen": "El riesgo país rebota y toca los 790 puntos básicos    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 2.74,
+   "medios": [
+    "Diario UNO",
+    "Infobae",
     "MDZ Online"
    ]
   },
@@ -734,24 +850,9 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.45,
+   "score": 2.71,
    "medios": [
     "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "Para Caputo, el desempleo es \"natural\" y buscar trabajo sin encontrarlo, \"una buena noticia\"",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSy01bC1lbWF1elhyR2NlbnRxMVZtVjcxNlVTSEVBdzlxM0c1Y1doa19idlZMQTE2SzdLVkduVFlDRUV0MmI5eW9SMUVoQ0M5MWtyUjEzU0liX2pDcFlrWklmTEdQdnJtOGpmVlM3QUFaLW9McHlWQUNRd0pqZXkyUjYtV09xNk9hZ1NVTFdsQzFxd3ZNVGlkMnFhMDdXVXllNXRMMm0wU3JKNlpGRnpUSHdFbmtOTTJjSU5Z?oc=5",
-   "fecha": "2026-12-21T11:23:00-03:00",
-   "resumen": "Para Caputo, el desempleo es \"natural\" y buscar trabajo sin encontrarlo, \"una buena noticia\"    Big Bang! News",
-   "medio": "Big Bang! News",
-   "fuente": "Empleo/SIPA Mendoza (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.43,
-   "medios": [
-    "Big Bang! News"
    ]
   },
   {
@@ -764,160 +865,54 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.4,
+   "score": 2.7,
    "medios": [
     "Sitio Andino"
    ]
   },
   {
-   "titulo": "Mayra Mendoza apuntó contra Caputo y cuestionó el destino del crédito de USD 250 millones",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMm9tV3RyVzZnLVFpY1p6ZXFwZzBpdy1MMk9vNVQ4QU4tQXBhVTUwYUdTX2dUQWhKN28zSFNmdGowdWRpdnBuMmwtMEZhVEZSRlIwRkRKdVJwWmFfemJwODlucVQ3UlBpUkpLMkUteDN0UFlIcGRfaDVFTWR4OEcxb1hEaW9nWTlqWDNiRXRNUkRZaEE1eFV6eWZPbTdpQUpXdUd5RWRWUVFyT1NtR0tqZE5nSFRVWkNqQmJhclkxa1dGSnVvSXlOVm9fTEtjbi1PMGc?oc=5",
-   "fecha": "2026-12-21T16:30:00-03:00",
-   "resumen": "Mayra Mendoza apuntó contra Caputo y cuestionó el destino del crédito de USD 250 millones    NewsDigitales",
-   "medio": "NewsDigitales",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.24,
-   "medios": [
-    "NewsDigitales"
-   ]
-  },
-  {
-   "titulo": "Horarios de comercio en Mendoza para Navidad y Año Nuevo: hasta qué hora abren el 24 y el 31",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdjBfVkRoN1ZjUm1mdTlIbklFTzVJU09HMGNJNW9VLU41VG85ZGp6Y2xoTHR4WUhERE5WMlVGT2ZQSFdNUlhhY1BIaFBzcXNaOUFxMGkyM19GQXowejBFeWlTMlJBRUdEdWtXcFYyVFdEeG4tcnVGYWRKemh4VE44SmhSYklVUF93YW04MGdBUjFvOGNsV0pxWGRQeTFDMnRQVm1JcE12RGZNcXZpUFJwQzZtN2R5VWU3d053X1NHTC0yOVJOdkE?oc=5",
-   "fecha": "2026-12-21T15:00:12-03:00",
-   "resumen": "Horarios de comercio en Mendoza para Navidad y Año Nuevo: hasta qué hora abren el 24 y el 31    ADNPais",
-   "medio": "ADNPais",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.19,
-   "medios": [
-    "ADNPais",
-    "Howl.link"
-   ]
-  },
-  {
-   "titulo": "Compras de Navidad: crece el movimiento en comercios y shoppings en Mendoza",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEpzd1JwZmRkMnQ3U0JrRzJDOVg3dXUtUmJ2WXBsS1dMdXhQSE9OQUpDZGpQbVdWZG93U0thZk5nRmplRU13ZVkwNkhQY3A4RnFqRklUM3pXbWhoN3prX1Nxb0l1NmpLS00zMGZHOXBXdHRSUFlpbVQzM0dCam52cG9rQ3ZhWC05N1NqcFYwNUw4OFdRZFNRSEFXNWo5b1Z6VWNYMmtQa1BRQlB3U2tDdQ?oc=5",
-   "fecha": "2026-12-21T14:39:00-03:00",
-   "resumen": "Compras de Navidad: crece el movimiento en comercios y shoppings en Mendoza    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.14,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Qué cambia para la Argentina cuando suben los bonos y baja el riesgo país",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHhCeEtUU2ltZGxaazZjZ05rS1VoQ0IwZDRpTWZPVWFsRmhtWlNHbE5ZV2xMVmZvTzdwRXFPWHpmbjBQOXBoZkkxd1FnREViWTB0LVpsYVM4bkFyUU1kdzFNamEySkJOakFBOThnU1BhaXJ2SFpxMTVSY3lPaVNRRUFYMUlNSFgzTUMwTnh2QW1TcTVZTmFXRndQWHVDM1k5T1RwV1B5WVQzMFl2a1JqM9IBqgFBVV95cUxOT1JTZTdXRUFiLXdOMmpoMndFRU13anBwcUhCTFlvZVFHRk1xSlRwMlpwSmdqWldheU0xQ25UV0FzUlh5OGlaWTV5WG9RaWtJMXBBMU1Dd1BmLUIxamtTYlBFUTFaQVBpaklqOVp0V3JrTHI0UU5EY0NndFZzUlJyaFpVWDNHXzVGd0pWYng0c3FFNnMwUVdELUE0akZoQnJPT3Y2UWZONGdJUQ?oc=5",
-   "fecha": "2026-12-21T12:45:14-03:00",
-   "resumen": "Qué cambia para la Argentina cuando suben los bonos y baja el riesgo país    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 3.09,
-   "medios": [
-    "Mendoza Today"
-   ]
-  },
-  {
-   "titulo": "Miguel Jacobawsky: \"En la política hubo artistas, panelistas y tarotistas; faltan pymes\"",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG1ZSDJjSTdPOWJJNi16NjdlNWFSZ1gtdUhLRjdvV09RQ2d6QTR2TFJNdi1sYVF5U1FWZ0lCdDZuaXFqQm04OGhPcHlXOER2RWkxVG56OEtUOGxUVzhVa01Tck9fcXlMcnQ0dDRrWk1xcy1rb3Bua2hXWkh6R2NnTTZJcHNXeDhuTUdJLUtwUE5aaWNoOXhBQURGOGNQODdqb21QbWhlZWJ2SmxleHNkd2JhcDM0N1Jxa1RGSFV4ajlWVkg3Ykd0SA?oc=5",
-   "fecha": "2026-12-21T21:27:00-03:00",
-   "resumen": "Miguel Jacobawsky: \"En la política hubo artistas, panelistas y tarotistas; faltan pymes\"    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.07,
-   "medios": [
-    "Los Andes"
-   ]
-  },
-  {
-   "titulo": "Chile tiene más de 1,2 millones de mipymes: MiKontrol busca reducir la brecha digital con tecnología a un precio justo",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaG5pUkcyQ3JKb2NMLTZWQktQT3k1REZDcnJjZTJxTTlaeWlfZjE1S2NaREFFWWdrY2lBYllfTGMtN2lxWkNNcDktOEM1WjI5UnlKOE8tTzlxckR1RVM0bkhhdE84T3R5ZDg0YzFPRDJqWXBfbFJWbkVNcDROSnZVUXRicWlqa2JGS1FKRjlOY2RzbDBHWk1qbGtpM2Jka21WcmdYc2ptdGc5M01ZdElXWlUwUXlNV2wxSDE0cngzc2s2aDhlWHU4TGczQ3N6Q3ZnVnllMkpfUENReGNnTE5rWW84b0ZyTUVKZDgtYjJzTE5JUnJX?oc=5",
-   "fecha": "2026-12-21T16:56:11-03:00",
-   "resumen": "Chile tiene más de 1,2 millones de mipymes: MiKontrol busca reducir la brecha digital con tecnología a un precio justo    La Hora",
-   "medio": "La Hora",
+   "titulo": "Para Caputo, el desempleo es \"natural\" y buscar trabajo sin encontrarlo, \"una buena noticia\"",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSy01bC1lbWF1elhyR2NlbnRxMVZtVjcxNlVTSEVBdzlxM0c1Y1doa19idlZMQTE2SzdLVkduVFlDRUV0MmI5eW9SMUVoQ0M5MWtyUjEzU0liX2pDcFlrWklmTEdQdnJtOGpmVlM3QUFaLW9McHlWQUNRd0pqZXkyUjYtV09xNk9hZ1NVTFdsQzFxd3ZNVGlkMnFhMDdXVXllNXRMMm0wU3JKNlpGRnpUSHdFbmtOTTJjSU5Z?oc=5",
+   "fecha": "2026-12-21T11:23:00-03:00",
+   "resumen": "Para Caputo, el desempleo es \"natural\" y buscar trabajo sin encontrarlo, \"una buena noticia\"    Big Bang! News",
+   "medio": "Big Bang! News",
    "fuente": "Empleo/SIPA Mendoza (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 3.05,
+   "score": 2.7,
    "medios": [
-    "La Hora"
+    "Big Bang! News"
    ]
   },
   {
-   "titulo": "El CEC confirmó que el comercio mendocino cerrará temprano en estas fiestas",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDRkTFdIeTkwU2JRYlpLVHBQTlA5dEN6QVFUeFQ5bU1HbF9DU3BlNVU0ZEpQT2ZRdWhGUmdWNm9qdmRxY1c3MC1UTFFiUko0RkIyVXp3RW1teFAyUDV2Q1BwcXB2ZWphU0xsNWg5XzBZb3dMY1psSHRRRTFXeUZiQTFvT0psdnpxd0UwZ3V4RElHdXBycXB0MmZ3LUgwejh2OHBkT0ZNYnVpSUZrcjhoTjJXazA5R1pQLUlV0gHAAUFVX3lxTE1vczRyNmR5bEJNVXd1YXZJSTFSRzNQeW5fd3ltQ1pjTkJOal84NnJRejZCcjQ0bTFUOW9hX2NyTzJ0bE4zUzBjUzlTZ3VMTkxzVWR5N21mUHJrR1FQMFFPNmVNTkROSnBjV25sS29VNlEwQ3dLRklwbDNid2hjQlhveTRJNzVjenRIQUNkbXlycXlfMHBHTGkyS1BhdDlYSDhwWWdTU05CWHNMZl9jdFNQU25iN2dHdVFvYWRHMUtRcA?oc=5",
-   "fecha": "2026-12-21T13:47:00-03:00",
-   "resumen": "El CEC confirmó que el comercio mendocino cerrará temprano en estas fiestas    Diario UNO",
-   "medio": "Diario UNO",
-   "fuente": "Diario Uno",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.0,
-   "medios": [
-    "Diario UNO"
-   ]
-  },
-  {
-   "titulo": "Para Mayra Mendoza, apoyar a los clubes de Quilmes es “la mejor inversión”",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0xGdjBTTXF5bk8xal82elhMcVVxdVYzX1p5MWRsUUp4QXNPdkVlbkhzZHplMWgwWGFuQUk3S1c4Z1E2Q1RyZ1Z1VjA5ZFBVei1lM1dwY3dNYU5xYUlRbFNWZXRtaS0tak1sMkJZZ25FODd2UlBLOFV5bFl4a2JyN25jOFlIZFRzYWJPTkdxUzROOUlTb1ppb0ZfTnRReEl1bkVEQ1RRc01SZWJaYUZoZGRERXBMeW5r0gGwAUFVX3lxTE5oLVZDUlliMVZrT01XU20tRmlaNWQyTk9OX3loV2ttbExMMTNpZjZnUzJBeDNmXzlPeU16aUZEWmFDbktnOENjakZieFdCbGdSSmJVWnlkeWtlSU5jLUpEOFFqUHREMDR4NUllTFdieEF3TXhLb2VHMDZfZl8yVjhfMklqU25yVU1YNnRyUEh1WTdZYl9vaTdQR1B2M01lU1Nqb2pzRTMtYTVWdmVvVUoz?oc=5",
-   "fecha": "2026-12-21T07:54:00-03:00",
-   "resumen": "Para Mayra Mendoza, apoyar a los clubes de Quilmes es “la mejor inversión”    Grupo La Provincia",
-   "medio": "Grupo La Provincia",
+   "titulo": "La balanza de pagos cerró el trimestre con superávit - Diario El Norte",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTy12bWIyeFJHamFPZ0tvanU5Y1E4Um5KNkhRUG1Wa0J0NUhLSUQ2UDgzanQ5eUtPZVg0cGFVRWZrem1OMTg0Y0NjN3gxOW05Smc4VVhianJpRng5QzRuQTRfYW84TmJmeUZlV0dJRDN4MTN2T2wtSlMzc3NjbTZMMzV2My1fTVNLUUE?oc=5",
+   "fecha": "2026-12-22T18:02:24-03:00",
+   "resumen": "La balanza de pagos cerró el trimestre con superávit    Diario El Norte - San Nicolás",
+   "medio": "San Nicolás",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 2.92,
+   "score": 2.68,
    "medios": [
-    "Grupo La Provincia"
+    "San Nicolás"
    ]
   },
   {
-   "titulo": "La informalidad laboral le cuesta al sistema previsional el 1,59% del PBI",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHVvRzVFWDhCemtQcEZpZnJMaUpmZl9OYVRpa20xQWFJeG1hdGJLVk9qVEktc1VlUGFRY3k5R3FwQWl5V3RoX2d0c25QM3QxTWJNOHdsTjFmQTNCNHBYeHZEVDV1QnNTaUJZeWt0bDNmRG9CWEdDNl8ybTZRdlFkWmN6Y01iU3FGQ0JGbGs5OW5pZGZ1SUw5LW9WUFdqMjhEUEh6eVJFTXpKT3RlU1F1VWdn0gGoAUFVX3lxTE5HN0o3dkFpaUFWMFY5Tkt0RkhCbFhoOEEzMHl5MVJMMmkyNWJjbENONTlNdnh0TDB5XzNtaDloMGRSRHZjNVdiOVZiai12bjViRWx2a0Z6VUx6amFQaFNLOXFfaXpkaGxIWWRHeVUxV1ZwMHZXWUFmSWJOMUE4bmJSS0djSUhHdG94aUs3ZkZGeXMwZi1GZFVCSl9DeXZrWlNsSFZQU3loaw?oc=5",
-   "fecha": "2026-12-21T07:04:45-03:00",
-   "resumen": "La informalidad laboral le cuesta al sistema previsional el 1,59% del PBI    Mendoza Today",
-   "medio": "Mendoza Today",
-   "fuente": "Empleo/SIPA Mendoza (GN)",
-   "categoria": "oficial",
+   "titulo": "Un grupo empresario prevé aumentar un 25% las exportaciones en industrias clave",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0JSdWEydkRVU2VHM3pfd3hGd3NEbGFWTTZmc3lSdnhsWlpJMTdiMi1mN1k1TWFHUGJxMDFkRFZVMXJlQk9wQ2RtNVU4QlZqMnhMcEZHUWVFdm5Ia2xMdkplLWxnR1BUZ0RUM3p6aEJrVHpycHNNYS1iWXNrYm44d1FBVDZTU09tMU1VSUltRERpc3V2Vy1iajZqUnY0dmpJdlZ3VXlXWFBVTTg0NHc3RFZnVFlyQTJTMTRmM3cxdEV4aW9TZHdjSU9KSmlvUQ?oc=5",
+   "fecha": "2026-12-21T19:12:36-03:00",
+   "resumen": "Un grupo empresario prevé aumentar un 25% las exportaciones en industrias clave    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 2.92,
+   "score": 2.28,
    "medios": [
-    "Mendoza Today"
-   ]
-  },
-  {
-   "titulo": "Pegaron un fuerte salto el dólar blue y el oficial en Mendoza y volvieron a preocupar",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb21hZDBmcjFrQ1hMaGtZdTBvMHpGUF9OSUtZTTV4WmU1WXh3bnM1dTdaUmY0b0tXaHFxb0R1UWVKYTVzbHJBZVJQdkdMT09jS0pmTXZFYmpzX1ZLZklfVWpUUl9jTHVxa0lPZjVINGlaRlR2aXRXWDA0dlg3dTA1bHBhTzJVREY3aXZhYkhVbGZJVWZJVENYSnhtd2xROGV3My1qU3FPU0JKWUh1aDNIbGh5d0J1WFkt0gG-AUFVX3lxTE5UQThYTVFCUlJ3Q1oxQ19iVmdqNmh0Vm9NQUtlWnNaTEpNNUhSQktvaU9CdGVxVUI4Vm54bXljVGF0aGpOWVU4OGpOWEloRHhiWGlQYTQ2cTdXa1JIcE9TN3R3OGpIQVRHVUhlNktUajkxbnZ0S1pyekFRYllVYlBLOE41XzF0aEhzYlRuVWFEaHlhVzFIaVBMSWtORDFhRVVVcGlBbzF5R01vaUswVkRUYm1sOC1ZVVpvZVRIMlE?oc=5",
-   "fecha": "2026-12-21T17:11:00-03:00",
-   "resumen": "Pegaron un fuerte salto el dólar blue y el oficial en Mendoza y volvieron a preocupar    Diario Mendoza",
-   "medio": "Diario Mendoza",
-   "fuente": "Google News Mendoza economía",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "mendoza",
-   "score": 2.83,
-   "medios": [
-    "Diario Mendoza"
+    "MDZ Online"
    ]
   },
   {
@@ -930,63 +925,97 @@
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 2.82,
+   "score": 2.25,
    "medios": [
     "Los Andes"
    ]
   },
   {
-   "titulo": "El Banco Central activó USD 1.788 millones del swap con China para garantizar el pago de deudas en enero",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc0szR2xxTHBaUFJVa1R3T1IxWTRjSnJoR3lXVnhpaG9yZ0hnSmctenNody1Jcy1tTVQ4UTRCX2lpdXZ3TkRaZXlqSVQ2cER5cDhrVGRrSGRRVS1LQU1UVVlQMm9TUks1blFPQWh4N3FmUi1tYzJ3N1V4V0FId3RUbnZnTHlaSUNQNmdXbHNGbnNnekFPMnZhN19ma3lobW5fcGVLcktCb0pPREZNa19XUzFyRUtWVVRTbHp1NVF5WnVEbzJXSzFGQWR3ZFZXbU0?oc=5",
-   "fecha": "2026-12-21T11:04:00-03:00",
-   "resumen": "El Banco Central activó USD 1.788 millones del swap con China para garantizar el pago de deudas en enero    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 2.8,
-   "medios": [
-    "Clarin.com",
-    "Los Andes",
-    "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "Cambios en el Presupuesto 2026: menos para empleo y educación, y más a Vialidad y Defensa",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjF5U2p0N095eXdXc242TkFYVE91VWZlcEF5elBXYWVab3cyVDJDbVc5aTBTbDllUUdBN1FrenpxNmRqa3cyQ0Vpb1VneFNRTFV0bmwtV3p5WGFvaElkaF9IbllKNThLUWJpUG9sbW9mdE1BUm9raDV3blBnb0VnRWllaFRCN24xaHl1SUNUcFNnVEhJRXloSEZVczFBaWVJd285WHFFV1lESkluTmc1R0tjdzVZbFdHc1V0ZUVtZ1BER0NobGREQndIQkVCWkFDTUVyRUVOQmF5Zw?oc=5",
-   "fecha": "2026-12-21T14:05:41-03:00",
-   "resumen": "Cambios en el Presupuesto 2026: menos para empleo y educación, y más a Vialidad y Defensa    MDZ Online",
+   "titulo": "El Banco Nación activó medidas para el sector vitivinícola para la Vendimia",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXpWYlRPUkgwV3JkWFVfcUpjRzJOa3dlN0pWZ0g4N1hLV2t5UFE3UENSNTJHeFhuTjQxVWlVejdmbFE0bzctWWotZVliTzVkd3VMV3JxZDN4Q1dydVQzY1lsZms1ZzVDZmhrRGt0d1lYczROdWI0VlMyM3JaMkQ4c1RHNzVzRW1tSGVoZFJtUnpmb2xORUE5MkYyVExtZi1NdmxFdXVyMG9wZGFsN0M1MG5sdWhYOEZrVjRXaGNRY205dEhzOHEyNmx3?oc=5",
+   "fecha": "2026-12-21T14:00:00-03:00",
+   "resumen": "El Banco Nación activó medidas para el sector vitivinícola para la Vendimia    MDZ Online",
    "medio": "MDZ Online",
    "fuente": "MDZ",
    "categoria": "local",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 2.77,
+   "score": 2.25,
    "medios": [
     "MDZ Online"
    ]
   },
   {
-   "titulo": "El Gobierno aprobó dos nuevos proyectos del RIGI para el sector energético por USD 6.000 millones",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNenppMWxhZmluRGFzZ3V4ZWFBOER6VW5kRTRvb0tjZF9ONnEyVTNlZjBJeTVKRXcxLTgzSjFsWTd5S2otTkt3a2xuVWx0N0ZZXzRiU2JzbW1TdXRZYlVJR3VmNU1abjNkY3R6WHhQZ3lveF95OC1MUndZOF9XZl91bEFkcjY0bE4tQnBrWm9qUUhaczZYbU9MNWJScDRVN0pEaVVhbl9zMmg0ak5vemFFaHdGVkZJbFU1Sk5ZcWR3Z29NTmNjUTN1ajFrRU1BZw?oc=5",
-   "fecha": "2026-12-21T12:57:00-03:00",
-   "resumen": "El Gobierno aprobó dos nuevos proyectos del RIGI para el sector energético por USD 6.000 millones    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
+   "titulo": "Qué cambia para la Argentina cuando suben los bonos y baja el riesgo país",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHhCeEtUU2ltZGxaazZjZ05rS1VoQ0IwZDRpTWZPVWFsRmhtWlNHbE5ZV2xMVmZvTzdwRXFPWHpmbjBQOXBoZkkxd1FnREViWTB0LVpsYVM4bkFyUU1kdzFNamEySkJOakFBOThnU1BhaXJ2SFpxMTVSY3lPaVNRRUFYMUlNSFgzTUMwTnh2QW1TcTVZTmFXRndQWHVDM1k5T1RwV1B5WVQzMFl2a1JqM9IBqgFBVV95cUxOT1JTZTdXRUFiLXdOMmpoMndFRU13anBwcUhCTFlvZVFHRk1xSlRwMlpwSmdqWldheU0xQ25UV0FzUlh5OGlaWTV5WG9RaWtJMXBBMU1Dd1BmLUIxamtTYlBFUTFaQVBpaklqOVp0V3JrTHI0UU5EY0NndFZzUlJyaFpVWDNHXzVGd0pWYng0c3FFNnMwUVdELUE0akZoQnJPT3Y2UWZONGdJUQ?oc=5",
+   "fecha": "2026-12-21T12:45:14-03:00",
+   "resumen": "Qué cambia para la Argentina cuando suben los bonos y baja el riesgo país    Mendoza Today",
+   "medio": "Mendoza Today",
+   "fuente": "Google News Mendoza economía",
+   "categoria": "nacional",
+   "solo_mendoza": true,
    "alcance": "mendoza",
-   "score": 2.74,
+   "score": 2.25,
    "medios": [
-    "Infobae",
-    "La Nación",
-    "Los Andes",
-    "MDZ Online"
+    "Mendoza Today"
    ]
   }
  ],
  "candidatas_argentina": [
+  {
+   "titulo": "La actividad económica cayó 1,8% interanual en octubre, aunque se mantuvo estable respecto de septiembre",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGZySGdPZTJ4eG9GNlhZcXlKV1I4NHBvdWlDaWpBZnlORTFaVDQ4cTM5R1h4MHlvZXloWDRnTWhxT1JobmFFdkxkUGVDZVRoODZuREF3WE5TWDJ0dnlXN2trV1lkRWZ0d29xbUtuYTJsNU83S0lLWjQyUmtWc1JkZm9nX21sd2ZIbXBWZlRjdEZqX1VQTGZXazlpM0hkY2tZVl9kd29Wa3VJLS0xV2s2Y2QwbGp3blFPSmI0?oc=5",
+   "fecha": "2026-12-21T16:43:36-03:00",
+   "resumen": "La actividad económica cayó 1,8% interanual en octubre, aunque se mantuvo estable respecto de septiembre    617 News",
+   "medio": "617 News",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 14.08,
+   "medios": [
+    "617 News",
+    "Agencia de noticias",
+    "Cadena 3 Argentina",
+    "Canal26",
+    "Diario Neuquino",
+    "Diario de Cuyo",
+    "El Economista",
+    "El Nuevo Herald",
+    "El País Diario",
+    "Forbes Argentina",
+    "Hoy Día Córdoba",
+    "Infobae",
+    "LU22 Radio Tandil",
+    "MDZ Online",
+    "Me Lo Dijo Pérez",
+    "Mendoza Post",
+    "Mnews diario digital",
+    "Nexofin",
+    "Patagonia Press",
+    "Política Argentina",
+    "Tendencia de Noticias",
+    "Urgente24",
+    "puntal.com.ar",
+    "Ámbito"
+   ]
+  },
+  {
+   "titulo": "Dólar, inflación y actividad económica: las seis claves del Presupuesto 2027 que aprobó Diputados",
+   "url": "https://www.infobae.com/economia/2026/12/22/dolar-inflacion-y-actividad-economica-las-seis-claves-del-presupuesto-2027-que-aprobo-diputados/",
+   "fecha": "2026-12-22T15:52:31-03:00",
+   "resumen": "La ley sancionada incorpora un acuerdo por los recursos para las universidades nacionales y establece las metas fiscales y las previsiones macroeconómicas con las que el Gobierno planea atravesar el año electoral",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 12.98,
+   "medios": [
+    "Diario Neuquino",
+    "Infobae"
+   ]
+  },
   {
    "titulo": "Tras entrar en recesión, la economía en octubre se mantuvo estancada, según el INDEC – Ricardo Raul Benedetti",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92S0FVRG1OZFlBZ3NrRTRuV3laOG1ieFVTNWtfN2tUYkZ4eFB6TVZKZEtRdHdYV1VrVUd3?oc=5",
@@ -997,38 +1026,48 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 12.05,
+   "score": 10.64,
    "medios": [
-    "América Económica",
     "Clarin.com",
     "Diario 13 San Juan",
     "Howl.link",
     "Impacto Castex",
-    "TeleSol Diario"
+    "Nexofin",
+    "TeleSol Diario",
+    "qpasó"
    ]
   },
   {
-   "titulo": "La economía argentina se estancó en octubre, según datos del Indec",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWwzOEFBVmVGV2xsVENZMGRINV9YbUVIa3FMY011VHcwS3B0M0RQMzV2STFwVTF0NXpiN3p5cUUwdGZUNjFTU1BjTnp3TUN1YXdQcDd2bGZWdUZRaU44Qk5Yb3c0VkplYzZJSExvNVZTTXR1T0ZKTVlRemkxRjRoT3FncEVfVGRWSm1ZY3I3OXFTRDlnS1lQdEFxcE5lS3QzdzN1R1g2akRIMG1x0gGmAUFVX3lxTE1STHJEYWlETzczWVVHWHRzU194Y2F5Y0N1VUw3cExNS0RyZm43NG9vMVJaaWNuSXkydHNndUk2bFRhYl9NSDFlaElBMTNGNlU1ck4yaURwaE0tQTZ3TDBwbWFBbkhFd3hkVkFpR2JXSy04SzhaelJad21DNldpOXFTSUh5cGZlYVNMbGpvdkIzZUI4Mkxic212b0dWVElOS3RoTHlJWXc?oc=5",
-   "fecha": "2026-12-21T17:49:57-03:00",
-   "resumen": "La economía argentina se estancó en octubre, según datos del Indec    Crónica, Comodoro Rivadavia",
-   "medio": "Crónica, Comodoro Rivadavia",
+   "titulo": "La balanza de pagos registró un superávit de US$790 millones en el tercer trimestre y creció la deuda externa",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVVET0V6WEtDRHJFVTR2YWFGSmpRaW13dTRDM2c0cmdNWkkxU1h2bkZvdy1ORmFXcm85VEYtVnMyNDFGZVVQWC1UOUNVMUlndVlkd2w4TlI1UnRDM3JZcTQ0cGlYLTNDbEhTcGNZVzJpMGFxc0EyWDZtdEJLME16NW1HSmlfcXA5M2ZJbmI5NlJlcGJwal9sdFZOblRhV0pyU3l5X0xyWmhsUEduNWRKUmltWXdRSk9OcHVIWmowekZZUTh5cnFpOTNmOTRycFNNVDVV?oc=5",
+   "fecha": "2026-12-22T17:13:19-03:00",
+   "resumen": "La balanza de pagos registró un superávit de US$790 millones en el tercer trimestre y creció la deuda externa    RoadShow",
+   "medio": "RoadShow",
    "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "mendoza",
-   "score": 10.97,
+   "score": 9.44,
    "medios": [
-    "Crónica, Comodoro Rivadavia",
-    "Diario El Sol Mendoza",
-    "El Tribuno",
-    "InfoBaires24",
-    "Los Andes",
-    "NoticiasNQN",
-    "Revista Más Industrias",
-    "Sitio Andino",
-    "revistaenterate.com.ar",
-    "www.libertaddigital.com.ar"
+    "Página|12",
+    "RoadShow",
+    "Ámbito"
+   ]
+  },
+  {
+   "titulo": "Vaca Muerta: YPF y Shell presentaron un RIGI por USD 23.000 millones para explotar petróleo no convencional",
+   "url": "https://www.infobae.com/economia/2026/12/22/vaca-muerta-ypf-y-shell-presentaron-un-rigi-por-usd-23000-millones-para-explotar-petroleo-no-convencional/",
+   "fecha": "2026-12-22T19:27:39-03:00",
+   "resumen": "Del proyecto también participan Pluspetrol (20%) y Gas y Petróleo del Neuquén (10%). Prevé una inversión estimada de USD 23.068 millones entre 2026 y 2051",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 9.07,
+   "medios": [
+    "Infobae",
+    "La Nación"
    ]
   },
   {
@@ -1041,7 +1080,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 9.91,
+   "score": 7.93,
    "medios": [
     "La Nación"
    ]
@@ -1056,7 +1095,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 9.57,
+   "score": 7.64,
    "medios": [
     "LaRepublica.co",
     "MONCLOA.COM"
@@ -1072,59 +1111,109 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 9.38,
+   "score": 7.41,
    "medios": [
     "Facebook"
    ]
   },
   {
-   "titulo": "Dato del Indec: la economía no mejoró en octubre y acumula cuatro meses consecutivos de caída interanual",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWk9vUU9STjNlcnVMMGYtLTJyMXZnTTZyMUs3bVVrcnNuR3BNcWVRcUxSSXh4V3c3UWp3UVB3WEdyUTI4d19zXy02aWNySW1Eei1IaThPeldna2F1RS1zMW5kaFR2R0lzWjNPb0R2Nl9sM2NCemoyaFV3MVZqcU1fRjZnOGEybTZlLUxzb2hjbV9wVS1jRlQzWFJfemNSNlpmSXpIQmRkUW5wTXdJWVFNTXlReFhReEZXbUpGR2J2bm9nVGl3TUJ0TmZxMzQ1ZWVvYXlVUA?oc=5",
-   "fecha": "2026-12-22T04:01:32-03:00",
-   "resumen": "Dato del Indec: la economía no mejoró en octubre y acumula cuatro meses consecutivos de caída interanual    Diario del Oeste",
-   "medio": "Diario del Oeste",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 8.96,
-   "medios": [
-    "Border Periodismo",
-    "Diario Huarpe",
-    "Diario del Oeste",
-    "La Nación",
-    "Nuevo Diario de Salta"
-   ]
-  },
-  {
-   "titulo": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGhHS0hzREJxSlVELWxTd2FlWU1iZE4yR0E1aERCYU1wUmxwN01CSjlSRUJraGc5QUNJTTFiTHI1MVBISTFJSWl1YW9Hd3pLRTlBUXdCVzZhT3MzVnNkWnBCZTR0WHo2U19XbHBfVmZqVUFFUGhUXzdoeW85TVZtT2gyM2c2aWc4RTJEbnYxWUs3OVNUUDh3V2hYbnAtcHNQWWNYZjdvWTVhSlhsMHdr?oc=5",
-   "fecha": "2026-12-22T02:33:04-03:00",
-   "resumen": "La actividad económica se estanca y cae un 1,8% según el INDEC (mobile)    Mendoza 24",
-   "medio": "Mendoza 24",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 7.68,
-   "medios": [
-    "Mendoza 24",
-    "San Nicolás"
-   ]
-  },
-  {
    "titulo": "Argentina ante una paradoja: crece la actividad, cae el empleo formal y las PyMEs esperan",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajVQTUNvcEJTc3Qtd3BaVXM2Yzh0Z2lES1UyUFVpQkE2RVllZVhYcVYyNFZFSmFZbS1oQjZURXlvZFVfNTFGR1cxOUxUQUdVMFBFRnVXMG9Jc0F2aVJnVUwwMWFOWVo2a2NKRWI4Umc3N0s4d09XclVnSEFOeVp2TENrSzU1aEhMNDFaT3AxRzVWaXFHVWc?oc=5",
-   "fecha": "2026-12-22T11:44:52-03:00",
+   "fecha": "2026-12-22T17:49:04-03:00",
    "resumen": "Argentina ante una paradoja: crece la actividad, cae el empleo formal y las PyMEs esperan    Agrositio",
    "medio": "Agrositio",
    "fuente": "Google News economía argentina",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 7.56,
+   "score": 7.1,
    "medios": [
     "Agrositio"
+   ]
+  },
+  {
+   "titulo": "El riesgo país subió, pero cerró por debajo de los 800 puntos",
+   "url": "https://www.lanacion.com.ar/economia/las-acciones-y-los-bonos-argentinos-resisten-a-las-bajas-en-las-bolsas-globales-nid22122026/",
+   "fecha": "2026-12-22T14:57:23-03:00",
+   "resumen": "Mientras los bonos operaron mixtos, las acciones argentinas tendieron al alza en un contexto internacional poco favorable por las nuevas restricciones a la exportación de chips en Estados Unidos",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 6.9,
+   "medios": [
+    "Clarin.com",
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "El riesgo país volvió a acercarse a los 800 puntos y las acciones argentinas extendieron su racha alcista",
+   "url": "https://www.infobae.com/economia/2026/12/22/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-extendieron-su-racha-alcista/",
+   "fecha": "2026-12-22T18:37:19-03:00",
+   "resumen": "El MSCI Merval ganó 0,6%, para encadenar cuatro ruedas positivas. El indicador de JP Morgan avanzó a 793 puntos. Las acciones tecnológicas cayeron fuerte en Nueva York. El dólar siguió a $1.655 en el banco Nación y el BCRA compró USD 17 millones en el mercado",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 6.34,
+   "medios": [
+    "Infobae",
+    "Página|12"
+   ]
+  },
+  {
+   "titulo": "La economía argentina se estancó en octubre, según datos del Indec",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWwzOEFBVmVGV2xsVENZMGRINV9YbUVIa3FMY011VHcwS3B0M0RQMzV2STFwVTF0NXpiN3p5cUUwdGZUNjFTU1BjTnp3TUN1YXdQcDd2bGZWdUZRaU44Qk5Yb3c0VkplYzZJSExvNVZTTXR1T0ZKTVlRemkxRjRoT3FncEVfVGRWSm1ZY3I3OXFTRDlnS1lQdEFxcE5lS3QzdzN1R1g2akRIMG1x0gGmAUFVX3lxTE1STHJEYWlETzczWVVHWHRzU194Y2F5Y0N1VUw3cExNS0RyZm43NG9vMVJaaWNuSXkydHNndUk2bFRhYl9NSDFlaElBMTNGNlU1ck4yaURwaE0tQTZ3TDBwbWFBbkhFd3hkVkFpR2JXSy04SzhaelJad21DNldpOXFTSUh5cGZlYVNMbGpvdkIzZUI4Mkxic212b0dWVElOS3RoTHlJWXc?oc=5",
+   "fecha": "2026-12-21T17:49:57-03:00",
+   "resumen": "La economía argentina se estancó en octubre, según datos del Indec    Crónica, Comodoro Rivadavia",
+   "medio": "Crónica, Comodoro Rivadavia",
+   "fuente": "INDEC Cuyo (GN)",
+   "categoria": "oficial",
+   "solo_mendoza": false,
+   "alcance": "mendoza",
+   "score": 6.28,
+   "medios": [
+    "Crónica, Comodoro Rivadavia",
+    "Diario El Sol Mendoza",
+    "El Tribuno",
+    "InfoBaires24",
+    "Los Andes",
+    "NoticiasNQN",
+    "OPI Santa Cruz",
+    "Revista Más Industrias",
+    "Sitio Andino"
+   ]
+  },
+  {
+   "titulo": "La Corte Suprema avaló la readecuación de cuotas de créditos UVA",
+   "url": "https://www.ambito.com/economia/la-corte-suprema-avalo-la-readecuacion-cuotas-creditos-uva-n6358785",
+   "fecha": "2026-12-22T17:51:00-03:00",
+   "resumen": "El máximo tribunal dejó firmes casi una veintena de sentencias que ordenaron modificar las condiciones de préstamos hipotecarios ante el desfasaje entre la inflación y los ingresos de los deudores.",
+   "medio": "Ámbito",
+   "fuente": "Ámbito",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 6.22,
+   "medios": [
+    "Ámbito"
+   ]
+  },
+  {
+   "titulo": "La CGT evaluó el impacto del paro mientras crece el desempleo y cae el salario real",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0Q0NWtOSEZYRU9pZnRjcEdmNFMyQWltZkVYTzRMdDR3Z3JyRmJEOU5NMUJkVmpwSFdnYUpleEo2RFRzNDV0anhqb3BZNHdSbmwxd01YS29FR093cms2R210NE5yNFM0TGxoVlB4QkdpVmFTZWhJcXZ1Uk1RU2gwaTJHaTdkWVh6b2V6Yk16RGFPSnRjWkxlX3lCRkxJZVloMzV1cTNVSlY3Nl9sN2xDZHVmdVdycWVSa1NueWlXVDU?oc=5",
+   "fecha": "2026-12-22T11:21:17-03:00",
+   "resumen": "La CGT evaluó el impacto del paro mientras crece el desempleo y cae el salario real    Página|12",
+   "medio": "Página|12",
+   "fuente": "Página/12",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.9,
+   "medios": [
+    "Página|12"
    ]
   },
   {
@@ -1137,7 +1226,7 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 7.14,
+   "score": 5.66,
    "medios": [
     "0221"
    ]
@@ -1152,22 +1241,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 6.7,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Consumo deprimido: luego de otro año de caída en las ventas, los analistas no esperan un repunte en 2027",
-   "url": "https://www.ambito.com/economia/consumo-deprimido-luego-otro-ano-caida-las-ventas-los-analistas-no-esperan-un-repunte-2027-n6357078",
-   "fecha": "2026-12-22T07:00:00-03:00",
-   "resumen": "La pérdida de poder adquisitivo, el deterioro del empleo y las dificultades para acceder al crédito condicionan la recuperación. Mientras los hogares ajustan sus compras, las empresas buscan adaptarse a un mercado más chico.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 6.68,
+   "score": 5.32,
    "medios": [
     "Ámbito"
    ]
@@ -1182,9 +1256,54 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 6.59,
+   "score": 5.21,
    "medios": [
     "La Nación"
+   ]
+  },
+  {
+   "titulo": "Del control de precios al RIGI: el Gobierno rediseña el Ministerio de Economía y elimina 127 cargos",
+   "url": "https://www.lanacion.com.ar/economia/del-control-de-precios-al-rigi-el-gobierno-redisena-el-ministerio-de-economia-y-elimina-127-cargos-nid22122026/",
+   "fecha": "2026-12-22T16:50:06-03:00",
+   "resumen": "La reorganización anunciada por Federico Sturzenegger alcanza a seis secretarías; qué estructuras se suprimen y cuáles se crean",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.19,
+   "medios": [
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "Exportaciones: la agroindustria alcanzó un récord histórico de US$54.092 millones",
+   "url": "https://www.lanacion.com.ar/economia/campo/exportaciones-la-agroindustria-alcanzo-un-record-historico-de-us54092-millones-nid22122026/",
+   "fecha": "2026-12-22T16:22:22-03:00",
+   "resumen": "Entre enero y noviembre se enviaron al exterior 117 millones de toneladas, un 11% más que en igual período de 2025; en valor hubo una mejora del 14%",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.12,
+   "medios": [
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "Consumo deprimido: luego de otro año de caída en las ventas, los analistas no esperan un repunte en 2027",
+   "url": "https://www.ambito.com/economia/consumo-deprimido-luego-otro-ano-caida-las-ventas-los-analistas-no-esperan-un-repunte-2027-n6357078",
+   "fecha": "2026-12-22T07:00:00-03:00",
+   "resumen": "La pérdida de poder adquisitivo, el deterioro del empleo y las dificultades para acceder al crédito condicionan la recuperación. Mientras los hogares ajustan sus compras, las empresas buscan adaptarse a un mercado más chico.",
+   "medio": "Ámbito",
+   "fuente": "Ámbito",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 5.1,
+   "medios": [
+    "Ámbito"
    ]
   },
   {
@@ -1197,40 +1316,85 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.96,
+   "score": 4.78,
    "medios": [
     "Infobae"
    ]
   },
   {
-   "titulo": "Luis Caputo y la UIA avanzan en una propuesta para bajar impuestos a las pymes industriales: qué contempla",
-   "url": "https://www.ambito.com/economia/luis-caputo-y-la-uia-avanzan-una-propuesta-bajar-impuestos-las-pymes-industriales-que-contempla-n6358278",
-   "fecha": "2026-12-21T19:34:00-03:00",
-   "resumen": "Los industriales cierran el año con una mejora en el vínculo con el Gobierno. Entre las iniciativas que presentaron al Ministro de Economía, plantearon recuperar un esquema similar al del Decreto 814, que permitía computar parte de las contribuciones patronales a cuenta del IVA.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
+   "titulo": "El consumo masivo creció por segundo mes consecutivo en noviembre, pero acumula una caída de 1,9% en 2026",
+   "url": "https://www.lanacion.com.ar/economia/el-consumo-masivo-crecio-por-segundo-mes-consecutivo-en-noviembre-pero-acumula-una-caida-de-19-en-nid22122026/",
+   "fecha": "2026-12-22T16:15:40-03:00",
+   "resumen": "Las ventas aumentaron 1,8% interanual, impulsadas por los comercios de cercanía, farmacias y compras por Internet; los supermercados volvieron a registrar una contracción",
+   "medio": "La Nación",
+   "fuente": "La Nación",
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.59,
+   "score": 4.77,
    "medios": [
-    "Mnews diario digital",
-    "Ámbito"
+    "Clarin.com",
+    "La Nación"
    ]
   },
   {
-   "titulo": "Bianco comparó el desempleo con la pandemia: el INDEC midió 8,3%, el pico de la era Milei",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTYyVEN5UTdpbUp6ZDQ4VkRnV0ZxMFRyeERjenJjeVIwWm04R3Q3Wmo5NnJfVHJkdm9BNTlMSjV1YWZXM1RuUjdSMzIzdTNSWF82TEh4MHJJaWRqNWlZVC1mdi1UZEJqbDg1dzZyWUlPaTRVVXdQdGx4VVJqUmkycldLeEJjTnZtZlJvVEtLcUdzX3dpcVZDenhqZ1JBUWZfcDhtYzBkWEM3QjRpeEhGNzRpUTBoTV93bWdDVmRwWDJ5czlwa2Z5Uw?oc=5",
-   "fecha": "2026-12-21T15:05:00-03:00",
-   "resumen": "Bianco comparó el desempleo con la pandemia: el INDEC midió 8,3%, el pico de la era Milei    El Argentino Diario",
-   "medio": "El Argentino Diario",
-   "fuente": "INDEC Cuyo (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 5.59,
+   "titulo": "El riesgo país perforó los 800 puntos y la actividad económica se estancó en octubre",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU1N5NjhnaVRXOFZVT1dfUmpqYTJ2R1drcXdrbG1iOW14Y3RPTE51RURKMTlVSDNTNHFJT3RlaG5zZUxoMHRvNlVVVzlMUUxNVk5XTzdYQnJhbUoxVkRGUFY4UUNaemVDTzlLNkdadmcxNlpKZXZyQmhPSTRKUEphbkdKcFIwcks4bVlVNnZPYnRST0lUcU9wT2R5dERfOEUtbjdRWlZnN21icTdyNWFfdzBvZU9FVzRoSnJFTEZPLVpHX2hiSXd3WUx4emE3RnhCcldtLW9RdHBYSFnSAeABQVVfeXFMT1VjUXU3QzFBVGN4a0sxLTlybmxsQ2Q1QVBlalIzbzlnZWpEUnpsU3R3Mkljc3VOOFozN0VOeHRqT1JCN2RWLWUtSTdzMjhmRHpoYkhWX295SmpXWkVxaEJYakc5bDlFU0loZ2hUd0w0U1hSQnRIeTltd0o3Rzg5MEMyRUhpNGxTMXVlQjhPaDVMOF9qVlpyR001Z1FVMlBubWI1ME9jd085Ql90SW9MaGRRd0F0Q3FIRXBPYkRJYWI1MW1HbmFLeFliSFJMWVZGSTVlRV9VV0U3ZllERWI0ZjI?oc=5",
+   "fecha": "2026-12-22T18:39:07-03:00",
+   "resumen": "El riesgo país perforó los 800 puntos y la actividad económica se estancó en octubre    Cadena 3 Argentina",
+   "medio": "Cadena 3 Argentina",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.53,
    "medios": [
-    "El Argentino Diario"
+    "Cadena 3 Argentina"
+   ]
+  },
+  {
+   "titulo": "Sigue creciendo la cantidad de dólares que los argentinos guardan “debajo del colchón”",
+   "url": "https://www.lanacion.com.ar/economia/sigue-creciendo-la-cantidad-de-dolares-que-los-argentinos-guardan-en-bajo-el-colchon-nid22122026/",
+   "fecha": "2026-12-22T17:39:45-03:00",
+   "resumen": "El stock atesorado fuera del sistema llegó a los US$287.699 millones al fin del tercer trimestre, según el Indec; la cuenta corriente fue superavitaria y la posición internacional neta de la Argentina siguió acreedora",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.42,
+   "medios": [
+    "La Nación"
+   ]
+  },
+  {
+   "titulo": "Todo lo que hay que saber sobre el Súper RIGI: qué proyectos podrán acceder y cuál es el monto mínimo para ingresar",
+   "url": "https://www.infobae.com/economia/2026/12/22/todo-lo-que-hay-que-saber-sobre-el-super-rigi-que-proyectos-podran-acceder-y-cual-es-el-monto-minimo-para-ingresar/",
+   "fecha": "2026-12-22T16:53:11-03:00",
+   "resumen": "La norma establece beneficios impositivos, aduaneros y cambiarios por 30 años para iniciativas tecnológicas e industriales desde USD 1.000 millones, e incorpora condiciones de contratación local y sanciones más estrictas",
+   "medio": "Infobae",
+   "fuente": "Infobae",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.33,
+   "medios": [
+    "Infobae"
+   ]
+  },
+  {
+   "titulo": "De cara a 2027, crece el pesimismo industrial y se enfría el optimismo de los supermercados",
+   "url": "https://www.lanacion.com.ar/economia/de-cara-a-2027-crece-el-pesimismo-industrial-y-se-enfria-el-optimismo-de-los-supermercados-nid22122026/",
+   "fecha": "2026-12-22T16:25:31-03:00",
+   "resumen": "Las fábricas prevén menos producción y empleo, mientras las grandes cadenas moderan sus expectativas; la falta de demanda sigue siendo el principal obstáculo",
+   "medio": "La Nación",
+   "fuente": "La Nación",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.28,
+   "medios": [
+    "La Nación"
    ]
   },
   {
@@ -1243,7 +1407,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.46,
+   "score": 4.27,
    "medios": [
     "Últimas noticias económicas y financieras"
    ]
@@ -1258,9 +1422,55 @@
    "categoria": "oficial",
    "solo_mendoza": false,
    "alcance": "nacional",
-   "score": 5.33,
+   "score": 4.14,
    "medios": [
     "Diario Río Negro"
+   ]
+  },
+  {
+   "titulo": "Ganar en dólares y gastar en pesos: cómo afecta el tipo de cambio a tu presupuesto en México",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNci13dTFsN1BsSDFMT3UyYnVxc1h6RkRGYlZiMnh0Uld3NmcwcGVqeGVHRlExMjFBZTI1ZUphVW5DVk5haEd1ZGE5MHZNZ0FQX2JaNlBMY2djVEhOeWVGNk9pSzlMeWg4OUNaRnhZcUpzM1hheWZoVWgzZ3o2TVhHbUZtV1VXME9kcWNabUxORldRVGdvM3JTTFVodzI0S212ekYzVWpvOGQtV2g2eUJUVmxoc0QtZExGUFNCMjJsM2FuUlQ5Yl9TOVdCNWRVNndoOWdBZ0x30gHwAUFVX3lxTE9OTUR6dWxjRHBKcjNIamhOQ05CSUlJX3YyZUhobmRyMWstZGNSN1RaZy1aTkVEejZjbllxa3pMV2JoeVdDNldtVV8yLW9iNVk4OV9aTVpUWWFPLXRrS0ZvdzV6cXBERk1OdWJCSGk1V1RtendEMDR0N3JlVjFZQm5jXzdlVmVPOFkxTDY5ZDNDenZCNWJyQkh4cFFkb3pTTE9fc18zYllNZlV6NWRMUTlXYU1mQWZ1ckJONE9FdmcxREpaeUVTcjdfRHRBMEJ1ckpLTDhLSXBRdWpvUlk1ak5mdW9TT0lXZi1zcXBwbEFXZA?oc=5",
+   "fecha": "2026-12-22T15:11:57-03:00",
+   "resumen": "Ganar en dólares y gastar en pesos: cómo afecta el tipo de cambio a tu presupuesto en México    El Cronista",
+   "medio": "El Cronista",
+   "fuente": "El Cronista",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.13,
+   "medios": [
+    "El Cronista"
+   ]
+  },
+  {
+   "titulo": "En cadena nacional, Milei pronosticó crecimiento económico y menos inflación para 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUZYODI2V3Q4ZUIzN0doVUtCQWJQNUUyUFlsaG9WWlVJMUF6OTR6VHNmMDVIaVY0NGthak1IRjlVY21wMjlMV21IRWxCMFJJSEN1RFBNV21kR2FqNl9EQlAyb1QzNnlENVlZMjNUbk9jZ0UyS2ZaOWpXODNKZGN6dUY3LUM4LWFSaWZHYVZMZUNhamRhaVhrcTY3UW5sSVJkVVZHTl9WNF9GY3J6b3BiR1dzT3IzRm5T?oc=5",
+   "fecha": "2026-12-22T21:00:34-03:00",
+   "resumen": "En cadena nacional, Milei pronosticó crecimiento económico y menos inflación para 2027    Diario Huarpe",
+   "medio": "Diario Huarpe",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 4.04,
+   "medios": [
+    "Contexto Tucumán",
+    "Diario Huarpe"
+   ]
+  },
+  {
+   "titulo": "Argentina: Exportaciones récord, dólares que se van y una economía que no termina de derramar",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzNXTldrUkZaSmQ3SzFsVWVPX2hQMFBQU1EzQzlEb3JUQkN1b3Zpc0VlYzZRT0NGc2owSXFTNTdWaG9aMVZvZHAtRWRTWTFBYjNWQ2NZdzlURVV1MUxETkltOUFDempjZEpKWWdVeDhMX3NYQ1pnaGlsOWVDVTluVVFlVlBJQnh0M21lN0htSDVIM3N0QVFITEFFRUFFQUd3OGh2SGRjc25VdnpHM2ZsVUJwRlJOLXlS?oc=5",
+   "fecha": "2026-12-22T13:04:35-03:00",
+   "resumen": "Argentina: Exportaciones récord, dólares que se van y una economía que no termina de derramar    El Cronista | Chascomús",
+   "medio": "El Cronista | Chascomús",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.89,
+   "medios": [
+    "El Cronista | Chascomús"
    ]
   },
   {
@@ -1273,7 +1483,7 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.23,
+   "score": 3.84,
    "medios": [
     "Infobae",
     "Mnews diario digital"
@@ -1289,40 +1499,85 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 5.22,
+   "score": 3.84,
    "medios": [
     "Infobae"
    ]
   },
   {
-   "titulo": "El INDEC confirmó que la actividad no creció en octubre y que la industria y el comercio cayeron",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1NvUHpnd1lhRkdXNFJZSVZ5bndYSm4zZ0xjZU5pYlk4c3NDU1lmbF9ad094RUlrMW1zZmlZWlE4Yk1fcC1SX2Y3STVQMHlZYVJrT1J0dDMzLUFFbmRHR1FIemp4TVpnRzgwb2VQdkFpOTUxcXZjc3E1TF9VV2kyMkRvY1Ytc2VuT2w2R2pEWjdqbGdhcktzN1NuQmRDeDF5NElOWlpITDdzeUVzV3U0VkJEckxFVHF1dG0zRmZScGlTWWFOcHdHX3lPN3VnVWsyaGhxdGo0OVl5YVFxWnZyU2RFaG9jVllKQ2NTalJ2ZkE?oc=5",
-   "fecha": "2026-12-21T22:06:11-03:00",
-   "resumen": "El INDEC confirmó que la actividad no creció en octubre y que la industria y el comercio cayeron    Los Primeros TV",
-   "medio": "Los Primeros TV",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
+   "titulo": "El Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk5wRjUwRGRqaXBWdkhrZzdCSEVSQnRySGNGNEgyLUhwR1pLNzBxUzEyVjBhcHJybkdfWG9rRGJtMzFYYS1JRmR0dkFaLTd6N0JpcVRIcjJsLWlwdVRRQnE0Nlk4aEVrbklrd0FnMXRBblA5ZEZqeW5sS0tGVV9mVDhWWFF0WFBhTnhpVU81WDkyMHpFS0NfU1E4a2MwZUhXajhaQkJ2U1NvSjNSUG9YaHpSYUw2aDJUTHE2WGlhdklmS2dmS2NOM0g5aTlDV0hibEt0R0R1UVdIRUV1ZE9SbVBzR0lwd0RraFhmNDRkUV8?oc=5",
+   "fecha": "2026-12-22T10:51:34-03:00",
+   "resumen": "El Central compró dólares y las reservas superaron los US$52.000 millones por primera vez desde 2019    MDZ Online",
+   "medio": "MDZ Online",
+   "fuente": "MDZ",
+   "categoria": "local",
    "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 4.72,
+   "alcance": "mendoza",
+   "score": 3.81,
    "medios": [
-    "Los Primeros TV"
+    "Infobae",
+    "MDZ Online"
    ]
   },
   {
-   "titulo": "EMAE de octubre: qué espera el mercado del dato de actividad que publica hoy el INDEC",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMklMR3o2UE9kb1JwSGV3bFFMNHllek9NZVFTVTMxVXBmMVdpSXZZNldLS2NrbWhUdWRxUkNCS19FZi1zV0x5SjZFeFE3LUd0X3FhMmc0dDhjeGE4R1BJaHVPTThfNDktdHZyWm5vRGRuSnVmdHVWSmdQMFBqdGN6ekVKaXhlQlFpbk5KSENkbDFzTmZ0cldGWE5vYlltb1p0d1pvZ0prQzgyLW9RbVRBeUozOVRrVmlvVEtQT3Y4NXJrUHhqUjhrZTJKSDVxUFVDVmpsS0RvTdIB8gFBVV95cUxPS19ib0pmWHlTR1NqbXNaek5ZREVOQVZla0w2U29WWnNoN2FOaEZKbEFKT0hSak1Rb29WcGFXMzMtOE1wdERyUkVXVnpjU3U1VXpHZkx0b2hrSkk5eTBwZ1c0TGQ5bmJDOEUwWGs5NmdDYjYwcTVnZFlRVnJmdHJPOTk1RXV4QlBqYWFWcXI3Tm5ydEQtekZLSjJxMkd2cXpZRXRodEViWWlEVmpuVW8xU25Xc01veEpkUjUwMWxyYVNHdGdkU211dEpMN2I1MGc1MUpXQ0RsOTdlM0VhdzJ4VUthMWJYbDdyYXh3MlZ6dWpPQQ?oc=5",
-   "fecha": "2026-12-21T13:40:29-03:00",
-   "resumen": "EMAE de octubre: qué espera el mercado del dato de actividad que publica hoy el INDEC    El Cronista",
-   "medio": "El Cronista",
-   "fuente": "INDEC/BCRA (GN)",
+   "titulo": "RDEco: por qué una inflación del 1,5% no significa que la economía esté estabilizada",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUtPMVAwdTYyQ3QybzRGd1ZCUFBFWVVJZnU0Smp6WFJCaDhFTGVnY3NNOHo4Z3NVd1lxS0JSMlJ5MXNDenVzbG1WMnhIT2tSN1VEU3NVU0VKbTdpekZWYlVwWWtZUTN4ZUJVYlR3NC1OVFduQmU2SzU1QndBeHBJeDhZamI5bXRPWXEybGxsR2g5RHdXTmFydHlsOHNzSHdLNUhlOHc1d0FaU1lTRWtjNlVyenpqMEJHVTRpVXB4YXFXZUpqTHZN?oc=5",
+   "fecha": "2026-12-22T20:11:55-03:00",
+   "resumen": "RDEco: por qué una inflación del 1,5% no significa que la economía esté estabilizada    Perfil",
+   "medio": "Perfil",
+   "fuente": "Google News economía argentina",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.77,
+   "medios": [
+    "Perfil"
+   ]
+  },
+  {
+   "titulo": "La confianza de los industriales cayó a mínimos de 2026: volvieron a empeorar expectativas de demanda y producción",
+   "url": "https://www.ambito.com/economia/la-confianza-los-industriales-cayo-minimos-2026-volvieron-empeorar-expectativas-demanda-y-produccion-n6358800",
+   "fecha": "2026-12-22T18:26:00-03:00",
+   "resumen": "El consumo interno insuficiente se mantuvo como el principal factor que limita la producción, aunque creció la preocupación sobre la demanda externa insuficiente y la incertidumbre económica.",
+   "medio": "Ámbito",
+   "fuente": "Ámbito",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.61,
+   "medios": [
+    "Ámbito"
+   ]
+  },
+  {
+   "titulo": "Bianco comparó el desempleo con la pandemia: el INDEC midió 8,3%, el pico de la era Milei",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTYyVEN5UTdpbUp6ZDQ4VkRnV0ZxMFRyeERjenJjeVIwWm04R3Q3Wmo5NnJfVHJkdm9BNTlMSjV1YWZXM1RuUjdSMzIzdTNSWF82TEh4MHJJaWRqNWlZVC1mdi1UZEJqbDg1dzZyWUlPaTRVVXdQdGx4VVJqUmkycldLeEJjTnZtZlJvVEtLcUdzX3dpcVZDenhqZ1JBUWZfcDhtYzBkWEM3QjRpeEhGNzRpUTBoTV93bWdDVmRwWDJ5czlwa2Z5Uw?oc=5",
+   "fecha": "2026-12-21T15:05:00-03:00",
+   "resumen": "Bianco comparó el desempleo con la pandemia: el INDEC midió 8,3%, el pico de la era Milei    El Argentino Diario",
+   "medio": "El Argentino Diario",
+   "fuente": "INDEC Cuyo (GN)",
    "categoria": "oficial",
    "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 4.55,
+   "alcance": "mendoza",
+   "score": 3.6,
    "medios": [
-    "El Cronista",
-    "San Nicolás"
+    "El Argentino Diario"
+   ]
+  },
+  {
+   "titulo": "Banco Plata va por las Pymes: qué ofrece Plata Negocios, con qué condiciones y en qué mercado entra",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMWg5X1BJbXJGWHJGTVNNZFgtSHhDanZpclBQWG5Vb3FWTHQ2R0FNcWZ2TW1qdkNpLW1FZlFWc1ZqaDRMZEhFeXZuYUlRTmVwWGFMeE9ZQ0FvaVFoS3FPcDVidkxqWlY0S2phRzhHYVNJcFhOSzdvVDRmNEhPN1UzU2ZSbFNOU1RZRGJ3UHkwWlA1YnZnbnNiQUg3N2RxMzRSTWlmNXBaZmFnRk4td2hDNUlCaW0zRVJXRVJaSXBDNk5uaEVBTXN0a0dpZ25lQ3FIMHNWOVNIM3NYUjlZT0htMDBR0gH8AUFVX3lxTE5zeVNPeG54cnNpNC0tUnhDanpwYzljd2RLbzJYTDg5NmU3Tm84enlia28xQU8zSFVOMWVGNGdWNTdnWXpUa3pIMEtPZS1NSFFRRUpiMDJnREd5NmdLdmtjb3BWdDJ2MGhlcnBkTEs0VWVBNU1lUThIanU2UHFZVHhmdnk3b1hVY3FSclc4b21KZlFnNjYtWnQ5VVIwOXhsVXJPRjZheVlUelFkeUMxUS1HRm9iSnhLc1pYUGVtN2FodEJhdk94SS1EcmhHZVZ0UVVzdnN1bWNFU3p5NUE1eWpBbUJHTlFjem1ENlFwRkNDaXJTMjVnMHZfQThxbA?oc=5",
+   "fecha": "2026-12-22T17:05:34-03:00",
+   "resumen": "Banco Plata va por las Pymes: qué ofrece Plata Negocios, con qué condiciones y en qué mercado entra    El Cronista",
+   "medio": "El Cronista",
+   "fuente": "El Cronista",
+   "categoria": "nacional",
+   "solo_mendoza": true,
+   "alcance": "nacional",
+   "score": 3.48,
+   "medios": [
+    "El Cronista"
    ]
   },
   {
@@ -1335,25 +1590,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.41,
+   "score": 3.43,
    "medios": [
     "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Sindicatos realizan huelga en Argentina en reclamo al gobierno de Milei por salarios y empleos",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFJlbFdNcUdJbkE1ZGVMS3JsV1NaY1dZNG4xdDlxYUY1S25za3JhWXNSYzdNN3dTbWEtUVR6bjgzY3lXVjY3dkg1VmtPWHZlZ1hoWmVLQzd0VzFRcEM4SDdCRTgza2wtQ0lNRWh2Q3pQN1dpOVh2dVRWQUF0T1luU013cG42ZmR1eWF6dDBhOUdCU0cwQndwRExEazdndlBpSXY3VnZEVGVlS3dWRlljRlU3ckIyMmNtMUVfVHNyTURaRmNyUzh5TlZ5Nlpqd2PSAdQBQVVfeXFMT0pMRkpXb2JkWjIzdm13WkYzZ3VxMlBfclhvckRDTFRlYTQ4aW1wejJCOVZXbmdxTEJ5VVFJeTc5R3FJRUp3Um8yak44V0twWUwwSjFobkQ5UUhDcmVucnY3ZHNxWWY1MXA4cExGSE5RYlVxd0lreXFxTWdSMXJwRDZ6Zk5sSV9lWkFWWFhCUHEzVHoxaXRKZzluRmE1bWRlTzdlYWswUkNsdS03aVlQTG5lM2FxTWloRDhiUV8tSXJsNTh6U3AtU3RmaVdjdjB5RDI1Sm8?oc=5",
-   "fecha": "2026-12-21T12:47:00-03:00",
-   "resumen": "Sindicatos realizan huelga en Argentina en reclamo al gobierno de Milei por salarios y empleos    www.ecotvpanama.com",
-   "medio": "www.ecotvpanama.com",
-   "fuente": "Empleo/SIPA Mendoza (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 4.34,
-   "medios": [
-    "Yahoo Finanzas",
-    "www.ecotvpanama.com"
    ]
   },
   {
@@ -1366,257 +1605,9 @@
    "categoria": "nacional",
    "solo_mendoza": true,
    "alcance": "nacional",
-   "score": 4.31,
+   "score": 3.33,
    "medios": [
     "Infobae"
-   ]
-  },
-  {
-   "titulo": "El gobierno francés aprobó el presupuesto de 2027 con un fuerte ajuste fiscal de 58.000 millones de euros",
-   "url": "https://www.ambito.com/economia/el-gobierno-frances-aprobo-el-presupuesto-2027-un-fuerte-ajuste-fiscal-58000-millones-euros-n6358285",
-   "fecha": "2026-12-21T16:55:00-03:00",
-   "resumen": "Sin mayoría propia, el primer ministro de Francia apeló a un recurso constitucional que le permitió esquivar el voto parlamentario. La meta es llevar el déficit público a 5% del PBI el año próximo.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.07,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "¿Jujuy tiene uno de los desempleos más bajos del país? El dato del INDEC que pide cautela",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlp4TDYyWEliT0JLVkhCZnRmV0ZMRlM2R3B3cGdyMlBNUDVDZGk4Q3l2YkxMaVQ3Z2RENVZaUi1vVU54TVctQmtEc2hBVjNrbG1KeVBRdmNQakpqQ2tOOFRIY1hLTmk0TW41WWtCdy1abHZCZGVoMmJ3dl9WcF92YW1lZkhUWjZrNF8talhhYVk2N001c0NsbXZDSDA5S1VKRjhlMktZT21LdHlDRV85NTl5RzEwcHZYOGdNWDhqTVk4RlEwWkdtbVBVT2JTeDBNRVVNVXFpeHJoV1ZNSU1tN1B3?oc=5",
-   "fecha": "2026-12-21T09:33:16-03:00",
-   "resumen": "¿Jujuy tiene uno de los desempleos más bajos del país? El dato del INDEC que pide cautela    Qué Pasa Jujuy",
-   "medio": "Qué Pasa Jujuy",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 4.06,
-   "medios": [
-    "Qué Pasa Jujuy"
-   ]
-  },
-  {
-   "titulo": "Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y llegaron casi US$4800 millones",
-   "url": "https://www.lanacion.com.ar/economia/campo/boom-de-dolares-las-exportaciones-de-carne-vacuna-crecieron-un-345-en-valor-y-llegaron-casi-us4800-nid21122026/",
-   "fecha": "2026-12-21T16:42:02-03:00",
-   "resumen": "Entre enero y noviembre se embarcaron 690.351 toneladas peso producto, un 5,1% más que en igual período de 2025; la recuperación de los precios internacionales impulsó la facturación de la industria frigorífica",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.03,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "Qué le pidió la UIA a Caputo y cuáles son las medidas bajo análisis",
-   "url": "https://www.lanacion.com.ar/economia/caputo-se-reunion-con-la-uia-nid21122026/",
-   "fecha": "2026-12-21T14:10:33-03:00",
-   "resumen": "La entidad presentó un plan para reducir la carga impositiva a las pymes y mejorar su competitividad; el Gobierno evaluará el impacto fiscal; también se discutieron medidas antidumping y la participación de proveedores locales en proyectos del RIGI",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 4.01,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "Cuánto aumentan las jubilaciones de Anses en enero de 2027, tras el último dato de inflación",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnM2ZVV1ZnhmejdrV1h4M2kybXNMODh3MkZpV1g0VTQ2M0pvRnRwTm10cWhDZnNrQkotVzFkcUpFZlVsR2lvaFloX05jNnhmeFFIR21zNFgwNFdSSHdLS0tXWGU2V01hdFQ1cFE0bDNYc195UHhUallzMG5GSGZUaVBpSHRCclBWTjJWVlQzc19aSnZiT2ptS3AwX09DRHJTNjMyaFBEYzRjcnhJbDNuSHAwZnXSAboBQVVfeXFMTWRlbzgtbFF3WWZTWFJ3elV3bDBXRm04U3RZZ01NWkJic1N2bUM1Z3ZjdGt2Zjg4YUxZTnVjYURwVUJfRC1Rcm1xOFBNMklHbXFFeUNmckxHMV9nbnBEMDBfSlBVUW1TWUlTa010UWNMaFQ4SEhiZDNSaXFGTWJuTWpfTk5wRHlIdV9Ka0ZteDEyakJnejVQNWp2LVpZcVhCMDVMNXRZN2Z0MTFFWG51RnhVZzFtUGVabC1B?oc=5",
-   "fecha": "2026-12-21T10:31:00-03:00",
-   "resumen": "Cuánto aumentan las jubilaciones de Anses en enero de 2027, tras el último dato de inflación    Lmneuquen.com",
-   "medio": "Lmneuquen.com",
-   "fuente": "INDEC/BCRA (GN)",
-   "categoria": "oficial",
-   "solo_mendoza": false,
-   "alcance": "nacional",
-   "score": 3.89,
-   "medios": [
-    "Diario UNO",
-    "La Nación",
-    "Lmneuquen.com"
-   ]
-  },
-  {
-   "titulo": "Las acciones y los bonos argentinos resisten a las bajas en las bolsas globales",
-   "url": "https://www.lanacion.com.ar/economia/las-acciones-y-los-bonos-argentinos-resisten-a-las-bajas-en-las-bolsas-globales-nid22122026/",
-   "fecha": "2026-12-22T12:51:52-03:00",
-   "resumen": "Los activos locales tienden al alza en un contexto internacional poco favorable a partir de las nuevas restricciones a la exportación de chips en Estados Unidos",
-   "medio": "La Nación",
-   "fuente": "La Nación",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.88,
-   "medios": [
-    "La Nación"
-   ]
-  },
-  {
-   "titulo": "El riesgo país perforó el piso de los 800 puntos y las acciones argentinas volvieron a subir",
-   "url": "https://www.infobae.com/economia/2026/12/21/el-riesgo-pais-perforo-el-piso-de-los-800-puntos-y-las-acciones-argentinas-volvieron-a-subir/",
-   "fecha": "2026-12-21T18:40:29-03:00",
-   "resumen": "Las acciones y los títulos públicos operaron positivos y se acoplaron a la tendencia de Wall Street, para arrojar sus precios más altos desde fines de octubre. El dólar subió a $1.655 en el Banco Nación y el BCRA compró USD 71 millones en el mercado",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.85,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "La actividad económica quedó en punto muerto durante octubre",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFE0ZV9vTkI2WTFoNzhNdm1PZHlLdXFzQWUtNzlrNUNYVGRPUTdlZkV5UVMwZ25STmRxaE8wZFFja1FuaERaelR3UzR6cW9SaUJIVF9oc2lPN0tOY0pHRk1zNzZfT2pGeGhOX1FYUDBWRmlNNUNWUy13S2lIeU9vZlhsbWFFMXBOeDFTMnZkVkVPRjd3bGc5T2pUWm9zQdIBowFBVV95cUxOS0MwWVo3M1p3SlF2UlNiajQtV1lqQUFFeW5feGVnNFh3OFJ2aDRZbVcwRWdkVGtEODM0UDFGZXJMdGhMbmdpcmc3dXctZndMZDlXREg4WlRqVEJ2eEN4emljNWNZbFVJOGpzWE9EcDBjVnpXeUVkdURDeHlWUE9lZ2MxSEpoS0RwSWc0WVJBRmVSZ0RfNnFfdmdzanN3MGd3M19N?oc=5",
-   "fecha": "2026-12-21T17:52:00-03:00",
-   "resumen": "La actividad económica quedó en punto muerto durante octubre    Somos Pymes",
-   "medio": "Somos Pymes",
-   "fuente": "Google News economía argentina",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.71,
-   "medios": [
-    "Somos Pymes"
-   ]
-  },
-  {
-   "titulo": "China amenaza con represalias a EEUU por las restricciones a la exportación de chips: ¿cómo podría responder?",
-   "url": "https://www.ambito.com/economia/china-amenaza-represalias-eeuu-las-restricciones-la-exportacion-chips-como-podria-responder-n6358450",
-   "fecha": "2026-12-22T08:44:00-03:00",
-   "resumen": "La ley que aprobó el Congreso ahora está en manos de Trump, que puede promulgarla o vetarla. Todo ocurre con la tregua comercial a pocas semanas de vencer. Los detalles, en la nota.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.67,
-   "medios": [
-    "Clarin.com",
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "La economía no logra despegar y el mercado ya mira a noviembre: ¿hay señales de una recuperación?",
-   "url": "https://www.ambito.com/economia/la-no-logra-despegar-y-el-mercado-ya-mira-noviembre-hay-senales-una-recuperacion-n6358517",
-   "fecha": "2026-12-22T10:14:00-03:00",
-   "resumen": "La actividad económica sufrió su cuarta caída interanual consecutiva en octubre y acumula un crecimiento de apenas 0,7% en 2026. Los indicadores adelantados muestran señales mixtas para noviembre, aunque el arrastre estadístico podría permitir una salida de la recesión técnica en el último trimestre.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.64,
-   "medios": [
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "La economía encadenó su cuarta caída anual al hilo en octubre y el crecimiento de 2026 ya es menor a 1%",
-   "url": "https://www.ambito.com/economia/la-acumulo-su-cuarta-caida-anual-consecutiva-octubre-y-el-crecimiento-2026-ya-es-menor-1-n6358280",
-   "fecha": "2026-12-21T16:25:00-03:00",
-   "resumen": "En términos mensuales la actividad económica no tuvo cambio alguno. De este modo, no pudo sostener el tibio rebote que había mostrado en los dos meses previos.",
-   "medio": "Ámbito",
-   "fuente": "Ámbito",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.58,
-   "medios": [
-    "Ambito",
-    "La Nueva Mañana",
-    "Ámbito"
-   ]
-  },
-  {
-   "titulo": "Caputo suma dólares antes de fin de año: el Gobierno oficializó el crédito de la CAF y detalló a qué tasa lo pagará",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYTdtbzdReTc0QVdwcl9jTVl0WmNrV2FSQTRjZlkzeURDcDBsM3ZoazhVdFZDaGxYaTVhWTZPV1lHM3BoTFQtbFJSWU01aFN5R0FxbDZVdGVfWlV3NjlMNlJJYnJNU3F6eWQ5YlB4SUtxX2xCSHRBREVocEpuV0x1UTEzbS1XQUtmeEVzOTZOelNCcU05aVc4UlB3amFDYXFja05qUF9xRlp3c0pzZnpLWVZsYUlWVmtwbTBLNEpjWms1WnVXZWFvOXFHZ0hQTnZOYmlqem5DOWxaVlBIM3BMMGxYUXBUR0RJMVJwRWx0ONIBigJBVV95cUxOajc3Z0FRWkdTQ0hrUDdUV1hmeWpkWU1pSG5mdmZOMmRjVUdSRWQ1TEV4M0U3Yk9QVEQ0TGhZTDAzLURta0Z6QTk3RTJabzg3dDlrbkxVeW1icDBZaGdlTDBORWFFOHUzUUI4bm1JOFl5ZjBVQ1prX3JoOUhVcGtfVTNqc1Z1aC1IcldxNF92dndFb3FhakZvSjQwckVCRUZJcHROU0VYaWhVWVpuVnRNWjViSEJPY3RBTTFVdjBsYmI3T0w4QnYwMXJIMGRCLU9UaEE5RUpQeFV1Ty1CMFhEZGMwU2VYdVF2RWw2WldveUFyVjk2Z0xwTXluekxSZEN6Zk84cldJS3dWdw?oc=5",
-   "fecha": "2026-12-22T09:35:41-03:00",
-   "resumen": "Caputo suma dólares antes de fin de año: el Gobierno oficializó el crédito de la CAF y detalló a qué tasa lo pagará    El Cronista",
-   "medio": "El Cronista",
-   "fuente": "El Cronista",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.58,
-   "medios": [
-    "El Cronista"
-   ]
-  },
-  {
-   "titulo": "El consumidor argentino cambió: el desafío de la industria alimenticia para seguir creciendo",
-   "url": "https://www.infobae.com/opinion/2026/12/22/el-consumidor-argentino-cambio-el-desafio-de-la-industria-alimenticia-para-seguir-creciendo/",
-   "fecha": "2026-12-22T08:49:06-03:00",
-   "resumen": "Las compañías del sector enfrentan el reto de adaptar sus propuestas a hogares que comparan precios, buscan ahorrar tiempo y exigen calidad, en un contexto económico, tecnológico y cultural que redefine los hábitos de compra",
-   "medio": "Infobae",
-   "fuente": "Infobae",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.51,
-   "medios": [
-    "Infobae"
-   ]
-  },
-  {
-   "titulo": "Alivio fiscal | IRS otorgará créditos reembolsables de hasta US$8,231 a los trabajadores y familias que presenten el Formulario 1040 y cumplan con estos requisitos",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxON3c2bTZyd2RoQWVvbV9HN2kteXRUM2I5Q2h2cW41ZVJOYlRmSndmNkdJMVdRNjM5NnpkaDltTkRNTjZRQlF2VjNod2J6TlBJWjhSRTJ2b2VOR0xIT04zRDlOeHcyTk85aVZ1UnRNTUpNbTRnS2R3RWFQMFl6d3dsWDVDZzFDb05oX2ZxQy13RXhDSEg4LUZUby1FaDZ6UVZENU1Hbi1ORF9OWFF3TmtUMnBva2tpbHBUdy1BWGFSc1cteldmZ01yT0t0a1VwWGdMaHh0V2dQbjJJbVZza29TSFR1Mjc4OVJtV1gwakRqamN2a2hFQjZoM3pXVWkzdDkwM0N2TlhBUTE4cjRBY0dQZDJDNlI1ZlBJbWd4R05WVmJqUWhoczhjRkktVC12bG5pdmRN0gHOAkFVX3lxTE5xOERpbWtfSUVkOE5yeVMweXBCdExWaFQ5Wkp3M0h2ZjZBZWlDSGlGaEhSMUlQQmx3M0g4SkJWbkhJcHlRek53NVF6UjI5OExabmJjRnNtcEZIX0hvSVdSemhTenNXQzNCWl8tcHhQUkVKeXVFeXI3WFd2TDA1SV9Vd21SWWdiYnB6bmNFQVU4UWpWNE9IQWlQU2szeThnbTFSQmZid3NuOENqYklCLWsyeVp5S3QxQ1N3Rl9BMUNFdUxURHNMbDlVQlE2NklIWXZ3R1JMWXBxanA0NW9hS2R2RlVoaE5sZHFJUW43QWRJb2NyVzYxQVR1djdZcjkwT1d1b2NhSUlUNVg5Uk4zZEIwVTZyRC1QVWdDWUUxMHNTdi1TT0RWOHdsdV8xRDYwc0hmZkppU0pjMmlzUUpjX0VxdUxrMFo0dTEtSVN0SGc?oc=5",
-   "fecha": "2026-12-22T08:26:00-03:00",
-   "resumen": "Alivio fiscal | IRS otorgará créditos reembolsables de hasta US$8,231 a los trabajadores y familias que presenten el Formulario 1040 y cumplan con estos requisitos    El Cronista",
-   "medio": "El Cronista",
-   "fuente": "El Cronista",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.47,
-   "medios": [
-    "El Cronista"
-   ]
-  },
-  {
-   "titulo": "El Gobierno aprobó dos nuevos proyectos del RIGI para el sector energético por USD 6.000 millones",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNenppMWxhZmluRGFzZ3V4ZWFBOER6VW5kRTRvb0tjZF9ONnEyVTNlZjBJeTVKRXcxLTgzSjFsWTd5S2otTkt3a2xuVWx0N0ZZXzRiU2JzbW1TdXRZYlVJR3VmNU1abjNkY3R6WHhQZ3lveF95OC1MUndZOF9XZl91bEFkcjY0bE4tQnBrWm9qUUhaczZYbU9MNWJScDRVN0pEaVVhbl9zMmg0ak5vemFFaHdGVkZJbFU1Sk5ZcWR3Z29NTmNjUTN1ajFrRU1BZw?oc=5",
-   "fecha": "2026-12-21T12:57:00-03:00",
-   "resumen": "El Gobierno aprobó dos nuevos proyectos del RIGI para el sector energético por USD 6.000 millones    Los Andes",
-   "medio": "Los Andes",
-   "fuente": "Los Andes (GN)",
-   "categoria": "local",
-   "solo_mendoza": false,
-   "alcance": "mendoza",
-   "score": 3.44,
-   "medios": [
-    "Infobae",
-    "La Nación",
-    "Los Andes",
-    "MDZ Online"
-   ]
-  },
-  {
-   "titulo": "Galuccio suma un nuevo RIGI para ampliar las exportaciones de petróleo de Vaca Muerta",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcThpbFlGX2UxVDJNS1pDX19KZzNaOTRzUWtWQm1SeG53NFBRbVFFOHBWUDkwX2VuelZFdDltSVZBczdVMnhtZkJjOWJTTmdqSUJQQjJZZ2lqZTU5SDRzOHhEU25ESDZBa1VZQW9PTWFjUi12cWc2UUM2SWNCMmhQV0pKdU5tUFNuYXpYOGJFUFZIOUNtQy1hdzJjU0d6V2ZsLUhsc1RnREVmV3FQbVpWbE9WMWVxLVJxUkpsVnJ6VVBua1VE0gHKAUFVX3lxTE1UdFR4dDJBSFplVjc2UGpkWUlLRmpVMFBOckNsUWctd1JaSm5sdkdDSzQxM1BnSWx6eWhra0pfZlJuR0YyR044NXNEX184bVdFdm5hWHpZbnJpQkhlZXNwRmZpemN6ZS02eWtfOXh6T25jVW5sdmpkb3VyZmZqbDl2YTlNa0daam5vMk9xT1c0VkFTVWNSY0lVUDlLT1ZqOU85dzZUUzAzX3l4YkwwUThuMUdyYlBwaHh3TVZrc0RyMHVkSG9ta2xRNHc?oc=5",
-   "fecha": "2026-12-21T13:25:22-03:00",
-   "resumen": "Galuccio suma un nuevo RIGI para ampliar las exportaciones de petróleo de Vaca Muerta    Clarin.com",
-   "medio": "Clarin.com",
-   "fuente": "Clarín",
-   "categoria": "nacional",
-   "solo_mendoza": true,
-   "alcance": "nacional",
-   "score": 3.42,
-   "medios": [
-    "Clarin.com"
    ]
   }
  ]
